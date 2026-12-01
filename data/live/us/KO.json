@@ -5,7 +5,7 @@
  "exchange": "NASDAQ",
  "region": "us",
  "currency": "USD",
- "fetched_at": "2026-12-01T03:53:35+00:00",
+ "fetched_at": "2026-12-01T10:15:01+00:00",
  "bars": [
   {
    "day": "2024-12-02",
