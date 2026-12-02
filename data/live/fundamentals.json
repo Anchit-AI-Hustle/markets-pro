@@ -16580,7 +16580,7 @@
    "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000019617&type=10-K"
   },
   "US:BAC": {
-   "entity": "BANK OF AMERICA CORP /DE/",
+   "entity": "BofA Finance LLC",
    "series": {
     "revenue": [
      {
