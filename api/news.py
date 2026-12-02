@@ -22,6 +22,7 @@ import re
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
+from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime, timezone
 from email.utils import parsedate_to_datetime
 from http.server import BaseHTTPRequestHandler
@@ -37,7 +38,7 @@ _PER_SYMBOL = 6
 def _fetch(symbol: str) -> list[dict]:
     url = _FEED.format(symbol=urllib.parse.quote(symbol))
     request = urllib.request.Request(url, headers={"User-Agent": _USER_AGENT})
-    with urllib.request.urlopen(request, timeout=10) as response:
+    with urllib.request.urlopen(request, timeout=4) as response:
         raw = response.read()
 
     try:
@@ -79,13 +80,20 @@ class handler(BaseHTTPRequestHandler):
             self._reply(400, {"error": "symbols parameter required"})
             return
 
-        news, failed = {}, []
-        for symbol in symbols:
+        news, failed = {s: [] for s in symbols}, []
+        with ThreadPoolExecutor(max_workers=min(4, len(symbols))) as pool:
+            futures = {pool.submit(_fetch, symbol): symbol for symbol in symbols}
             try:
-                news[symbol] = _fetch(symbol)
-            except Exception:  # noqa: BLE001 — one bad feed must not fail the rest
-                failed.append(symbol)
-                news[symbol] = []
+                for future in as_completed(futures, timeout=7):
+                    symbol = futures[future]
+                    try:
+                        news[symbol] = future.result()
+                    except Exception:  # noqa: BLE001 — one bad feed must not fail the rest
+                        failed.append(symbol)
+            except TimeoutError:
+                for future, symbol in futures.items():
+                    if not future.done():
+                        failed.append(symbol)
 
         self._reply(
             200,

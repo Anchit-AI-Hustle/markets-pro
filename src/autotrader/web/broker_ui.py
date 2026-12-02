@@ -186,17 +186,33 @@ BROKER_JS = """
       var body = document.createElement('tbody');
       account.holdings.forEach(function (holding) {
         var tr = document.createElement('tr');
-        // Every symbol opens its detail page, the same as everywhere else.
-        var sym = '<a class="tickerlink" href="#stock/' + encodeURIComponent(holding.symbol) +
-                  '" data-stock="' + holding.symbol + '">' + holding.symbol + '</a>';
+        // Construct cells via DOM/textContent so broker-supplied strings can
+        // never inject HTML or scripts into the page.
+        var symTd = document.createElement('td');
+        var link = document.createElement('a');
+        var symText = String(holding.symbol || '');
+        link.className = 'tickerlink';
+        link.href = '#stock/' + encodeURIComponent(symText);
+        link.setAttribute('data-stock', symText);
+        link.textContent = symText;
+        symTd.appendChild(link);
+        tr.appendChild(symTd);
+
+        function numCell(text, extraCls) {
+          var td = document.createElement('td');
+          td.className = extraCls ? 'num ' + extraCls : 'num';
+          td.textContent = text;
+          return td;
+        }
         var p = Number(holding.pnl) || 0;
-        tr.innerHTML = '<td>' + sym + '</td>' +
-          '<td class="num">' + holding.quantity + '</td>' +
-          '<td class="num">' + money(holding.average_price, holding.currency) + '</td>' +
-          '<td class="num">' + money(holding.last_price, holding.currency) + '</td>' +
-          '<td class="num">' + money(holding.value, holding.currency) + '</td>' +
-          '<td class="num ' + (p >= 0 ? 'pos' : 'neg') + '">' +
-          (p >= 0 ? '+' : '') + money(p, holding.currency) + '</td>';
+        tr.appendChild(numCell(String(holding.quantity)));
+        tr.appendChild(numCell(money(holding.average_price, holding.currency)));
+        tr.appendChild(numCell(money(holding.last_price, holding.currency)));
+        tr.appendChild(numCell(money(holding.value, holding.currency)));
+        tr.appendChild(numCell(
+          (p >= 0 ? '+' : '') + money(p, holding.currency),
+          p >= 0 ? 'pos' : 'neg'
+        ));
         body.appendChild(tr);
       });
       table.appendChild(body);

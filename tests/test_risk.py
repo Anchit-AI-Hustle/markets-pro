@@ -343,6 +343,21 @@ class TestPortfolioHeat(RiskTestCase):
         heat = manager.portfolio_heat(self.portfolio, stops, self.prices, FX)
         self.assertEqual(heat, Decimal("0.015"))     # (500 + 1000) / 100,000
 
+    def test_check_enforces_max_portfolio_heat_when_stops_passed(self):
+        manager = RiskManager(cfg(max_portfolio_heat=Decimal("0.01")))
+        self.buy(US_A, 100, 100)  # 500 risk at stop=95 => 0.5% heat
+        incoming = Order(
+            instrument=US_B, side=Side.BUY, quantity=Decimal("100"),
+            horizon=Horizon.SHORT_TERM, created_on=D1, stop_loss=Decimal("90"),
+        )
+        decision = manager.check(
+            incoming, day=D1, portfolio=self.portfolio, market=UNITED_STATES,
+            price=Decimal("100"), prices=self.prices, fx=FX, is_exit=False,
+            stops={US_A.key: Decimal("95")},
+        )
+        self.assertFalse(decision.allowed)
+        self.assertEqual(decision.code, "max_portfolio_heat")
+
 
 class TestConfigValidation(unittest.TestCase):
     def test_max_open_positions_must_be_positive(self):

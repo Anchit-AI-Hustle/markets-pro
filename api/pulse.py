@@ -55,8 +55,15 @@ class handler(BaseHTTPRequestHandler):
         # 204 regardless of what happens below. The browser sends this with
         # keepalive on page hide and does nothing with the answer.
         try:
+            origin = (self.headers.get("Origin") or "").rstrip("/")
+            allowed = os.environ.get(
+                "SITE_URL", "https://markets-pro.anchit-tandon.com"
+            ).rstrip("/")
+            if origin and origin != allowed:
+                self._done()
+                return
             length = int(self.headers.get("Content-Length", "0"))
-            if length > MAX_BODY or not os.environ.get("SUPABASE_SERVICE_KEY"):
+            if length <= 0 or length > MAX_BODY or not os.environ.get("SUPABASE_SERVICE_KEY"):
                 self._done()
                 return
             body = json.loads(self.rfile.read(length) or b"{}")

@@ -181,7 +181,9 @@ class BacktestEngine:
 
         for day in sessions:
             fx = self.fx_on(day)
-            self._seed_prices(day)
+            # Mark any newly listed instrument at today's open (never close) so
+            # start_day and morning risk checks never peek at today's close.
+            self._seed_open_prices(day)
 
             equity = self.portfolio.total_equity(self.last_prices, fx)
             self.risk.start_day(equity.amount)
@@ -198,6 +200,15 @@ class BacktestEngine:
         return self._build_report(sessions)
 
     # -- step 1: prices ---------------------------------------------------
+    def _seed_open_prices(self, day: date) -> None:
+        """Seed marks for instruments not yet priced using today's open."""
+        for key in self.instruments:
+            if key in self.last_prices:
+                continue
+            bar = self.data.bar_on(key, day)
+            if bar is not None:
+                self.last_prices[key] = bar.open
+
     def _seed_prices(self, day: date) -> None:
         """Carry forward the last observed close for every instrument.
 
@@ -232,6 +243,18 @@ class BacktestEngine:
 
             self._try_fill(order, bar, day, fx, market)
 
+    def _active_stops(self) -> dict[str, Decimal]:
+        """Effective stop levels for all currently open tracked trades."""
+        stops: dict[str, Decimal] = {}
+        for trade in self.trades.all():
+            position = self.portfolio.get_position(trade.key)
+            if position is None:
+                continue
+            stop = effective_stop(trade, position.is_long)
+            if stop is not None:
+                stops[trade.key] = stop
+        return stops
+
     def _try_fill(
         self, order: Order, bar: Bar, day: date, fx: FXRates, market: MarketSpec
     ) -> None:
@@ -247,6 +270,7 @@ class BacktestEngine:
             prices=self.last_prices,
             fx=fx,
             is_exit=is_exit,
+            stops=self._active_stops(),
         )
         if not decision.allowed:
             self.rejections.append(Rejection(order, decision.code, decision.detail))
@@ -403,10 +427,12 @@ class BacktestEngine:
             is_long = position.is_long
             if trade.entry_day < day:
                 trade.bars_held += 1
-            update_trailing(trade, bar, is_long)
 
+            # Evaluate against the prior session's trailing level first so
+            # today's high is never assumed to have occurred before today's low.
             signal = evaluate_exit(trade, bar, is_long)
             if signal is None:
+                update_trailing(trade, bar, is_long)
                 continue
 
             # T+1 venues lock same-session exits; the stop simply waits a day.
@@ -454,7 +480,8 @@ class BacktestEngine:
         if equity.amount <= 0:
             return
 
-        open_keys = frozenset(self.portfolio.open_positions())
+        open_positions = self.portfolio.open_positions()
+        all_open_keys = frozenset(open_positions)
         # Entry and stop levels let exit rules reason in units of risk (R)
         # rather than raw price, which is what keeps a signal exit from
         # systematically cutting winners shorter than losers.
@@ -466,41 +493,67 @@ class BacktestEngine:
             if stop is not None:
                 stop_levels[trade.key] = stop
 
-        context = StrategyContext(
-            day=day,
-            equity=equity.amount,
-            open_keys=open_keys,
-            held_since={
-                k: p.opened_on
-                for k, p in self.portfolio.open_positions().items()
-                if p.opened_on
-            },
-            entries_halted=self.risk.entries_halted,
-            entry_prices=entry_prices,
-            stop_levels=stop_levels,
-        )
-
+        queued_keys: set[str] = set()
         for strategy in self.strategies:
+            # Isolate each strategy's book by horizon so LongTermStrategy never
+            # liquidates ShortTermStrategy positions at month-end and vice versa.
+            horizon_name = strategy.horizon.value
+            own_open_keys = frozenset(
+                k
+                for k in all_open_keys
+                if self._entries.get(k) is None or self._entries[k].horizon == horizon_name
+            )
+            context = StrategyContext(
+                day=day,
+                equity=equity.amount,
+                open_keys=own_open_keys,
+                held_since={
+                    k: open_positions[k].opened_on
+                    for k in own_open_keys
+                    if open_positions[k].opened_on
+                },
+                entries_halted=self.risk.entries_halted,
+                entry_prices=entry_prices,
+                stop_levels=stop_levels,
+            )
             if not strategy.should_run(day, context):
                 continue
             windows = self._windows_for(day)
             if not windows:
                 continue
             for signal in strategy.generate(day, windows, self.instruments, context):
+                key = signal.instrument.key
+                if key in queued_keys:
+                    continue
+                if (
+                    signal.direction is not Direction.FLAT
+                    and key in all_open_keys
+                    and key not in own_open_keys
+                ):
+                    continue
                 order = self._order_from_signal(signal, day, equity, fx)
                 if order is not None:
                     self.pending_orders.append(order)
+                    queued_keys.add(key)
 
     def _windows_for(self, day: date) -> dict:
         """History windows for every instrument whose market is open today."""
         out = {}
         for key, instrument in self.instruments.items():
             market = self.market_for(instrument)
-            if not TradingCalendar(market).is_trading_day(day):
+            calendar = TradingCalendar(market)
+            if not calendar.is_trading_day(day):
                 continue
             window = self.data.window(key, day)
             if window is None or window.is_empty:
                 continue
+            # Skip frozen/delisted names whose last bar is more than 3 sessions
+            # behind ``day`` while tolerating normal 1-day cross-timezone offsets.
+            latest = window.latest
+            if latest is not None and latest.day < day:
+                missed = calendar.session_count(calendar.next_trading_day(latest.day), day)
+                if missed > 3:
+                    continue
             out[key] = window
         return out
 

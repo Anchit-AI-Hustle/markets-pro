@@ -19,10 +19,11 @@ from __future__ import annotations
 import json
 import time
 import urllib.error
+import urllib.parse
 import urllib.request
 from collections.abc import Sequence
 from dataclasses import dataclass
-from datetime import date, datetime, timezone
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
 from .universe import UniverseEntry
@@ -69,12 +70,13 @@ def _fmt_price(value: float) -> str:
     return f"{value:.4f}"
 
 
-def parse_chart(payload: dict, *, today: date) -> tuple[list[DailyRow], str]:
+def parse_chart(payload: dict, *, today: date | None = None) -> tuple[list[DailyRow], str]:
     """Parse a v8 chart payload into completed-session rows plus the currency.
 
-    ``today`` is the fetch date: a bar stamped today is treated as a possibly
-    incomplete live session and excluded, unless the payload's own metadata
-    says the market is closed (post/closed trading period).
+    ``today`` is the fetch date in the exchange's local timezone (derived from
+    ``meta.gmtoffset`` when omitted): a bar stamped today is treated as a
+    possibly incomplete live session and excluded, unless the payload's own
+    metadata says the market is closed (post/closed trading period).
     """
     try:
         result = payload["chart"]["result"][0]
@@ -86,6 +88,11 @@ def parse_chart(payload: dict, *, today: date) -> tuple[list[DailyRow], str]:
 
     currency = str(meta.get("currency", ""))
     tz_offset = int(meta.get("gmtoffset", 0))
+    local_today = (
+        today
+        if today is not None
+        else (datetime.now(timezone.utc) + timedelta(seconds=tz_offset)).date()
+    )
     rows: list[DailyRow] = []
     for i, ts in enumerate(timestamps):
         o, h, low, c = quote["open"][i], quote["high"][i], quote["low"][i], quote["close"][i]
@@ -104,15 +111,15 @@ def parse_chart(payload: dict, *, today: date) -> tuple[list[DailyRow], str]:
         )
 
     market_closed = str(meta.get("marketState", "")).upper() not in {"REGULAR", "PRE"}
-    if rows and rows[-1].day >= today and not market_closed:
+    if rows and rows[-1].day >= local_today and not market_closed:
         rows.pop()
     return rows, currency
 
 
 def fetch_daily(entry: UniverseEntry, *, range_: str = "2y") -> tuple[list[DailyRow], str]:
-    url = _CHART_URL.format(symbol=entry.yahoo, range=range_)
+    url = _CHART_URL.format(symbol=urllib.parse.quote(entry.yahoo, safe=""), range=range_)
     payload = _http_get_json(url)
-    return parse_chart(payload, today=datetime.now(timezone.utc).date())
+    return parse_chart(payload)
 
 
 # --- cache -----------------------------------------------------------------

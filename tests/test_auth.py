@@ -480,6 +480,28 @@ class ShippedConfigTest(unittest.TestCase):
             self.skipTest("this build ships without sign-in")
         check_csp_allows(project, root / "vercel.json")
 
+    def test_broker_ui_does_not_interpolate_holding_symbol_into_innerhtml(self):
+        from autotrader.web.broker_ui import BROKER_JS
+
+        self.assertNotIn("tr.innerHTML", BROKER_JS)
+        self.assertIn("link.textContent = symText", BROKER_JS)
+
+    def test_auth_pin_userid_avoids_nan_and_sync_errors_surface(self):
+        self.assertNotIn("Math.abs(hashPin(", AUTH_JS)
+        self.assertIn("pip('error')", AUTH_JS)
+
+    def test_quotes_api_accepts_ampersand_and_caret_symbols(self):
+        import importlib.util
+
+        spec = importlib.util.spec_from_file_location(
+            "mp_quotes_api",
+            Path(__file__).resolve().parent.parent / "api" / "quotes.py",
+        )
+        mod = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(mod)
+        for sym in ("M&M.NS", "^NSEI", "^GSPC", "BRK-B", "RELIANCE.NS"):
+            self.assertRegex(sym, mod._SYMBOL_RE)
+
 
 if __name__ == "__main__":
     unittest.main()

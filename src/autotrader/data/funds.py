@@ -14,12 +14,15 @@ category — it is not on the row itself.
 from __future__ import annotations
 
 import json
+import os
 import urllib.request
 from datetime import date, datetime, timezone
 from pathlib import Path
 
 NAV_URL = "https://portal.amfiindia.com/spages/NAVAll.txt"
-_USER_AGENT = "MarketsPro/1.0 (anchit.tandon@gmail.com)"
+_USER_AGENT = os.environ.get(
+    "AMFI_USER_AGENT", "MarketsPro/1.0 (https://markets-pro.anchit-tandon.com)"
+)
 CACHE_VERSION = 1
 
 #: Schemes are dropped below this many rows per house to keep the payload

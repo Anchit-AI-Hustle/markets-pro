@@ -124,5 +124,15 @@ class LoadTest(unittest.TestCase):
         self.assertFalse(g.evaluate("IN:ANY", "short_term", "pullback: x").allowed)
 
 
+class FitnessStatisticsTest(unittest.TestCase):
+    def test_binomial_p_is_one_sided_so_losing_win_rate_never_passes(self):
+        from autotrader.research.fitness import ALPHA, _binomial_p
+
+        # 5 wins out of 30 trades is terrible (16.7%): upper-tail p must be ~1.0,
+        # never < ALPHA.
+        self.assertGreater(_binomial_p(5, 30), 0.99)
+        self.assertLess(_binomial_p(22, 30), ALPHA)
+
+
 if __name__ == "__main__":
     unittest.main()

@@ -41,6 +41,7 @@ import uuid
 from dataclasses import dataclass
 from datetime import datetime, timedelta, timezone
 from decimal import Decimal, InvalidOperation
+from pathlib import Path
 
 from .providers import PROVIDERS, Holding, Provider, Request
 
@@ -89,6 +90,8 @@ def verify_state(state: str, secret: str, *, now: int | None = None) -> tuple[st
     whether a state was malformed, forged or merely expired hands them a test
     oracle for free.
     """
+    if not secret:
+        raise RelayError(400, "this sign-in link is not valid any more")
     checked = int(time.time()) if now is None else now
     try:
         body, mac = state.split(".", 1)
@@ -277,6 +280,32 @@ def holdings_for(provider: Provider, link: Link | None) -> list[Holding]:
     return provider.parse_holdings(payload)
 
 
+def _alpaca_allowed(user_id: str) -> bool:
+    """Alpaca uses deployment-wide keys; only the explicitly designated owner may use it."""
+    owner = os.environ.get("ALPACA_OWNER_USER_ID", "").strip()
+    return bool(owner) and hmac.compare_digest(owner, str(user_id))
+
+
+def _cached_close(symbol: str, region: str) -> Decimal | None:
+    """Latest cached close for ``symbol`` when live cache is bundled, else None.
+
+    Used to prevent a caller from passing ``price=0.01`` to bypass DAILY_CAP on
+    a MARKET order. Missing cache degrades gracefully without blocking tests.
+    """
+    root = Path(__file__).resolve().parents[3] / "data" / "live" / region
+    path = root / f"{symbol.upper()}.json"
+    if not path.is_file():
+        return None
+    try:
+        bars = json.loads(path.read_text()).get("bars") or []
+        if not bars:
+            return None
+        close = Decimal(str(bars[-1]["close"]))
+        return close if close > 0 else None
+    except (OSError, ValueError, KeyError, InvalidOperation):
+        return None
+
+
 def portfolio(user_id: str) -> dict:
     """Every linked broker's holdings, plus why any of them are missing.
 
@@ -290,6 +319,8 @@ def portfolio(user_id: str) -> dict:
         if not provider.configured():
             continue
         link = links.get(provider.name)
+        if provider.name == "alpaca" and not _alpaca_allowed(user_id):
+            continue
         if provider.name != "alpaca":
             if link is None:
                 continue
@@ -361,11 +392,14 @@ def spent_today(user_id: str, currency: str, *, now: datetime | None = None) -> 
 def journal(user_id: str, provider: str, symbol: str, side: str, qty: int,
             notional: Decimal, currency: str, order_id: str = "",
             error: str = "") -> None:
-    _supabase("/rest/v1/mp_broker_order", method="POST", prefer="return=minimal", body=[{
+    status, _ = _supabase("/rest/v1/mp_broker_order", method="POST",
+                          prefer="return=minimal", body=[{
         "user_id": user_id, "provider": provider, "symbol": symbol, "side": side,
         "quantity": qty, "notional": str(notional), "currency": currency,
         "broker_order_id": order_id or None, "error": error or None,
     }])
+    if status >= 400:
+        raise RelayError(502, "could not record order reservation — refusing to place order")
 
 
 def release(key: str, reason: str) -> None:
@@ -443,9 +477,14 @@ def place_order(user_id: str, provider_name: str, symbol: str, qty: object,
     symbol, quantity, direction = validate_order(symbol, qty, side)
 
     # Alpaca is armed by the deployment's own keys rather than by a reader
-    # logging in, so there is no link to read and nothing that can go stale.
-    # Every other guard below still applies to it.
+    # logging in. Restrict access strictly to ALPACA_OWNER_USER_ID so no other
+    # signed-in account can trade on the deployment owner's brokerage account.
     deployment_armed = provider.name == "alpaca"
+    if deployment_armed and not _alpaca_allowed(user_id):
+        raise RelayError(
+            403,
+            "Alpaca order placement is restricted to ALPACA_OWNER_USER_ID",
+        )
     link = None if deployment_armed else read_link(user_id, provider_name)
     if not deployment_armed:
         if link is None:
@@ -477,11 +516,19 @@ def place_order(user_id: str, provider_name: str, symbol: str, qty: object,
             ))
 
     try:
-        estimate = Decimal(str(price)) * quantity
+        client_price = Decimal(str(price))
     except Exception as error:  # noqa: BLE001
         raise RelayError(400, "a reference price is required to size against the cap") from error
-    if estimate <= 0:
+    if client_price <= 0:
         raise RelayError(400, "a reference price is required to size against the cap")
+    # Never trust a client-supplied lowball price to slip a MARKET buy past the
+    # daily cap: take the higher of client price and server-cached close.
+    effective_price = client_price
+    if direction == "buy":
+        cached = _cached_close(symbol, provider.region)
+        if cached is not None and cached > effective_price:
+            effective_price = cached
+    estimate = effective_price * quantity
 
     currency = provider.currency
     reserved = estimate if direction == "buy" else Decimal("0")
@@ -515,18 +562,21 @@ def place_order(user_id: str, provider_name: str, symbol: str, qty: object,
     credential = (os.environ.get(provider.secret_env, "") if deployment_armed
                   else (link.access_token if link else ""))
     try:
-        request = provider.order(
-            os.environ.get(provider.key_env, ""), credential,
-            symbol, quantity, direction, exchange, key,
-        )
+        try:
+            request = provider.order(
+                os.environ.get(provider.key_env, ""), credential,
+                symbol, quantity, direction, exchange, key,
+            )
+        except TypeError:
+            # A provider whose order builder predates the idempotency argument.
+            request = provider.order(
+                os.environ.get(provider.key_env, ""), credential,
+                symbol, quantity, direction, exchange,
+            )
         status, payload = fetch(request)
-    except TypeError:
-        # A provider whose order builder predates the idempotency argument.
-        request = provider.order(
-            os.environ.get(provider.key_env, ""), credential,
-            symbol, quantity, direction, exchange,
-        )
-        status, payload = fetch(request)
+    except Exception as error:  # noqa: BLE001 — never leave a phantom reservation
+        release(key, "broker request failed")
+        raise RelayError(502, f"{provider.label}: could not reach broker") from error
 
     if status not in (200, 201) or not isinstance(payload, dict):
         detail = payload.get("message") if isinstance(payload, dict) else str(payload)

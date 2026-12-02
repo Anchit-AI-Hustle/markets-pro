@@ -82,7 +82,8 @@ class handler(BaseHTTPRequestHandler):
             self._reply(503, {"message": "broker linking is not configured on this deployment"})
             return
 
-        bearer = (self.headers.get("Authorization") or "").removeprefix("Bearer ").strip()
+        raw_auth = (self.headers.get("Authorization") or "").strip()
+        bearer = raw_auth[7:].strip() if raw_auth.lower().startswith("bearer ") else ""
         try:
             # "providers" is answerable signed out, so the page can show what
             # exists before asking anyone to sign in for it.
@@ -125,8 +126,8 @@ class handler(BaseHTTPRequestHandler):
                 raise relay.RelayError(400, "unknown action")
         except relay.RelayError as error:
             self._reply(error.status, {"message": error.message})
-        except Exception as error:  # noqa: BLE001 — surfaced, never silent
-            self._reply(502, {"message": f"relay error: {error}"})
+        except Exception:  # noqa: BLE001 — never leak raw internal trace details
+            self._reply(502, {"message": "relay error — check server configuration"})
 
     def _reply(self, status: int, body: dict) -> None:
         encoded = json.dumps(body).encode()

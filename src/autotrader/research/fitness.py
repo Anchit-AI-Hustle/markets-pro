@@ -7,9 +7,9 @@ measure whether the result is distinguishable from chance.
 
 Three commitments make the answer worth reading:
 
-**Out of sample.** The first 60% of history is discarded from scoring — the
+**Out of sample.** The first 50% of history is discarded from scoring — the
 strategies were designed against data like it, so measuring there measures the
-design, not the edge. Only trades in the final 40% count.
+design, not the edge. Only trades in the final 50% count.
 
 **A sample-size floor.** Twenty closed trades is the minimum before any verdict
 is offered. Below that the honest answer is "not enough evidence", and it is
@@ -54,21 +54,17 @@ ALPHA = 0.05
 
 
 def _binomial_p(wins: int, trades: int) -> float:
-    """Two-sided exact probability of a result this lopsided from a fair coin.
+    """One-sided upper-tail probability of at least ``wins`` from a fair coin.
 
-    Exact rather than a normal approximation: at twenty to sixty trades the
-    approximation is poor precisely where the verdict flips, and ``math.comb``
-    makes the exact sum cheap.
+    Testing for an edge means testing whether win rate beats 50%, not merely
+    deviates from it: a two-sided test would let a statistically significant
+    *losing* win rate clear ``p < ALPHA`` whenever profit factor happens to
+    sit above 1.
     """
     if trades <= 0:
         return 1.0
     total = 2 ** trades
-    observed = abs(wins - trades / 2)
-    tail = sum(
-        comb(trades, k)
-        for k in range(trades + 1)
-        if abs(k - trades / 2) >= observed
-    )
+    tail = sum(comb(trades, k) for k in range(max(wins, 0), trades + 1))
     return min(tail / total, 1.0)
 
 
@@ -110,12 +106,16 @@ def measure(feed, instrument, logic: Logic) -> dict:
     days = series.days
     split = days[int(len(days) * IN_SAMPLE)]
     cash = "INR" if instrument.currency == "INR" else "USD"
+    starting_cash = {cash: Decimal("1000000")}
+    if cash != "USD":
+        # Non-USD runs still need a USD ledger entry for base-currency accounting.
+        starting_cash["USD"] = Decimal("1")
 
     config = BacktestConfig(
         start=days[60],
         end=days[-1],
         base_currency="USD",
-        starting_cash={cash: Decimal("1000000"), "USD": Decimal("1")},
+        starting_cash=starting_cash,
         # Ceilings lifted: this measures whether the rule finds anything, not
         # how a portfolio would have allocated across many names.
         sizing=SizingConfig(max_position_weight=Decimal("1"),
@@ -149,7 +149,7 @@ def measure(feed, instrument, logic: Logic) -> dict:
 
     # An edge has to clear both bars: better than a coin flip on the count,
     # and profitable on the money. Either alone is easy to hit by luck.
-    if p_value < ALPHA and profit_factor is not None and profit_factor > 1:
+    if win_rate > 0.5 and p_value < ALPHA and profit_factor is not None and profit_factor > 1:
         verdict = "evidence"
     elif profit_factor is not None and profit_factor > 1:
         verdict = "profitable_but_unproven"

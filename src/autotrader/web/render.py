@@ -5116,7 +5116,31 @@ SIGNALS_JS = """
   // deployment's Alpaca keys and placed the order without authenticating the
   // caller at all, so anyone who could reach the URL could trade the account.
   // That endpoint is gone; this is the only route now.
+  function sizedQty(order, fallback) {
+    if (order && order.user && typeof order.user.qty === 'number') {
+      return order.user.qty;
+    }
+    return Number(fallback) || 0;
+  }
+
+  function kitePayload(order) {
+    var qty = sizedQty(order, order.kite && order.kite.quantity);
+    if (qty <= 0) return null;
+    var copy = {};
+    for (var k in order.kite) {
+      if (Object.prototype.hasOwnProperty.call(order.kite, k)) copy[k] = order.kite[k];
+    }
+    copy.quantity = qty;
+    return copy;
+  }
+
   function usExecute(order, statusEl) {
+    var qty = sizedQty(order, order.alpaca && order.alpaca.qty);
+    if (qty <= 0) {
+      if (statusEl) statusEl.textContent = 'capital too small for 1 share';
+      return;
+    }
+    var refPrice = order.reference_price || order.price;
     if (statusEl) statusEl.textContent = 'sending…';
     // One key per intended order, generated at the press and reused if the
     // request is retried, so a double-tap cannot become two positions.
@@ -5134,8 +5158,8 @@ SIGNALS_JS = """
         headers: { 'Content-Type': 'application/json', 'Authorization': 'Bearer ' + token },
         body: JSON.stringify({
           action: 'order', provider: 'alpaca',
-          symbol: order.alpaca.symbol, qty: order.alpaca.qty, side: order.alpaca.side,
-          price: order.price, idempotency_key: order.__key
+          symbol: order.alpaca.symbol, qty: qty, side: order.alpaca.side,
+          price: refPrice, idempotency_key: order.__key
         })
       });
     }).then(function (res) {
@@ -5178,7 +5202,8 @@ SIGNALS_JS = """
         (cfg.orders || []).forEach(function (order) {
           var approved = order.governance && order.governance.eligible === true;
           if (approved && order.region === 'india' && order.fresh && order.kite) {
-            basket.push(order.kite);
+            var item = kitePayload(order);
+            if (item) basket.push(item);
           }
         });
         kiteBasket(basket);
@@ -5192,7 +5217,15 @@ SIGNALS_JS = """
         if (denied) denied.textContent = 'WAIT — governance approval missing';
         return;
       }
-      if (parts[0] === 'kite' && order.kite) kiteBasket([order.kite]);
+      if (parts[0] === 'kite' && order.kite) {
+        var item = kitePayload(order);
+        if (!item) {
+          var st = document.querySelector('[data-exec-status="' + parts[1] + '"]');
+          if (st) st.textContent = 'capital too small for 1 share';
+          return;
+        }
+        kiteBasket([item]);
+      }
       if (parts[0] === 'us' && order.alpaca) {
         usExecute(order, document.querySelector('[data-exec-status="' + parts[1] + '"]'));
       }
@@ -6910,6 +6943,7 @@ def render_dashboard(
             "daily_cap": signals.get("daily_cap", {}),
             "starting_cash": signals.get("starting_cash", {}),
             "usdinr": signals.get("usdinr", ""),
+            "governance": signals.get("governance") or {},
             "orders": signals.get("orders", []),
         }
         # <-escape so no substring can terminate the script element early.

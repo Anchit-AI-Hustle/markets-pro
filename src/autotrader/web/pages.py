@@ -205,8 +205,9 @@ do are listed below in full.</p>
   <li>Signing in stores your email address (or phone number, if you use that
       method) and an authentication token, so the same settings appear on another
       device.</li>
-  <li>Two documents are copied to your account: your capital and cap settings, and
-      your paper book. Nothing else.</li>
+  <li>Three documents are copied to your account: your capital and cap settings,
+      your paper book, and your watchlist. Nothing else. (Mobile + PIN accounts
+      stay in this browser only and are never uploaded.)</li>
   <li>Authentication and that storage are provided by Supabase. Row-level security
       means your rows are readable only by you.</li>
   <li>Signing out leaves both copies in place. Ask and they will be deleted.</li>

@@ -55,6 +55,15 @@ def read_spent(root: Path, day: date) -> Decimal:
     return sum((Decimal(r["notional"]) for r in records), Decimal("0"))
 
 
+def read_placed_symbols(root: Path, day: date) -> set[str]:
+    """Symbols already bought today, so re-runs cannot double-buy the same name."""
+    path = _journal_path(root, day)
+    if not path.exists():
+        return set()
+    records = json.loads(path.read_text())
+    return {str(r.get("symbol", "")).upper() for r in records if r.get("symbol")}
+
+
 def append_journal(root: Path, day: date, record: dict) -> None:
     path = _journal_path(root, day)
     path.parent.mkdir(parents=True, exist_ok=True)
@@ -64,19 +73,34 @@ def append_journal(root: Path, day: date, record: dict) -> None:
 
 
 def eligible_orders(snapshot: dict) -> list[dict]:
+    """Fail-closed eligibility: fresh India BUY orders explicitly approved by governance."""
     return [
         order
         for order in snapshot.get("orders", [])
-        if order["region"] == "india" and order["fresh"] and order["side"] == "BUY"
+        if order["region"] == "india"
+        and order["fresh"]
+        and order["side"] == "BUY"
+        and (order.get("governance") or {}).get("eligible") is True
     ]
 
 
-def plan(snapshot: dict, cap: Decimal, spent: Decimal) -> tuple[list[dict], list[str]]:
-    """Fit eligible orders under the remaining cap, in snapshot priority order."""
+def plan(
+    snapshot: dict,
+    cap: Decimal,
+    spent: Decimal,
+    *,
+    placed_symbols: set[str] | None = None,
+) -> tuple[list[dict], list[str]]:
+    """Fit eligible orders under the remaining cap, deduplicated by symbol."""
     accepted: list[dict] = []
     skipped: list[str] = []
+    seen = {s.upper() for s in (placed_symbols or set())}
     remaining = cap - spent
     for order in eligible_orders(snapshot):
+        sym = str(order["symbol"]).upper()
+        if sym in seen:
+            skipped.append(f"{order['symbol']}: already ordered today")
+            continue
         notional = Decimal(order["notional"] or "0")
         if notional <= 0:
             skipped.append(f"{order['symbol']}: no reference notional")
@@ -87,14 +111,20 @@ def plan(snapshot: dict, cap: Decimal, spent: Decimal) -> tuple[list[dict], list
             )
             continue
         accepted.append(order)
+        seen.add(sym)
         remaining -= notional
     return accepted, skipped
 
 
 def place_order(order: dict, api_key: str, access_token: str) -> str:
+    if (order.get("governance") or {}).get("eligible") is not True:
+        raise ExecutionRefused(
+            f"Refusing {order.get('symbol', '?')}: governance approval missing"
+        )
     payload = dict(order["kite"])
     payload.pop("readonly", None)
     payload["validity"] = "DAY"
+    payload.setdefault("tag", f"mp-{str(order.get('symbol', ''))[:16]}")
     data = urllib.parse.urlencode(payload).encode()
     request = urllib.request.Request(
         KITE_ORDERS_URL,
@@ -148,7 +178,8 @@ def main(argv: list[str] | None = None) -> int:
         )
 
     spent = read_spent(args.data, today)
-    accepted, skipped = plan(snapshot, cap, spent)
+    placed = read_placed_symbols(args.data, today)
+    accepted, skipped = plan(snapshot, cap, spent, placed_symbols=placed)
 
     print(f"cap {cap:,.0f} INR, already spent today {spent:,.0f} INR")
     for line in skipped:

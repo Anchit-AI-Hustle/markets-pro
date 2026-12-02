@@ -1,7 +1,7 @@
 {
  "version": 1,
- "generated_at": "2026-12-01T10:20:59+00:00",
- "count": 324,
+ "generated_at": "2026-12-02T10:16:23+00:00",
+ "count": 323,
  "top_stocks": [
   {
    "key": "IN:ANGELONE",
@@ -378,6 +378,40 @@
    }
   },
   {
+   "key": "US:DIS",
+   "symbol": "DIS",
+   "name": "Walt Disney",
+   "region": "us",
+   "sector": "media",
+   "regime": "trending",
+   "signal": "bullish",
+   "signal_strength": 1.0,
+   "volatility_bucket": "medium",
+   "indicators_used": [
+    "supertrend",
+    "macd",
+    "sma_cross"
+   ],
+   "sector_momentum_long": 0.0512,
+   "relative_momentum_long": 0.1444,
+   "score": 0.987,
+   "rationale": "ADX 42 (trending) -> weighting supertrend, macd, sma_cross; +19.6% over ~63d; ATR 2.4% of price",
+   "reading": {
+    "price": 128.59,
+    "rsi": 72.52,
+    "macd_hist": 0.6624,
+    "supertrend_direction": 1,
+    "sma_fast": 112.4704,
+    "sma_slow": 104.5092,
+    "bollinger_pct_b": 1.0774,
+    "adx": 42.44,
+    "atr_pct": 0.0237,
+    "momentum_short": 0.1594,
+    "momentum_long": 0.1956,
+    "annualised_volatility": 0.2424
+   }
+  },
+  {
    "key": "IN:UNIONBANK",
    "symbol": "UNIONBANK",
    "name": "Union Bank of India",
@@ -477,74 +511,6 @@
     "momentum_short": 0.1619,
     "momentum_long": 0.1551,
     "annualised_volatility": 0.3539
-   }
-  },
-  {
-   "key": "US:DIS",
-   "symbol": "DIS",
-   "name": "Walt Disney",
-   "region": "us",
-   "sector": "media",
-   "regime": "trending",
-   "signal": "bullish",
-   "signal_strength": 1.0,
-   "volatility_bucket": "medium",
-   "indicators_used": [
-    "supertrend",
-    "macd",
-    "sma_cross"
-   ],
-   "sector_momentum_long": 0.0701,
-   "relative_momentum_long": 0.1255,
-   "score": 0.9429,
-   "rationale": "ADX 42 (trending) -> weighting supertrend, macd, sma_cross; +19.6% over ~63d; ATR 2.4% of price",
-   "reading": {
-    "price": 128.59,
-    "rsi": 72.52,
-    "macd_hist": 0.6624,
-    "supertrend_direction": 1,
-    "sma_fast": 112.4704,
-    "sma_slow": 104.5092,
-    "bollinger_pct_b": 1.0774,
-    "adx": 42.44,
-    "atr_pct": 0.0237,
-    "momentum_short": 0.1594,
-    "momentum_long": 0.1956,
-    "annualised_volatility": 0.2424
-   }
-  },
-  {
-   "key": "US:WBD",
-   "symbol": "WBD",
-   "name": "Warner Bros Discovery",
-   "region": "us",
-   "sector": "media",
-   "regime": "trending",
-   "signal": "bullish",
-   "signal_strength": 1.0,
-   "volatility_bucket": "low",
-   "indicators_used": [
-    "supertrend",
-    "macd",
-    "sma_cross"
-   ],
-   "sector_momentum_long": 0.0701,
-   "relative_momentum_long": 0.1134,
-   "score": 0.9147,
-   "rationale": "ADX 45 (trending) -> weighting supertrend, macd, sma_cross; +18.4% over ~63d; ATR 0.9% of price",
-   "reading": {
-    "price": 30.95,
-    "rsi": 75.22,
-    "macd_hist": 0.0443,
-    "supertrend_direction": 1,
-    "sma_fast": 28.441,
-    "sma_slow": 27.7021,
-    "bollinger_pct_b": 0.7159,
-    "adx": 44.59,
-    "atr_pct": 0.0094,
-    "momentum_short": 0.0956,
-    "momentum_long": 0.1836,
-    "annualised_volatility": 0.2724
    }
   },
   {
@@ -681,6 +647,40 @@
     "momentum_short": 0.1158,
     "momentum_long": 0.1314,
     "annualised_volatility": 0.269
+   }
+  },
+  {
+   "key": "IN:PRESTIGE",
+   "symbol": "PRESTIGE",
+   "name": "Prestige Estates",
+   "region": "india",
+   "sector": "realty",
+   "regime": "trending",
+   "signal": "bullish",
+   "signal_strength": 1.0,
+   "volatility_bucket": "medium",
+   "indicators_used": [
+    "supertrend",
+    "macd",
+    "sma_cross"
+   ],
+   "sector_momentum_long": 0.0434,
+   "relative_momentum_long": 0.0741,
+   "score": 0.8229,
+   "rationale": "ADX 38 (trending) -> weighting supertrend, macd, sma_cross; +11.7% over ~63d; ATR 3.6% of price",
+   "reading": {
+    "price": 1813.7,
+    "rsi": 64.67,
+    "macd_hist": 17.4366,
+    "supertrend_direction": 1,
+    "sma_fast": 1539.162,
+    "sma_slow": 1488.487,
+    "bollinger_pct_b": 0.8631,
+    "adx": 38.28,
+    "atr_pct": 0.0359,
+    "momentum_short": 0.2604,
+    "momentum_long": 0.1175,
+    "annualised_volatility": 0.4111
    }
   }
  ],
@@ -1060,6 +1060,40 @@
    }
   },
   {
+   "key": "US:DIS",
+   "symbol": "DIS",
+   "name": "Walt Disney",
+   "region": "us",
+   "sector": "media",
+   "regime": "trending",
+   "signal": "bullish",
+   "signal_strength": 1.0,
+   "volatility_bucket": "medium",
+   "indicators_used": [
+    "supertrend",
+    "macd",
+    "sma_cross"
+   ],
+   "sector_momentum_long": 0.0512,
+   "relative_momentum_long": 0.1444,
+   "score": 0.987,
+   "rationale": "ADX 42 (trending) -> weighting supertrend, macd, sma_cross; +19.6% over ~63d; ATR 2.4% of price",
+   "reading": {
+    "price": 128.59,
+    "rsi": 72.52,
+    "macd_hist": 0.6624,
+    "supertrend_direction": 1,
+    "sma_fast": 112.4704,
+    "sma_slow": 104.5092,
+    "bollinger_pct_b": 1.0774,
+    "adx": 42.44,
+    "atr_pct": 0.0237,
+    "momentum_short": 0.1594,
+    "momentum_long": 0.1956,
+    "annualised_volatility": 0.2424
+   }
+  },
+  {
    "key": "IN:UNIONBANK",
    "symbol": "UNIONBANK",
    "name": "Union Bank of India",
@@ -1159,74 +1193,6 @@
     "momentum_short": 0.1619,
     "momentum_long": 0.1551,
     "annualised_volatility": 0.3539
-   }
-  },
-  {
-   "key": "US:DIS",
-   "symbol": "DIS",
-   "name": "Walt Disney",
-   "region": "us",
-   "sector": "media",
-   "regime": "trending",
-   "signal": "bullish",
-   "signal_strength": 1.0,
-   "volatility_bucket": "medium",
-   "indicators_used": [
-    "supertrend",
-    "macd",
-    "sma_cross"
-   ],
-   "sector_momentum_long": 0.0701,
-   "relative_momentum_long": 0.1255,
-   "score": 0.9429,
-   "rationale": "ADX 42 (trending) -> weighting supertrend, macd, sma_cross; +19.6% over ~63d; ATR 2.4% of price",
-   "reading": {
-    "price": 128.59,
-    "rsi": 72.52,
-    "macd_hist": 0.6624,
-    "supertrend_direction": 1,
-    "sma_fast": 112.4704,
-    "sma_slow": 104.5092,
-    "bollinger_pct_b": 1.0774,
-    "adx": 42.44,
-    "atr_pct": 0.0237,
-    "momentum_short": 0.1594,
-    "momentum_long": 0.1956,
-    "annualised_volatility": 0.2424
-   }
-  },
-  {
-   "key": "US:WBD",
-   "symbol": "WBD",
-   "name": "Warner Bros Discovery",
-   "region": "us",
-   "sector": "media",
-   "regime": "trending",
-   "signal": "bullish",
-   "signal_strength": 1.0,
-   "volatility_bucket": "low",
-   "indicators_used": [
-    "supertrend",
-    "macd",
-    "sma_cross"
-   ],
-   "sector_momentum_long": 0.0701,
-   "relative_momentum_long": 0.1134,
-   "score": 0.9147,
-   "rationale": "ADX 45 (trending) -> weighting supertrend, macd, sma_cross; +18.4% over ~63d; ATR 0.9% of price",
-   "reading": {
-    "price": 30.95,
-    "rsi": 75.22,
-    "macd_hist": 0.0443,
-    "supertrend_direction": 1,
-    "sma_fast": 28.441,
-    "sma_slow": 27.7021,
-    "bollinger_pct_b": 0.7159,
-    "adx": 44.59,
-    "atr_pct": 0.0094,
-    "momentum_short": 0.0956,
-    "momentum_long": 0.1836,
-    "annualised_volatility": 0.2724
    }
   },
   {
@@ -1957,8 +1923,8 @@
     "macd",
     "sma_cross"
    ],
-   "sector_momentum_long": 0.0701,
-   "relative_momentum_long": 0.2652,
+   "sector_momentum_long": 0.0512,
+   "relative_momentum_long": 0.2841,
    "score": 0.5667,
    "rationale": "ADX 56 (trending) -> weighting supertrend, macd, sma_cross; +33.5% over ~63d; ATR 3.7% of price",
    "reading": {
@@ -1991,8 +1957,8 @@
     "macd",
     "sma_cross"
    ],
-   "sector_momentum_long": 0.0701,
-   "relative_momentum_long": 0.3332,
+   "sector_momentum_long": 0.0512,
+   "relative_momentum_long": 0.3521,
    "score": 0.5667,
    "rationale": "ADX 30 (trending) -> weighting supertrend, macd, sma_cross; +40.3% over ~63d; ATR 4.8% of price",
    "reading": {
@@ -5959,6 +5925,40 @@
    }
   },
   {
+   "key": "US:CMCSA",
+   "symbol": "CMCSA",
+   "name": "Comcast",
+   "region": "us",
+   "sector": "media",
+   "regime": "trending",
+   "signal": "bullish",
+   "signal_strength": 0.3333,
+   "volatility_bucket": "medium",
+   "indicators_used": [
+    "supertrend",
+    "macd",
+    "sma_cross"
+   ],
+   "sector_momentum_long": 0.0512,
+   "relative_momentum_long": -0.0895,
+   "score": 0.0078,
+   "rationale": "ADX 32 (trending) -> weighting supertrend, macd, sma_cross; -3.8% over ~63d; ATR 2.7% of price",
+   "reading": {
+    "price": 25.6,
+    "rsi": 61.83,
+    "macd_hist": 0.0211,
+    "supertrend_direction": 1,
+    "sma_fast": 23.0958,
+    "sma_slow": 25.587,
+    "bollinger_pct_b": 0.774,
+    "adx": 31.78,
+    "atr_pct": 0.0268,
+    "momentum_short": 0.1495,
+    "momentum_long": -0.0383,
+    "annualised_volatility": 0.3165
+   }
+  },
+  {
    "key": "IN:NBCC",
    "symbol": "NBCC",
    "name": "NBCC India",
@@ -6422,40 +6422,6 @@
     "momentum_short": 0.0968,
     "momentum_long": -0.0985,
     "annualised_volatility": 0.3363
-   }
-  },
-  {
-   "key": "US:CMCSA",
-   "symbol": "CMCSA",
-   "name": "Comcast",
-   "region": "us",
-   "sector": "media",
-   "regime": "trending",
-   "signal": "bullish",
-   "signal_strength": 0.3333,
-   "volatility_bucket": "medium",
-   "indicators_used": [
-    "supertrend",
-    "macd",
-    "sma_cross"
-   ],
-   "sector_momentum_long": 0.0701,
-   "relative_momentum_long": -0.1084,
-   "score": -0.0364,
-   "rationale": "ADX 32 (trending) -> weighting supertrend, macd, sma_cross; -3.8% over ~63d; ATR 2.7% of price",
-   "reading": {
-    "price": 25.6,
-    "rsi": 61.83,
-    "macd_hist": 0.0211,
-    "supertrend_direction": 1,
-    "sma_fast": 23.0958,
-    "sma_slow": 25.587,
-    "bollinger_pct_b": 0.774,
-    "adx": 31.78,
-    "atr_pct": 0.0268,
-    "momentum_short": 0.1495,
-    "momentum_long": -0.0383,
-    "annualised_volatility": 0.3165
    }
   },
   {
@@ -9471,8 +9437,8 @@
     "rsi",
     "bollinger_pct_b"
    ],
-   "sector_momentum_long": 0.0701,
-   "relative_momentum_long": -0.4186,
+   "sector_momentum_long": 0.0512,
+   "relative_momentum_long": -0.3996,
    "score": -0.2763,
    "rationale": "ADX 19 (ranging) -> weighting rsi, bollinger_pct_b; -34.8% over ~63d; ATR 4.2% of price",
    "reading": {
@@ -10910,8 +10876,8 @@
     "macd",
     "sma_cross"
    ],
-   "sector_momentum_long": 0.0701,
-   "relative_momentum_long": -0.3103,
+   "sector_momentum_long": 0.0512,
+   "relative_momentum_long": -0.2914,
    "score": -0.5667,
    "rationale": "ADX 27 (trending) -> weighting supertrend, macd, sma_cross; -24.0% over ~63d; ATR 3.2% of price",
    "reading": {
@@ -11544,9 +11510,9 @@
  "top_industries": [
   {
    "sector": "media",
-   "count": 7,
-   "avg_momentum_long": 0.0701,
-   "avg_score": 0.3017
+   "count": 6,
+   "avg_momentum_long": 0.0512,
+   "avg_score": 0.2142
   },
   {
    "sector": "pharma",

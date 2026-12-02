@@ -17,6 +17,7 @@ one is not.
 from __future__ import annotations
 
 import json
+import os
 import time
 import urllib.error
 import urllib.request
@@ -24,7 +25,9 @@ from pathlib import Path
 
 #: SEC requires a declaring User-Agent with a contact address, and asks for no
 #: more than ten requests a second. The nightly job makes about twenty.
-_USER_AGENT = "MarketsPro/1.0 (anchit.tandon@gmail.com)"
+_USER_AGENT = os.environ.get(
+    "SEC_USER_AGENT", "MarketsPro/1.0 (https://markets-pro.anchit-tandon.com)"
+)
 _TICKERS_URL = "https://www.sec.gov/files/company_tickers.json"
 _FACTS_URL = "https://data.sec.gov/api/xbrl/companyfacts/CIK{cik:010d}.json"
 

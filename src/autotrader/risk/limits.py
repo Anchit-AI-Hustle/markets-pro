@@ -185,6 +185,7 @@ class RiskManager:
         prices: Mapping[str, Decimal],
         fx: FXRates,
         is_exit: bool,
+        stops: Mapping[str, Decimal] | None = None,
     ) -> RiskDecision:
         """Run every applicable check. Exits bypass entry-only limits."""
         decision = self._check_market_rules(order, day, portfolio, market)
@@ -207,6 +208,11 @@ class RiskManager:
             self._check_exposure,
         ):
             decision = check(order, portfolio, market, price, prices, fx)
+            if not decision.allowed:
+                return self._record(day, order, decision)
+
+        if stops is not None:
+            decision = self._check_heat(order, portfolio, price, prices, fx, stops)
             if not decision.allowed:
                 return self._record(day, order, decision)
 
@@ -361,6 +367,45 @@ class RiskManager:
                 "max_leverage",
                 f"gross leverage would reach {leverage:.2f}x, limit "
                 f"{self.config.max_gross_leverage:.2f}x",
+            )
+        signed = incoming.amount if order.side is Side.BUY else -incoming.amount
+        net_after = abs(portfolio.positions_value(prices, fx).amount + signed)
+        net_ratio = net_after / equity.amount
+        if net_ratio > self.config.max_net_exposure:
+            return RiskDecision.deny(
+                "max_net_exposure",
+                f"net exposure would reach {net_ratio:.2f}x, limit "
+                f"{self.config.max_net_exposure:.2f}x",
+            )
+        return RiskDecision.ok()
+
+    def _check_heat(
+        self,
+        order: Order,
+        portfolio: Portfolio,
+        price: Decimal,
+        prices: Mapping[str, Decimal],
+        fx: FXRates,
+        stops: Mapping[str, Decimal],
+    ) -> RiskDecision:
+        if order.stop_loss is None:
+            return RiskDecision.ok()
+        equity = portfolio.total_equity(prices, fx)
+        if equity.amount <= 0:
+            return RiskDecision.deny("no_equity", "portfolio equity is not positive")
+        current = self.portfolio_heat(portfolio, stops, prices, fx)
+        per_unit = abs(to_decimal(price) - to_decimal(order.stop_loss))
+        incoming_local = per_unit * order.quantity * order.instrument.multiplier
+        incoming_base = fx.convert(
+            Money(incoming_local, order.instrument.currency),
+            portfolio.base_currency,
+        ).amount
+        projected = current + (incoming_base / equity.amount)
+        if projected > self.config.max_portfolio_heat:
+            return RiskDecision.deny(
+                "max_portfolio_heat",
+                f"portfolio heat would reach {projected:.1%}, limit "
+                f"{self.config.max_portfolio_heat:.1%}",
             )
         return RiskDecision.ok()
 

@@ -392,8 +392,13 @@ def _govern_orders(
     # now nothing read it: the Evidence tab said "no demonstrated edge" while
     # the dashboard suggested trades from the very rules that earned it.
     ev_settings = settings.get("evidence_gate") or {}
+    study_raw = Path(ev_settings.get("study", "data/research/fitness.json"))
+    if not study_raw.is_absolute() and not study_raw.exists():
+        repo_candidate = Path(__file__).resolve().parents[3] / study_raw
+        if repo_candidate.exists():
+            study_raw = repo_candidate
     evidence_gate = EvidenceGate.from_study(
-        ev_settings.get("study", "data/research/fitness.json"),
+        study_raw,
         minimum=ev_settings.get("minimum", "evidence"),
         enabled=bool(ev_settings.get("enabled", True)),
     )
@@ -421,6 +426,10 @@ def _govern_orders(
         minimum_confidence=min_confidence,
         minimum_reward_risk=min_rr,
     )
+    by_sig = {
+        (order.instrument.key, order.horizon.value, order.side.name): order
+        for order in engine.pending_orders
+    }
     by_key = {order.instrument.key: order for order in engine.pending_orders}
 
     # Existing positions consume the loss budget before a new order gets a
@@ -442,7 +451,9 @@ def _govern_orders(
     approved = 0
 
     for row in rows:
-        order = by_key.get(row["key"])
+        order = by_sig.get((row["key"], row.get("horizon"), row.get("side"))) or by_key.get(
+            row["key"]
+        )
         reasons: list[str] = []
         desks: list[DeskVote] = []
         if order is None:
@@ -458,6 +469,7 @@ def _govern_orders(
         entry = Decimal(str(row["reference_price"])) if row.get("reference_price") else Decimal("0")
         quantity = Decimal(str(row["quantity"]))
         confidence = Decimal(str(row.get("signal_strength") or "0"))
+        is_exit = order.reason.startswith("exit:") or engine._is_reducing(order)
         series = feed.data.get(row["key"])
         latest_day = series.last_day.isoformat() if series is not None and len(series) else ""
         warnings = [
@@ -465,14 +477,19 @@ def _govern_orders(
             for issue in check_sanity(entry_for_key(row["key"]), series)
             if latest_day and latest_day in issue.detail
         ]
-        data_ok = bool(row.get("fresh")) and not warnings
+        # Risk-reducing exits must not be blocked merely because another market
+        # in a different timezone closed one session ahead.
+        data_ok = (bool(row.get("fresh")) or is_exit) and not warnings
         desks.append(DeskVote(
             "data",
             VoteState.PASS if data_ok else VoteState.FAIL,
-            reason="; ".join(warnings) or ("fresh" if data_ok else "stale signal"),
+            reason="; ".join(warnings) or (
+                "fresh" if row.get("fresh") else (
+                    "risk-reducing exit" if is_exit else "stale signal"
+                )
+            ),
         ))
 
-        is_exit = order.reason.startswith("exit:") or engine._is_reducing(order)
         risk_ok = is_exit or not engine.risk.entries_halted
         desks.append(DeskVote(
             "risk",
@@ -496,6 +513,7 @@ def _govern_orders(
             prices=engine.last_prices,
             fx=feed.fx,
             is_exit=is_exit,
+            stops=stops,
         )
         desks.append(DeskVote(
             "portfolio",

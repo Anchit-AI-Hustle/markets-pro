@@ -476,7 +476,7 @@ AUTH_JS = """
         renderAccountPanel();
       });
     }).catch(function () {
-      pip('ok');
+      pip('error');
       renderAccountPanel();
     });
   }
@@ -562,20 +562,27 @@ AUTH_JS = """
       panel.appendChild(cta);
       return;
     }
+    var isLocal = session.access_token && session.access_token.indexOf('local_') === 0;
     var marks = syncedAt();
     var last = DOCS.map(function (d) { return marks[d.key]; })
                    .filter(Boolean).sort().pop();
+    var syncHeading = isLocal ? 'Saved in this browser' : 'Synced to your account';
+    var syncDetail = isLocal
+      ? 'Your settings, paper book and watchlist are stored locally in this ' +
+        'browser only (PIN sign-in does not sync across devices or connect to ' +
+        'broker APIs).'
+      : 'Your capital and cap settings, paper book and watchlist are copied to ' +
+        'your account whenever they change. Nothing else leaves this browser ' +
+        '&mdash; there is no broker connection behind this sign-in, and no ' +
+        'real money can move through it.';
     panel.innerHTML =
       '<div class="row"><span class="muted">Signed in as</span>' +
       '<span class="val"></span></div>' +
-      '<div class="row"><span class="muted">Synced to your account</span>' +
+      '<div class="row"><span class="muted">' + syncHeading + '</span>' +
       '<span class="val">' + (DOCS.length) + ' documents' +
       (last ? ' &middot; last ' + new Date(last).toLocaleString() : '') +
       '</span></div>' +
-      '<p class="muted">Your capital and cap settings and your paper book are ' +
-      'copied to your account whenever they change. Nothing else leaves this ' +
-      'browser &mdash; there is no broker connection behind this sign-in, and ' +
-      'no real money can move through it.</p>';
+      '<p class="muted">' + syncDetail + '</p>';
     // textContent, not markup: an address is user-supplied and has no business
     // being parsed as HTML.
     panel.querySelector('.val').textContent =
@@ -654,7 +661,7 @@ AUTH_JS = """
         say('Account already exists for this number. Switch to Sign in.', 'error');
         return;
       }
-      var pinH = Math.abs(hashPin(phone, pin)).toString(36);
+      var pinH = hashPin(phone, pin).replace(/^pin_/, '');
       var userId = 'usr_' + pinH + '_' + Date.now().toString(36);
       users[phone] = {
         id: userId,

@@ -174,6 +174,12 @@ class StateTest(unittest.TestCase):
         self.assertEqual(len(messages), 1)
 
 
+    def test_empty_secret_never_verifies(self):
+        forged = relay.sign_state("user-1", "kite", "")
+        with self.assertRaises(relay.RelayError):
+            relay.verify_state(forged, "")
+
+
 class OrderValidationTest(unittest.TestCase):
     def test_accepts_ordinary_symbols(self):
         for symbol in ("RELIANCE", "TCS", "M&M", "BAJAJ-AUTO", "BRK.B"):
@@ -382,7 +388,8 @@ class ReservationTest(unittest.TestCase):
     """
 
     ARMED = {"BROKER_ORDERS_LIVE": "true", "DAILY_CAP_USD": "1000",
-             "ALPACA_KEY_ID": KEY, "ALPACA_SECRET_KEY": SECRET}
+             "ALPACA_KEY_ID": KEY, "ALPACA_SECRET_KEY": SECRET,
+             "ALPACA_OWNER_USER_ID": "u"}
 
     def test_the_journal_is_written_before_the_broker_is_contacted(self):
         order_of_events = []
@@ -412,6 +419,43 @@ class ReservationTest(unittest.TestCase):
                                   qty=1, side="buy", price="100",
                                   idempotency_key="key-1")
         self.assertEqual(released, ["key-1"])
+
+    def test_alpaca_refuses_non_owner_or_unset_owner(self):
+        with mock.patch.dict("os.environ", {**self.ARMED, "ALPACA_OWNER_USER_ID": ""}, clear=False):
+            with self.assertRaises(relay.RelayError) as raised:
+                relay.place_order(user_id="stranger", provider_name="alpaca",
+                                  symbol="AAPL", qty=1, side="buy", price="100")
+        self.assertEqual(raised.exception.status, 403)
+        with mock.patch.dict("os.environ", self.ARMED, clear=False):
+            with self.assertRaises(relay.RelayError) as raised:
+                relay.place_order(user_id="stranger", provider_name="alpaca",
+                                  symbol="AAPL", qty=1, side="buy", price="100")
+        self.assertEqual(raised.exception.status, 403)
+
+    def test_lowball_client_price_cannot_bypass_cap(self):
+        with mock.patch.dict("os.environ", self.ARMED, clear=False), \
+             mock.patch.object(relay, "spent_today", return_value=Decimal("0")), \
+             mock.patch.object(relay, "_cached_close", return_value=Decimal("250")):
+            with self.assertRaises(relay.RelayError) as raised:
+                relay.place_order(user_id="u", provider_name="alpaca",
+                                  symbol="AAPL", qty=10, side="buy", price="0.01")
+        self.assertEqual(raised.exception.status, 403)
+        self.assertIn("daily cap", raised.exception.message)
+
+    def test_network_error_releases_reservation(self):
+        released = []
+        with mock.patch.dict("os.environ", self.ARMED, clear=False), \
+             mock.patch.object(relay, "spent_today", return_value=Decimal("0")), \
+             mock.patch.object(relay, "journal"), \
+             mock.patch.object(relay, "release",
+                               side_effect=lambda key, reason: released.append(key)), \
+             mock.patch.object(relay, "fetch", side_effect=OSError("timeout")):
+            with self.assertRaises(relay.RelayError) as raised:
+                relay.place_order(user_id="u", provider_name="alpaca", symbol="AAPL",
+                                  qty=1, side="buy", price="100",
+                                  idempotency_key="key-net")
+        self.assertEqual(raised.exception.status, 502)
+        self.assertEqual(released, ["key-net"])
 
 
 class IdempotencyTest(unittest.TestCase):

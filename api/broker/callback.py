@@ -39,7 +39,10 @@ class handler(BaseHTTPRequestHandler):
             urllib.parse.parse_qs(urllib.parse.urlparse(self.path).query).items()
         }
         try:
-            user_id, name = relay.verify_state(params.get("state", ""), _state_secret())
+            secret = _state_secret()
+            if not secret:
+                raise relay.RelayError(503, "broker linking is not configured")
+            user_id, name = relay.verify_state(params.get("state", ""), secret)
             provider = PROVIDERS.get(name)
             if provider is None:
                 raise relay.RelayError(400, "unknown broker")

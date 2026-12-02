@@ -20,7 +20,7 @@ from http.server import BaseHTTPRequestHandler
 
 _SPARK_URL = "https://query1.finance.yahoo.com/v8/finance/spark?symbols={symbols}&range=1d&interval=5m"
 _USER_AGENT = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36"
-_SYMBOL_RE = re.compile(r"^[A-Z0-9][A-Z0-9.\-=]{0,14}$")
+_SYMBOL_RE = re.compile(r"^[\^A-Z0-9][A-Z0-9&.\-=]{0,14}$")
 _MAX_SYMBOLS = 25
 
 

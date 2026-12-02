@@ -708,12 +708,6 @@
     "kind": "equity"
   },
   {
-    "symbol": "WBD",
-    "name": "Warner Bros Discovery",
-    "sector": "media",
-    "kind": "equity"
-  },
-  {
     "symbol": "NEE",
     "name": "NextEra Energy",
     "sector": "utilities",

@@ -178,7 +178,12 @@ class EvidenceDataTest(unittest.TestCase):
 
     def test_the_headline_count_matches_the_records(self):
         results = self.fitness.get("results") or {}
-        counted = sum(len(r.get("logics") or []) for r in results.values())
+        counted = sum(
+            1
+            for r in results.values()
+            for logic in (r.get("logics") or [])
+            if logic.get("verdict") != "no_history"
+        )
         self.assertEqual(counted, self.fitness.get("tests_run"),
                          "the study's own test count disagrees with its records")
 
