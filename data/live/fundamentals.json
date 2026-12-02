@@ -16580,7 +16580,7 @@
    "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000019617&type=10-K"
   },
   "US:BAC": {
-   "entity": "BofA Finance LLC",
+   "entity": "BANK OF AMERICA CORP /DE/",
    "series": {
     "revenue": [
      {
@@ -62262,7 +62262,6 @@
   }
  },
  "unavailable": {
-  "US:WBD": "no SEC filer matches this ticker",
   "US:SPY": "GET https://data.sec.gov/api/xbrl/companyfacts/CIK0000884394.json failed: HTTP Error 404: Not Found",
   "US:QQQ": "no SEC filer matches this ticker",
   "US:IWM": "no SEC filer matches this ticker",
