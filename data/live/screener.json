@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-04T21:38:15+00:00",
+ "generated_at": "2026-12-05T03:15:51+00:00",
  "count": 323,
  "top_stocks": [
   {
@@ -52,8 +52,8 @@
     "macd",
     "sma_cross"
    ],
-   "sector_momentum_long": -0.0642,
-   "relative_momentum_long": 0.1763,
+   "sector_momentum_long": -0.0623,
+   "relative_momentum_long": 0.1744,
    "score": 1.0,
    "rationale": "ADX 31 (trending) -> weighting supertrend, macd, sma_cross; +11.2% over ~63d; ATR 2.3% of price",
    "reading": {
@@ -256,8 +256,8 @@
     "macd",
     "sma_cross"
    ],
-   "sector_momentum_long": -0.0071,
-   "relative_momentum_long": 0.1874,
+   "sector_momentum_long": -0.0064,
+   "relative_momentum_long": 0.1867,
    "score": 1.0,
    "rationale": "ADX 31 (trending) -> weighting supertrend, macd, sma_cross; +18.0% over ~63d; ATR 2.2% of price",
    "reading": {
@@ -336,7 +336,7 @@
     "sma_fast": 176.4166,
     "sma_slow": 163.779,
     "bollinger_pct_b": 0.8089,
-    "adx": 27.7,
+    "adx": 27.71,
     "atr_pct": 0.0223,
     "momentum_short": -0.0098,
     "momentum_long": 0.1393,
@@ -506,7 +506,7 @@
     "sma_fast": 404.7732,
     "sma_slow": 353.7434,
     "bollinger_pct_b": 0.7738,
-    "adx": 27.39,
+    "adx": 27.4,
     "atr_pct": 0.02,
     "momentum_short": -0.0128,
     "momentum_long": 0.149,
@@ -574,7 +574,7 @@
     "sma_fast": 339.7656,
     "sma_slow": 332.0439,
     "bollinger_pct_b": 0.8366,
-    "adx": 29.74,
+    "adx": 29.75,
     "atr_pct": 0.0239,
     "momentum_short": -0.0028,
     "momentum_long": 0.0863,
@@ -630,9 +630,9 @@
     "macd",
     "sma_cross"
    ],
-   "sector_momentum_long": -0.0642,
-   "relative_momentum_long": 0.0805,
-   "score": 0.8378,
+   "sector_momentum_long": -0.0623,
+   "relative_momentum_long": 0.0786,
+   "score": 0.8334,
    "rationale": "ADX 41 (trending) -> weighting supertrend, macd, sma_cross; +1.6% over ~63d; ATR 2.4% of price",
    "reading": {
     "price": 8100.0,
@@ -734,8 +734,8 @@
     "macd",
     "sma_cross"
    ],
-   "sector_momentum_long": -0.0642,
-   "relative_momentum_long": 0.1763,
+   "sector_momentum_long": -0.0623,
+   "relative_momentum_long": 0.1744,
    "score": 1.0,
    "rationale": "ADX 31 (trending) -> weighting supertrend, macd, sma_cross; +11.2% over ~63d; ATR 2.3% of price",
    "reading": {
@@ -938,8 +938,8 @@
     "macd",
     "sma_cross"
    ],
-   "sector_momentum_long": -0.0071,
-   "relative_momentum_long": 0.1874,
+   "sector_momentum_long": -0.0064,
+   "relative_momentum_long": 0.1867,
    "score": 1.0,
    "rationale": "ADX 31 (trending) -> weighting supertrend, macd, sma_cross; +18.0% over ~63d; ATR 2.2% of price",
    "reading": {
@@ -1018,7 +1018,7 @@
     "sma_fast": 176.4166,
     "sma_slow": 163.779,
     "bollinger_pct_b": 0.8089,
-    "adx": 27.7,
+    "adx": 27.71,
     "atr_pct": 0.0223,
     "momentum_short": -0.0098,
     "momentum_long": 0.1393,
@@ -1188,7 +1188,7 @@
     "sma_fast": 404.7732,
     "sma_slow": 353.7434,
     "bollinger_pct_b": 0.7738,
-    "adx": 27.39,
+    "adx": 27.4,
     "atr_pct": 0.02,
     "momentum_short": -0.0128,
     "momentum_long": 0.149,
@@ -1256,7 +1256,7 @@
     "sma_fast": 339.7656,
     "sma_slow": 332.0439,
     "bollinger_pct_b": 0.8366,
-    "adx": 29.74,
+    "adx": 29.75,
     "atr_pct": 0.0239,
     "momentum_short": -0.0028,
     "momentum_long": 0.0863,
@@ -1312,9 +1312,9 @@
     "macd",
     "sma_cross"
    ],
-   "sector_momentum_long": -0.0642,
-   "relative_momentum_long": 0.0805,
-   "score": 0.8378,
+   "sector_momentum_long": -0.0623,
+   "relative_momentum_long": 0.0786,
+   "score": 0.8334,
    "rationale": "ADX 41 (trending) -> weighting supertrend, macd, sma_cross; +1.6% over ~63d; ATR 2.4% of price",
    "reading": {
     "price": 8100.0,
@@ -2464,9 +2464,9 @@
     "rsi",
     "bollinger_pct_b"
    ],
-   "sector_momentum_long": -0.0642,
-   "relative_momentum_long": 0.1051,
-   "score": 0.5021,
+   "sector_momentum_long": -0.0623,
+   "relative_momentum_long": 0.1032,
+   "score": 0.4977,
    "rationale": "ADX 21 (ranging) -> weighting rsi, bollinger_pct_b; +4.1% over ~63d; ATR 2.8% of price",
    "reading": {
     "price": 4375.0,
@@ -2498,9 +2498,9 @@
     "macd",
     "sma_cross"
    ],
-   "sector_momentum_long": -0.0071,
-   "relative_momentum_long": 0.1205,
-   "score": 0.4979,
+   "sector_momentum_long": -0.0064,
+   "relative_momentum_long": 0.1198,
+   "score": 0.4962,
    "rationale": "ADX 30 (trending) -> weighting supertrend, macd, sma_cross; +11.3% over ~63d; ATR 2.2% of price",
    "reading": {
     "price": 192.28,
@@ -3282,8 +3282,8 @@
     "sma_fast": 82.0632,
     "sma_slow": 87.0148,
     "bollinger_pct_b": 0.9001,
-    "adx": 32.38,
-    "atr_pct": 0.0173,
+    "adx": 32.4,
+    "atr_pct": 0.0174,
     "momentum_short": -0.0114,
     "momentum_long": 0.0481,
     "annualised_volatility": 0.2088
@@ -3390,40 +3390,6 @@
    }
   },
   {
-   "key": "US:XOM",
-   "symbol": "XOM",
-   "name": "Exxon Mobil",
-   "region": "us",
-   "sector": "energy",
-   "regime": "trending",
-   "signal": "bullish",
-   "signal_strength": 0.3333,
-   "volatility_bucket": "medium",
-   "indicators_used": [
-    "supertrend",
-    "macd",
-    "sma_cross"
-   ],
-   "sector_momentum_long": -0.0071,
-   "relative_momentum_long": 0.0248,
-   "score": 0.2746,
-   "rationale": "ADX 26 (trending) -> weighting supertrend, macd, sma_cross; +1.8% over ~63d; ATR 2.2% of price",
-   "reading": {
-    "price": 162.3,
-    "rsi": 44.74,
-    "macd_hist": 0.2757,
-    "supertrend_direction": -1,
-    "sma_fast": 168.915,
-    "sma_slow": 157.2934,
-    "bollinger_pct_b": 0.4561,
-    "adx": 26.06,
-    "atr_pct": 0.0223,
-    "momentum_short": -0.0412,
-    "momentum_long": 0.0177,
-    "annualised_volatility": 0.2619
-   }
-  },
-  {
    "key": "US:PEP",
    "symbol": "PEP",
    "name": "PepsiCo",
@@ -3488,6 +3454,40 @@
     "momentum_short": 0.0638,
     "momentum_long": 0.0573,
     "annualised_volatility": 0.3042
+   }
+  },
+  {
+   "key": "US:XOM",
+   "symbol": "XOM",
+   "name": "Exxon Mobil",
+   "region": "us",
+   "sector": "energy",
+   "regime": "trending",
+   "signal": "bullish",
+   "signal_strength": 0.3333,
+   "volatility_bucket": "medium",
+   "indicators_used": [
+    "supertrend",
+    "macd",
+    "sma_cross"
+   ],
+   "sector_momentum_long": -0.0064,
+   "relative_momentum_long": 0.0241,
+   "score": 0.273,
+   "rationale": "ADX 26 (trending) -> weighting supertrend, macd, sma_cross; +1.8% over ~63d; ATR 2.2% of price",
+   "reading": {
+    "price": 162.3,
+    "rsi": 44.74,
+    "macd_hist": 0.2757,
+    "supertrend_direction": -1,
+    "sma_fast": 168.915,
+    "sma_slow": 157.2934,
+    "bollinger_pct_b": 0.4561,
+    "adx": 26.07,
+    "atr_pct": 0.0223,
+    "momentum_short": -0.0412,
+    "momentum_long": 0.0177,
+    "annualised_volatility": 0.2619
    }
   },
   {
@@ -3992,39 +3992,6 @@
    }
   },
   {
-   "key": "IN:MOTHERSON",
-   "symbol": "MOTHERSON",
-   "name": "Samvardhana Motherson",
-   "region": "india",
-   "sector": "auto",
-   "regime": "ranging",
-   "signal": "neutral",
-   "signal_strength": 0.129,
-   "volatility_bucket": "medium",
-   "indicators_used": [
-    "rsi",
-    "bollinger_pct_b"
-   ],
-   "sector_momentum_long": -0.0642,
-   "relative_momentum_long": 0.0504,
-   "score": 0.2014,
-   "rationale": "ADX 9 (ranging) -> weighting rsi, bollinger_pct_b; -1.4% over ~63d; ATR 3.5% of price",
-   "reading": {
-    "price": 163.32,
-    "rsi": 49.39,
-    "macd_hist": -0.0891,
-    "supertrend_direction": 1,
-    "sma_fast": 161.2848,
-    "sma_slow": 145.1308,
-    "bollinger_pct_b": 0.3771,
-    "adx": 9.26,
-    "atr_pct": 0.0348,
-    "momentum_short": 0.0207,
-    "momentum_long": -0.0138,
-    "annualised_volatility": 0.3738
-   }
-  },
-  {
    "key": "US:META",
    "symbol": "META",
    "name": "Meta Platforms",
@@ -4055,6 +4022,39 @@
     "momentum_short": -0.0068,
     "momentum_long": 0.0145,
     "annualised_volatility": 0.4842
+   }
+  },
+  {
+   "key": "IN:MOTHERSON",
+   "symbol": "MOTHERSON",
+   "name": "Samvardhana Motherson",
+   "region": "india",
+   "sector": "auto",
+   "regime": "ranging",
+   "signal": "neutral",
+   "signal_strength": 0.129,
+   "volatility_bucket": "medium",
+   "indicators_used": [
+    "rsi",
+    "bollinger_pct_b"
+   ],
+   "sector_momentum_long": -0.0623,
+   "relative_momentum_long": 0.0485,
+   "score": 0.197,
+   "rationale": "ADX 9 (ranging) -> weighting rsi, bollinger_pct_b; -1.4% over ~63d; ATR 3.5% of price",
+   "reading": {
+    "price": 163.32,
+    "rsi": 49.39,
+    "macd_hist": -0.0891,
+    "supertrend_direction": 1,
+    "sma_fast": 161.2848,
+    "sma_slow": 145.1308,
+    "bollinger_pct_b": 0.3771,
+    "adx": 9.26,
+    "atr_pct": 0.0348,
+    "momentum_short": 0.0207,
+    "momentum_long": -0.0138,
+    "annualised_volatility": 0.3738
    }
   },
   {
@@ -4170,9 +4170,9 @@
     "rsi",
     "bollinger_pct_b"
    ],
-   "sector_momentum_long": -0.0071,
-   "relative_momentum_long": -0.0724,
-   "score": 0.1804,
+   "sector_momentum_long": -0.0064,
+   "relative_momentum_long": -0.0731,
+   "score": 0.1788,
    "rationale": "ADX 18 (ranging) -> weighting rsi, bollinger_pct_b; -7.9% over ~63d; ATR 2.6% of price",
    "reading": {
     "price": 292.4,
@@ -4391,39 +4391,6 @@
    }
   },
   {
-   "key": "IN:HEROMOTOCO",
-   "symbol": "HEROMOTOCO",
-   "name": "Hero MotoCorp",
-   "region": "india",
-   "sector": "auto",
-   "regime": "ranging",
-   "signal": "neutral",
-   "signal_strength": 0.1183,
-   "volatility_bucket": "medium",
-   "indicators_used": [
-    "rsi",
-    "bollinger_pct_b"
-   ],
-   "sector_momentum_long": -0.0642,
-   "relative_momentum_long": 0.0386,
-   "score": 0.1669,
-   "rationale": "ADX 17 (ranging) -> weighting rsi, bollinger_pct_b; -2.6% over ~63d; ATR 2.8% of price",
-   "reading": {
-    "price": 5413.0,
-    "rsi": 49.29,
-    "macd_hist": -26.4204,
-    "supertrend_direction": 1,
-    "sma_fast": 5296.58,
-    "sma_slow": 5253.5385,
-    "bollinger_pct_b": 0.3888,
-    "adx": 17.26,
-    "atr_pct": 0.0281,
-    "momentum_short": 0.0213,
-    "momentum_long": -0.0256,
-    "annualised_volatility": 0.306
-   }
-  },
-  {
    "key": "IN:ADANIENT",
    "symbol": "ADANIENT",
    "name": "Adani Enterprises",
@@ -4490,36 +4457,36 @@
    }
   },
   {
-   "key": "US:EOG",
-   "symbol": "EOG",
-   "name": "EOG Resources",
-   "region": "us",
-   "sector": "energy",
+   "key": "IN:HEROMOTOCO",
+   "symbol": "HEROMOTOCO",
+   "name": "Hero MotoCorp",
+   "region": "india",
+   "sector": "auto",
    "regime": "ranging",
    "signal": "neutral",
-   "signal_strength": 0.106,
+   "signal_strength": 0.1183,
    "volatility_bucket": "medium",
    "indicators_used": [
     "rsi",
     "bollinger_pct_b"
    ],
-   "sector_momentum_long": -0.0071,
-   "relative_momentum_long": 0.0396,
-   "score": 0.1613,
-   "rationale": "ADX 16 (ranging) -> weighting rsi, bollinger_pct_b; +3.3% over ~63d; ATR 2.6% of price",
+   "sector_momentum_long": -0.0623,
+   "relative_momentum_long": 0.0367,
+   "score": 0.1625,
+   "rationale": "ADX 17 (ranging) -> weighting rsi, bollinger_pct_b; -2.6% over ~63d; ATR 2.8% of price",
    "reading": {
-    "price": 149.91,
-    "rsi": 47.2,
-    "macd_hist": 0.0161,
-    "supertrend_direction": -1,
-    "sma_fast": 151.4172,
-    "sma_slow": 141.6661,
-    "bollinger_pct_b": 0.422,
-    "adx": 15.86,
-    "atr_pct": 0.0262,
-    "momentum_short": 0.0194,
-    "momentum_long": 0.0325,
-    "annualised_volatility": 0.2984
+    "price": 5413.0,
+    "rsi": 49.29,
+    "macd_hist": -26.4204,
+    "supertrend_direction": 1,
+    "sma_fast": 5296.58,
+    "sma_slow": 5253.5385,
+    "bollinger_pct_b": 0.3888,
+    "adx": 17.26,
+    "atr_pct": 0.0281,
+    "momentum_short": 0.0213,
+    "momentum_long": -0.0256,
+    "annualised_volatility": 0.306
    }
   },
   {
@@ -4556,6 +4523,39 @@
    }
   },
   {
+   "key": "US:EOG",
+   "symbol": "EOG",
+   "name": "EOG Resources",
+   "region": "us",
+   "sector": "energy",
+   "regime": "ranging",
+   "signal": "neutral",
+   "signal_strength": 0.106,
+   "volatility_bucket": "medium",
+   "indicators_used": [
+    "rsi",
+    "bollinger_pct_b"
+   ],
+   "sector_momentum_long": -0.0064,
+   "relative_momentum_long": 0.0389,
+   "score": 0.1596,
+   "rationale": "ADX 16 (ranging) -> weighting rsi, bollinger_pct_b; +3.3% over ~63d; ATR 2.6% of price",
+   "reading": {
+    "price": 149.91,
+    "rsi": 47.2,
+    "macd_hist": 0.0161,
+    "supertrend_direction": -1,
+    "sma_fast": 151.4172,
+    "sma_slow": 141.6661,
+    "bollinger_pct_b": 0.422,
+    "adx": 15.86,
+    "atr_pct": 0.0262,
+    "momentum_short": 0.0194,
+    "momentum_long": 0.0325,
+    "annualised_volatility": 0.2984
+   }
+  },
+  {
    "key": "US:MPC",
    "symbol": "MPC",
    "name": "Marathon Petroleum",
@@ -4570,9 +4570,9 @@
     "macd",
     "sma_cross"
    ],
-   "sector_momentum_long": -0.0071,
-   "relative_momentum_long": -0.0255,
-   "score": 0.1571,
+   "sector_momentum_long": -0.0064,
+   "relative_momentum_long": -0.0263,
+   "score": 0.1554,
    "rationale": "ADX 25 (trending) -> weighting supertrend, macd, sma_cross; -3.3% over ~63d; ATR 4.2% of price",
    "reading": {
     "price": 376.21,
@@ -4636,8 +4636,8 @@
     "rsi",
     "bollinger_pct_b"
    ],
-   "sector_momentum_long": -0.0642,
-   "relative_momentum_long": 0.2239,
+   "sector_momentum_long": -0.0623,
+   "relative_momentum_long": 0.222,
    "score": 0.1476,
    "rationale": "ADX 11 (ranging) -> weighting rsi, bollinger_pct_b; +16.0% over ~63d; ATR 4.4% of price",
    "reading": {
@@ -5233,9 +5233,9 @@
     "rsi",
     "bollinger_pct_b"
    ],
-   "sector_momentum_long": -0.0071,
-   "relative_momentum_long": 0.03,
-   "score": 0.0761,
+   "sector_momentum_long": -0.0064,
+   "relative_momentum_long": 0.0292,
+   "score": 0.0744,
    "rationale": "ADX 16 (ranging) -> weighting rsi, bollinger_pct_b; +2.3% over ~63d; ATR 2.6% of price",
    "reading": {
     "price": 137.33,
@@ -5349,6 +5349,39 @@
     "momentum_short": -0.0303,
     "momentum_long": -0.1692,
     "annualised_volatility": 0.3777
+   }
+  },
+  {
+   "key": "US:CVX",
+   "symbol": "CVX",
+   "name": "Chevron",
+   "region": "us",
+   "sector": "energy",
+   "regime": "ranging",
+   "signal": "neutral",
+   "signal_strength": 0.0144,
+   "volatility_bucket": "medium",
+   "indicators_used": [
+    "rsi",
+    "bollinger_pct_b"
+   ],
+   "sector_momentum_long": -0.0064,
+   "relative_momentum_long": 0.0242,
+   "score": 0.0657,
+   "rationale": "ADX 18 (ranging) -> weighting rsi, bollinger_pct_b; +1.8% over ~63d; ATR 2.1% of price",
+   "reading": {
+    "price": 212.31,
+    "rsi": 47.26,
+    "macd_hist": 0.3455,
+    "supertrend_direction": -1,
+    "sma_fast": 215.8694,
+    "sma_slow": 197.9051,
+    "bollinger_pct_b": 0.513,
+    "adx": 18.23,
+    "atr_pct": 0.0214,
+    "momentum_short": -0.0214,
+    "momentum_long": 0.0178,
+    "annualised_volatility": 0.2456
    }
   },
   {
@@ -5484,39 +5517,6 @@
    }
   },
   {
-   "key": "IN:ONGC",
-   "symbol": "ONGC",
-   "name": "Oil & Natural Gas Corporation",
-   "region": "india",
-   "sector": "energy",
-   "regime": "ranging",
-   "signal": "bullish",
-   "signal_strength": 0.2771,
-   "volatility_bucket": "low",
-   "indicators_used": [
-    "rsi",
-    "bollinger_pct_b"
-   ],
-   "sector_momentum_long": -0.0071,
-   "relative_momentum_long": -0.0535,
-   "score": 0.0554,
-   "rationale": "ADX 22 (ranging) -> weighting rsi, bollinger_pct_b; -6.1% over ~63d; ATR 1.7% of price",
-   "reading": {
-    "price": 222.13,
-    "rsi": 43.62,
-    "macd_hist": -0.2078,
-    "supertrend_direction": 1,
-    "sma_fast": 226.6124,
-    "sma_slow": 252.3193,
-    "bollinger_pct_b": 0.2866,
-    "adx": 22.12,
-    "atr_pct": 0.0169,
-    "momentum_short": -0.0432,
-    "momentum_long": -0.0606,
-    "annualised_volatility": 0.2018
-   }
-  },
-  {
    "key": "IN:CHOLAFIN",
    "symbol": "CHOLAFIN",
    "name": "Cholamandalam Investment",
@@ -5581,6 +5581,39 @@
     "momentum_short": -0.0081,
     "momentum_long": 0.009,
     "annualised_volatility": 0.5144
+   }
+  },
+  {
+   "key": "IN:ONGC",
+   "symbol": "ONGC",
+   "name": "Oil & Natural Gas Corporation",
+   "region": "india",
+   "sector": "energy",
+   "regime": "ranging",
+   "signal": "bullish",
+   "signal_strength": 0.2771,
+   "volatility_bucket": "low",
+   "indicators_used": [
+    "rsi",
+    "bollinger_pct_b"
+   ],
+   "sector_momentum_long": -0.0064,
+   "relative_momentum_long": -0.0542,
+   "score": 0.0537,
+   "rationale": "ADX 22 (ranging) -> weighting rsi, bollinger_pct_b; -6.1% over ~63d; ATR 1.7% of price",
+   "reading": {
+    "price": 222.13,
+    "rsi": 43.62,
+    "macd_hist": -0.2078,
+    "supertrend_direction": 1,
+    "sma_fast": 226.6124,
+    "sma_slow": 252.3193,
+    "bollinger_pct_b": 0.2866,
+    "adx": 22.12,
+    "atr_pct": 0.0169,
+    "momentum_short": -0.0432,
+    "momentum_long": -0.0606,
+    "annualised_volatility": 0.2018
    }
   },
   {
@@ -5716,39 +5749,6 @@
    }
   },
   {
-   "key": "US:GM",
-   "symbol": "GM",
-   "name": "General Motors",
-   "region": "us",
-   "sector": "auto",
-   "regime": "ranging",
-   "signal": "neutral",
-   "signal_strength": -0.0159,
-   "volatility_bucket": "medium",
-   "indicators_used": [
-    "rsi",
-    "bollinger_pct_b"
-   ],
-   "sector_momentum_long": -0.0642,
-   "relative_momentum_long": 0.0258,
-   "score": 0.0497,
-   "rationale": "ADX 14 (ranging) -> weighting rsi, bollinger_pct_b; -3.8% over ~63d; ATR 3.4% of price",
-   "reading": {
-    "price": 84.39,
-    "rsi": 51.22,
-    "macd_hist": -0.1284,
-    "supertrend_direction": -1,
-    "sma_fast": 83.0426,
-    "sma_slow": 80.9347,
-    "bollinger_pct_b": 0.5037,
-    "adx": 14.14,
-    "atr_pct": 0.0338,
-    "momentum_short": -0.087,
-    "momentum_long": -0.0384,
-    "annualised_volatility": 0.4137
-   }
-  },
-  {
    "key": "IN:PIDILITIND",
    "symbol": "PIDILITIND",
    "name": "Pidilite Industries",
@@ -5845,6 +5845,39 @@
     "momentum_short": 0.0288,
     "momentum_long": -0.1333,
     "annualised_volatility": 0.3494
+   }
+  },
+  {
+   "key": "US:GM",
+   "symbol": "GM",
+   "name": "General Motors",
+   "region": "us",
+   "sector": "auto",
+   "regime": "ranging",
+   "signal": "neutral",
+   "signal_strength": -0.0159,
+   "volatility_bucket": "medium",
+   "indicators_used": [
+    "rsi",
+    "bollinger_pct_b"
+   ],
+   "sector_momentum_long": -0.0623,
+   "relative_momentum_long": 0.0239,
+   "score": 0.0454,
+   "rationale": "ADX 14 (ranging) -> weighting rsi, bollinger_pct_b; -3.8% over ~63d; ATR 3.4% of price",
+   "reading": {
+    "price": 84.39,
+    "rsi": 51.22,
+    "macd_hist": -0.1284,
+    "supertrend_direction": -1,
+    "sma_fast": 83.0426,
+    "sma_slow": 80.9347,
+    "bollinger_pct_b": 0.5037,
+    "adx": 14.14,
+    "atr_pct": 0.0338,
+    "momentum_short": -0.087,
+    "momentum_long": -0.0384,
+    "annualised_volatility": 0.4137
    }
   },
   {
@@ -6014,73 +6047,6 @@
    }
   },
   {
-   "key": "US:CVX",
-   "symbol": "CVX",
-   "name": "Chevron",
-   "region": "us",
-   "sector": "energy",
-   "regime": "ranging",
-   "signal": "neutral",
-   "signal_strength": 0.0148,
-   "volatility_bucket": "medium",
-   "indicators_used": [
-    "rsi",
-    "bollinger_pct_b"
-   ],
-   "sector_momentum_long": -0.0071,
-   "relative_momentum_long": 0.0119,
-   "score": 0.0374,
-   "rationale": "ADX 19 (ranging) -> weighting rsi, bollinger_pct_b; +0.5% over ~63d; ATR 2.2% of price",
-   "reading": {
-    "price": 212.33,
-    "rsi": 47.29,
-    "macd_hist": 0.3463,
-    "supertrend_direction": -1,
-    "sma_fast": 215.7362,
-    "sma_slow": 197.7674,
-    "bollinger_pct_b": 0.5123,
-    "adx": 18.87,
-    "atr_pct": 0.0221,
-    "momentum_short": -0.0574,
-    "momentum_long": 0.0048,
-    "annualised_volatility": 0.247
-   }
-  },
-  {
-   "key": "IN:MARUTI",
-   "symbol": "MARUTI",
-   "name": "Maruti Suzuki",
-   "region": "india",
-   "sector": "auto",
-   "regime": "trending",
-   "signal": "bearish",
-   "signal_strength": -0.3333,
-   "volatility_bucket": "medium",
-   "indicators_used": [
-    "supertrend",
-    "macd",
-    "sma_cross"
-   ],
-   "sector_momentum_long": -0.0642,
-   "relative_momentum_long": 0.1082,
-   "score": 0.0359,
-   "rationale": "ADX 40 (trending) -> weighting supertrend, macd, sma_cross; +4.4% over ~63d; ATR 2.5% of price",
-   "reading": {
-    "price": 13521.0,
-    "rsi": 59.29,
-    "macd_hist": -34.78,
-    "supertrend_direction": 1,
-    "sma_fast": 12287.3,
-    "sma_slow": 13206.715,
-    "bollinger_pct_b": 0.5782,
-    "adx": 40.03,
-    "atr_pct": 0.0246,
-    "momentum_short": 0.1392,
-    "momentum_long": 0.0441,
-    "annualised_volatility": 0.2913
-   }
-  },
-  {
    "key": "US:PLTR",
    "symbol": "PLTR",
    "name": "Palantir Technologies",
@@ -6147,6 +6113,40 @@
    }
   },
   {
+   "key": "IN:MARUTI",
+   "symbol": "MARUTI",
+   "name": "Maruti Suzuki",
+   "region": "india",
+   "sector": "auto",
+   "regime": "trending",
+   "signal": "bearish",
+   "signal_strength": -0.3333,
+   "volatility_bucket": "medium",
+   "indicators_used": [
+    "supertrend",
+    "macd",
+    "sma_cross"
+   ],
+   "sector_momentum_long": -0.0623,
+   "relative_momentum_long": 0.1064,
+   "score": 0.0315,
+   "rationale": "ADX 40 (trending) -> weighting supertrend, macd, sma_cross; +4.4% over ~63d; ATR 2.5% of price",
+   "reading": {
+    "price": 13521.0,
+    "rsi": 59.29,
+    "macd_hist": -34.78,
+    "supertrend_direction": 1,
+    "sma_fast": 12287.3,
+    "sma_slow": 13206.715,
+    "bollinger_pct_b": 0.5782,
+    "adx": 40.03,
+    "atr_pct": 0.0246,
+    "momentum_short": 0.1392,
+    "momentum_long": 0.0441,
+    "annualised_volatility": 0.2913
+   }
+  },
+  {
    "key": "IN:ESCORTS",
    "symbol": "ESCORTS",
    "name": "Escorts Kubota",
@@ -6161,9 +6161,9 @@
     "macd",
     "sma_cross"
    ],
-   "sector_momentum_long": -0.0642,
-   "relative_momentum_long": -0.0814,
-   "score": 0.0268,
+   "sector_momentum_long": -0.0623,
+   "relative_momentum_long": -0.0832,
+   "score": 0.0224,
    "rationale": "ADX 26 (trending) -> weighting supertrend, macd, sma_cross; -14.6% over ~63d; ATR 3.2% of price",
    "reading": {
     "price": 2577.2,
@@ -6181,40 +6181,6 @@
    }
   },
   {
-   "key": "IN:M&M",
-   "symbol": "M&M",
-   "name": "Mahindra & Mahindra",
-   "region": "india",
-   "sector": "auto",
-   "regime": "trending",
-   "signal": "bearish",
-   "signal_strength": -0.3333,
-   "volatility_bucket": "medium",
-   "indicators_used": [
-    "supertrend",
-    "macd",
-    "sma_cross"
-   ],
-   "sector_momentum_long": -0.0642,
-   "relative_momentum_long": 0.1028,
-   "score": 0.0232,
-   "rationale": "ADX 43 (trending) -> weighting supertrend, macd, sma_cross; +3.9% over ~63d; ATR 2.6% of price",
-   "reading": {
-    "price": 3385.0,
-    "rsi": 56.42,
-    "macd_hist": -20.293,
-    "supertrend_direction": 1,
-    "sma_fast": 3096.988,
-    "sma_slow": 3176.4935,
-    "bollinger_pct_b": 0.4464,
-    "adx": 43.31,
-    "atr_pct": 0.0263,
-    "momentum_short": 0.164,
-    "momentum_long": 0.0387,
-    "annualised_volatility": 0.2907
-   }
-  },
-  {
    "key": "IN:OIL",
    "symbol": "OIL",
    "name": "Oil India",
@@ -6228,9 +6194,9 @@
     "rsi",
     "bollinger_pct_b"
    ],
-   "sector_momentum_long": -0.0071,
-   "relative_momentum_long": -0.1241,
-   "score": 0.0218,
+   "sector_momentum_long": -0.0064,
+   "relative_momentum_long": -0.1248,
+   "score": 0.0201,
    "rationale": "ADX 21 (ranging) -> weighting rsi, bollinger_pct_b; -13.1% over ~63d; ATR 2.5% of price",
    "reading": {
     "price": 425.7,
@@ -6245,40 +6211,6 @@
     "momentum_short": -0.0654,
     "momentum_long": -0.1312,
     "annualised_volatility": 0.227
-   }
-  },
-  {
-   "key": "US:OXY",
-   "symbol": "OXY",
-   "name": "Occidental Petroleum",
-   "region": "us",
-   "sector": "energy",
-   "regime": "trending",
-   "signal": "bullish",
-   "signal_strength": 0.3333,
-   "volatility_bucket": "medium",
-   "indicators_used": [
-    "supertrend",
-    "macd",
-    "sma_cross"
-   ],
-   "sector_momentum_long": -0.0071,
-   "relative_momentum_long": -0.0842,
-   "score": 0.0203,
-   "rationale": "ADX 34 (trending) -> weighting supertrend, macd, sma_cross; -9.1% over ~63d; ATR 2.8% of price",
-   "reading": {
-    "price": 54.56,
-    "rsi": 40.86,
-    "macd_hist": 0.1792,
-    "supertrend_direction": -1,
-    "sma_fast": 58.355,
-    "sma_slow": 57.3575,
-    "bollinger_pct_b": 0.3625,
-    "adx": 33.65,
-    "atr_pct": 0.0276,
-    "momentum_short": -0.0483,
-    "momentum_long": -0.0913,
-    "annualised_volatility": 0.3221
    }
   },
   {
@@ -6312,6 +6244,74 @@
     "momentum_short": -0.0424,
     "momentum_long": 0.0173,
     "annualised_volatility": 0.273
+   }
+  },
+  {
+   "key": "IN:M&M",
+   "symbol": "M&M",
+   "name": "Mahindra & Mahindra",
+   "region": "india",
+   "sector": "auto",
+   "regime": "trending",
+   "signal": "bearish",
+   "signal_strength": -0.3333,
+   "volatility_bucket": "medium",
+   "indicators_used": [
+    "supertrend",
+    "macd",
+    "sma_cross"
+   ],
+   "sector_momentum_long": -0.0623,
+   "relative_momentum_long": 0.1009,
+   "score": 0.0189,
+   "rationale": "ADX 43 (trending) -> weighting supertrend, macd, sma_cross; +3.9% over ~63d; ATR 2.6% of price",
+   "reading": {
+    "price": 3385.0,
+    "rsi": 56.42,
+    "macd_hist": -20.293,
+    "supertrend_direction": 1,
+    "sma_fast": 3096.988,
+    "sma_slow": 3176.4935,
+    "bollinger_pct_b": 0.4464,
+    "adx": 43.31,
+    "atr_pct": 0.0263,
+    "momentum_short": 0.164,
+    "momentum_long": 0.0387,
+    "annualised_volatility": 0.2907
+   }
+  },
+  {
+   "key": "US:OXY",
+   "symbol": "OXY",
+   "name": "Occidental Petroleum",
+   "region": "us",
+   "sector": "energy",
+   "regime": "trending",
+   "signal": "bullish",
+   "signal_strength": 0.3333,
+   "volatility_bucket": "medium",
+   "indicators_used": [
+    "supertrend",
+    "macd",
+    "sma_cross"
+   ],
+   "sector_momentum_long": -0.0064,
+   "relative_momentum_long": -0.0849,
+   "score": 0.0186,
+   "rationale": "ADX 34 (trending) -> weighting supertrend, macd, sma_cross; -9.1% over ~63d; ATR 2.8% of price",
+   "reading": {
+    "price": 54.56,
+    "rsi": 40.86,
+    "macd_hist": 0.1792,
+    "supertrend_direction": -1,
+    "sma_fast": 58.355,
+    "sma_slow": 57.3575,
+    "bollinger_pct_b": 0.3625,
+    "adx": 33.65,
+    "atr_pct": 0.0276,
+    "momentum_short": -0.0483,
+    "momentum_long": -0.0913,
+    "annualised_volatility": 0.3221
    }
   },
   {
@@ -6639,8 +6639,8 @@
     "sma_fast": 291.8074,
     "sma_slow": 277.0057,
     "bollinger_pct_b": 0.6937,
-    "adx": 22.73,
-    "atr_pct": 0.0203,
+    "adx": 22.74,
+    "atr_pct": 0.0204,
     "momentum_short": -0.0204,
     "momentum_long": 0.0436,
     "annualised_volatility": 0.2164
@@ -6904,8 +6904,8 @@
     "sma_fast": 49.8858,
     "sma_slow": 47.0915,
     "bollinger_pct_b": 0.7683,
-    "adx": 16.77,
-    "atr_pct": 0.021,
+    "adx": 16.86,
+    "atr_pct": 0.0211,
     "momentum_short": 0.006,
     "momentum_long": 0.0597,
     "annualised_volatility": 0.248
@@ -7012,40 +7012,6 @@
    }
   },
   {
-   "key": "IN:BALKRISIND",
-   "symbol": "BALKRISIND",
-   "name": "Balkrishna Industries",
-   "region": "india",
-   "sector": "auto",
-   "regime": "trending",
-   "signal": "bearish",
-   "signal_strength": -0.3333,
-   "volatility_bucket": "medium",
-   "indicators_used": [
-    "supertrend",
-    "macd",
-    "sma_cross"
-   ],
-   "sector_momentum_long": -0.0642,
-   "relative_momentum_long": 0.0748,
-   "score": -0.0421,
-   "rationale": "ADX 33 (trending) -> weighting supertrend, macd, sma_cross; +1.1% over ~63d; ATR 2.9% of price",
-   "reading": {
-    "price": 2356.7,
-    "rsi": 56.58,
-    "macd_hist": -5.939,
-    "supertrend_direction": 1,
-    "sma_fast": 2195.646,
-    "sma_slow": 2236.688,
-    "bollinger_pct_b": 0.5824,
-    "adx": 33.29,
-    "atr_pct": 0.0286,
-    "momentum_short": 0.0759,
-    "momentum_long": 0.0107,
-    "annualised_volatility": 0.3009
-   }
-  },
-  {
    "key": "IN:SHREECEM",
    "symbol": "SHREECEM",
    "name": "Shree Cement",
@@ -7113,6 +7079,40 @@
    }
   },
   {
+   "key": "IN:BALKRISIND",
+   "symbol": "BALKRISIND",
+   "name": "Balkrishna Industries",
+   "region": "india",
+   "sector": "auto",
+   "regime": "trending",
+   "signal": "bearish",
+   "signal_strength": -0.3333,
+   "volatility_bucket": "medium",
+   "indicators_used": [
+    "supertrend",
+    "macd",
+    "sma_cross"
+   ],
+   "sector_momentum_long": -0.0623,
+   "relative_momentum_long": 0.073,
+   "score": -0.0464,
+   "rationale": "ADX 33 (trending) -> weighting supertrend, macd, sma_cross; +1.1% over ~63d; ATR 2.9% of price",
+   "reading": {
+    "price": 2356.7,
+    "rsi": 56.58,
+    "macd_hist": -5.939,
+    "supertrend_direction": 1,
+    "sma_fast": 2195.646,
+    "sma_slow": 2236.688,
+    "bollinger_pct_b": 0.5824,
+    "adx": 33.29,
+    "atr_pct": 0.0286,
+    "momentum_short": 0.0759,
+    "momentum_long": 0.0107,
+    "annualised_volatility": 0.3009
+   }
+  },
+  {
    "key": "US:LMT",
    "symbol": "LMT",
    "name": "Lockheed Martin",
@@ -7138,7 +7138,7 @@
     "sma_fast": 571.5146,
     "sma_slow": 566.1507,
     "bollinger_pct_b": 0.9858,
-    "adx": 19.14,
+    "adx": 19.15,
     "atr_pct": 0.0257,
     "momentum_short": 0.0539,
     "momentum_long": 0.1939,
@@ -7159,9 +7159,9 @@
     "rsi",
     "bollinger_pct_b"
    ],
-   "sector_momentum_long": -0.0071,
-   "relative_momentum_long": -0.0057,
-   "score": -0.0495,
+   "sector_momentum_long": -0.0064,
+   "relative_momentum_long": -0.0064,
+   "score": -0.0512,
    "rationale": "ADX 16 (ranging) -> weighting rsi, bollinger_pct_b; -1.3% over ~63d; ATR 3.3% of price",
    "reading": {
     "price": 251.83,
@@ -7171,7 +7171,7 @@
     "sma_fast": 264.729,
     "sma_slow": 211.2449,
     "bollinger_pct_b": 0.5751,
-    "adx": 16.29,
+    "adx": 16.3,
     "atr_pct": 0.0325,
     "momentum_short": -0.03,
     "momentum_long": -0.0128,
@@ -7245,39 +7245,6 @@
    }
   },
   {
-   "key": "IN:TMPV",
-   "symbol": "TMPV",
-   "name": "Tata Motors Passenger Vehicles",
-   "region": "india",
-   "sector": "auto",
-   "regime": "ranging",
-   "signal": "bullish",
-   "signal_strength": 0.2764,
-   "volatility_bucket": "medium",
-   "indicators_used": [
-    "rsi",
-    "bollinger_pct_b"
-   ],
-   "sector_momentum_long": -0.0642,
-   "relative_momentum_long": -0.1004,
-   "score": -0.0545,
-   "rationale": "ADX 21 (ranging) -> weighting rsi, bollinger_pct_b; -16.5% over ~63d; ATR 3.1% of price",
-   "reading": {
-    "price": 259.0,
-    "rsi": 41.86,
-    "macd_hist": -0.1514,
-    "supertrend_direction": -1,
-    "sma_fast": 276.162,
-    "sma_slow": 327.2783,
-    "bollinger_pct_b": 0.305,
-    "adx": 20.56,
-    "atr_pct": 0.0312,
-    "momentum_short": -0.064,
-    "momentum_long": -0.1645,
-    "annualised_volatility": 0.3496
-   }
-  },
-  {
    "key": "IN:NHPC",
    "symbol": "NHPC",
    "name": "NHPC",
@@ -7308,6 +7275,39 @@
     "momentum_short": -0.0132,
     "momentum_long": 0.0269,
     "annualised_volatility": 0.2581
+   }
+  },
+  {
+   "key": "IN:TMPV",
+   "symbol": "TMPV",
+   "name": "Tata Motors Passenger Vehicles",
+   "region": "india",
+   "sector": "auto",
+   "regime": "ranging",
+   "signal": "bullish",
+   "signal_strength": 0.2764,
+   "volatility_bucket": "medium",
+   "indicators_used": [
+    "rsi",
+    "bollinger_pct_b"
+   ],
+   "sector_momentum_long": -0.0623,
+   "relative_momentum_long": -0.1022,
+   "score": -0.0589,
+   "rationale": "ADX 21 (ranging) -> weighting rsi, bollinger_pct_b; -16.5% over ~63d; ATR 3.1% of price",
+   "reading": {
+    "price": 259.0,
+    "rsi": 41.86,
+    "macd_hist": -0.1514,
+    "supertrend_direction": -1,
+    "sma_fast": 276.162,
+    "sma_slow": 327.2783,
+    "bollinger_pct_b": 0.305,
+    "adx": 20.56,
+    "atr_pct": 0.0312,
+    "momentum_short": -0.064,
+    "momentum_long": -0.1645,
+    "annualised_volatility": 0.3496
    }
   },
   {
@@ -7491,9 +7491,9 @@
     "macd",
     "sma_cross"
    ],
-   "sector_momentum_long": -0.0071,
-   "relative_momentum_long": 0.0641,
-   "score": -0.0671,
+   "sector_momentum_long": -0.0064,
+   "relative_momentum_long": 0.0634,
+   "score": -0.0688,
    "rationale": "ADX 29 (trending) -> weighting supertrend, macd, sma_cross; +5.7% over ~63d; ATR 2.2% of price",
    "reading": {
     "price": 144.31,
@@ -7508,39 +7508,6 @@
     "momentum_short": 0.0407,
     "momentum_long": 0.057,
     "annualised_volatility": 0.2419
-   }
-  },
-  {
-   "key": "US:F",
-   "symbol": "F",
-   "name": "Ford Motor",
-   "region": "us",
-   "sector": "auto",
-   "regime": "ranging",
-   "signal": "bullish",
-   "signal_strength": 0.4254,
-   "volatility_bucket": "medium",
-   "indicators_used": [
-    "rsi",
-    "bollinger_pct_b"
-   ],
-   "sector_momentum_long": -0.0642,
-   "relative_momentum_long": -0.1503,
-   "score": -0.0735,
-   "rationale": "ADX 19 (ranging) -> weighting rsi, bollinger_pct_b; -21.4% over ~63d; ATR 3.4% of price",
-   "reading": {
-    "price": 11.32,
-    "rsi": 38.59,
-    "macd_hist": 0.0041,
-    "supertrend_direction": 1,
-    "sma_fast": 12.0686,
-    "sma_slow": 13.1368,
-    "bollinger_pct_b": 0.1888,
-    "adx": 19.27,
-    "atr_pct": 0.0342,
-    "momentum_short": -0.0804,
-    "momentum_long": -0.2144,
-    "annualised_volatility": 0.3254
    }
   },
   {
@@ -7834,7 +7801,7 @@
     "sma_fast": 112.5538,
     "sma_slow": 111.1887,
     "bollinger_pct_b": 0.6655,
-    "adx": 20.56,
+    "adx": 20.55,
     "atr_pct": 0.0409,
     "momentum_short": -0.0312,
     "momentum_long": -0.1066,
@@ -8142,73 +8109,6 @@
    }
   },
   {
-   "key": "IN:MRF",
-   "symbol": "MRF",
-   "name": "MRF",
-   "region": "india",
-   "sector": "auto",
-   "regime": "trending",
-   "signal": "bearish",
-   "signal_strength": -0.3333,
-   "volatility_bucket": "low",
-   "indicators_used": [
-    "supertrend",
-    "macd",
-    "sma_cross"
-   ],
-   "sector_momentum_long": -0.0642,
-   "relative_momentum_long": 0.0374,
-   "score": -0.1294,
-   "rationale": "ADX 38 (trending) -> weighting supertrend, macd, sma_cross; -2.7% over ~63d; ATR 1.8% of price",
-   "reading": {
-    "price": 128795.0,
-    "rsi": 54.68,
-    "macd_hist": -44.9172,
-    "supertrend_direction": 1,
-    "sma_fast": 124322.4,
-    "sma_slow": 130291.25,
-    "bollinger_pct_b": 0.5028,
-    "adx": 38.38,
-    "atr_pct": 0.018,
-    "momentum_short": 0.0944,
-    "momentum_long": -0.0268,
-    "annualised_volatility": 0.1953
-   }
-  },
-  {
-   "key": "US:VLO",
-   "symbol": "VLO",
-   "name": "Valero Energy",
-   "region": "us",
-   "sector": "energy",
-   "regime": "ranging",
-   "signal": "neutral",
-   "signal_strength": -0.0895,
-   "volatility_bucket": "medium",
-   "indicators_used": [
-    "rsi",
-    "bollinger_pct_b"
-   ],
-   "sector_momentum_long": -0.0071,
-   "relative_momentum_long": -0.0316,
-   "score": -0.1319,
-   "rationale": "ADX 23 (ranging) -> weighting rsi, bollinger_pct_b; -3.9% over ~63d; ATR 3.9% of price",
-   "reading": {
-    "price": 356.38,
-    "rsi": 48.28,
-    "macd_hist": 3.8322,
-    "supertrend_direction": -1,
-    "sma_fast": 387.1864,
-    "sma_slow": 305.1202,
-    "bollinger_pct_b": 0.6067,
-    "adx": 22.99,
-    "atr_pct": 0.039,
-    "momentum_short": -0.0245,
-    "momentum_long": -0.0387,
-    "annualised_volatility": 0.4487
-   }
-  },
-  {
    "key": "IN:IDEA",
    "symbol": "IDEA",
    "name": "Vodafone Idea",
@@ -8370,11 +8270,78 @@
     "sma_fast": 179.0924,
     "sma_slow": 123.0039,
     "bollinger_pct_b": 0.1869,
-    "adx": 39.88,
-    "atr_pct": 0.0646,
+    "adx": 39.84,
+    "atr_pct": 0.0647,
     "momentum_short": -0.2814,
     "momentum_long": -0.2803,
     "annualised_volatility": 0.5818
+   }
+  },
+  {
+   "key": "US:VLO",
+   "symbol": "VLO",
+   "name": "Valero Energy",
+   "region": "us",
+   "sector": "energy",
+   "regime": "ranging",
+   "signal": "neutral",
+   "signal_strength": -0.0895,
+   "volatility_bucket": "medium",
+   "indicators_used": [
+    "rsi",
+    "bollinger_pct_b"
+   ],
+   "sector_momentum_long": -0.0064,
+   "relative_momentum_long": -0.0323,
+   "score": -0.1335,
+   "rationale": "ADX 23 (ranging) -> weighting rsi, bollinger_pct_b; -3.9% over ~63d; ATR 3.9% of price",
+   "reading": {
+    "price": 356.38,
+    "rsi": 48.28,
+    "macd_hist": 3.8322,
+    "supertrend_direction": -1,
+    "sma_fast": 387.1864,
+    "sma_slow": 305.1202,
+    "bollinger_pct_b": 0.6067,
+    "adx": 22.99,
+    "atr_pct": 0.039,
+    "momentum_short": -0.0245,
+    "momentum_long": -0.0387,
+    "annualised_volatility": 0.4487
+   }
+  },
+  {
+   "key": "IN:MRF",
+   "symbol": "MRF",
+   "name": "MRF",
+   "region": "india",
+   "sector": "auto",
+   "regime": "trending",
+   "signal": "bearish",
+   "signal_strength": -0.3333,
+   "volatility_bucket": "low",
+   "indicators_used": [
+    "supertrend",
+    "macd",
+    "sma_cross"
+   ],
+   "sector_momentum_long": -0.0623,
+   "relative_momentum_long": 0.0355,
+   "score": -0.1338,
+   "rationale": "ADX 38 (trending) -> weighting supertrend, macd, sma_cross; -2.7% over ~63d; ATR 1.8% of price",
+   "reading": {
+    "price": 128795.0,
+    "rsi": 54.68,
+    "macd_hist": -44.9172,
+    "supertrend_direction": 1,
+    "sma_fast": 124322.4,
+    "sma_slow": 130291.25,
+    "bollinger_pct_b": 0.5028,
+    "adx": 38.38,
+    "atr_pct": 0.018,
+    "momentum_short": 0.0944,
+    "momentum_long": -0.0268,
+    "annualised_volatility": 0.1953
    }
   },
   {
@@ -8478,40 +8445,6 @@
    }
   },
   {
-   "key": "IN:RELIANCE",
-   "symbol": "RELIANCE",
-   "name": "Reliance Industries",
-   "region": "india",
-   "sector": "energy",
-   "regime": "trending",
-   "signal": "bearish",
-   "signal_strength": -0.3333,
-   "volatility_bucket": "medium",
-   "indicators_used": [
-    "supertrend",
-    "macd",
-    "sma_cross"
-   ],
-   "sector_momentum_long": -0.0071,
-   "relative_momentum_long": 0.032,
-   "score": -0.142,
-   "rationale": "ADX 35 (trending) -> weighting supertrend, macd, sma_cross; +2.5% over ~63d; ATR 2.2% of price",
-   "reading": {
-    "price": 1341.6,
-    "rsi": 54.11,
-    "macd_hist": -7.5878,
-    "supertrend_direction": 1,
-    "sma_fast": 1264.61,
-    "sma_slow": 1319.733,
-    "bollinger_pct_b": 0.3623,
-    "adx": 34.94,
-    "atr_pct": 0.0215,
-    "momentum_short": 0.0258,
-    "momentum_long": 0.0249,
-    "annualised_volatility": 0.3092
-   }
-  },
-  {
    "key": "US:GOOGL",
    "symbol": "GOOGL",
    "name": "Alphabet",
@@ -8542,6 +8475,40 @@
     "momentum_short": -0.0123,
     "momentum_long": -0.1568,
     "annualised_volatility": 0.4134
+   }
+  },
+  {
+   "key": "IN:RELIANCE",
+   "symbol": "RELIANCE",
+   "name": "Reliance Industries",
+   "region": "india",
+   "sector": "energy",
+   "regime": "trending",
+   "signal": "bearish",
+   "signal_strength": -0.3333,
+   "volatility_bucket": "medium",
+   "indicators_used": [
+    "supertrend",
+    "macd",
+    "sma_cross"
+   ],
+   "sector_momentum_long": -0.0064,
+   "relative_momentum_long": 0.0313,
+   "score": -0.1437,
+   "rationale": "ADX 35 (trending) -> weighting supertrend, macd, sma_cross; +2.5% over ~63d; ATR 2.2% of price",
+   "reading": {
+    "price": 1341.6,
+    "rsi": 54.11,
+    "macd_hist": -7.5878,
+    "supertrend_direction": 1,
+    "sma_fast": 1264.61,
+    "sma_slow": 1319.733,
+    "bollinger_pct_b": 0.3623,
+    "adx": 34.94,
+    "atr_pct": 0.0215,
+    "momentum_short": 0.0258,
+    "momentum_long": 0.0249,
+    "annualised_volatility": 0.3092
    }
   },
   {
@@ -8603,7 +8570,7 @@
     "sma_fast": 90.9622,
     "sma_slow": 92.9144,
     "bollinger_pct_b": 0.9091,
-    "adx": 20.43,
+    "adx": 20.44,
     "atr_pct": 0.0167,
     "momentum_short": 0.029,
     "momentum_long": 0.0875,
@@ -8890,9 +8857,9 @@
     "rsi",
     "bollinger_pct_b"
    ],
-   "sector_momentum_long": -0.0071,
-   "relative_momentum_long": 0.0654,
-   "score": -0.18,
+   "sector_momentum_long": -0.0064,
+   "relative_momentum_long": 0.0647,
+   "score": -0.1817,
    "rationale": "ADX 18 (ranging) -> weighting rsi, bollinger_pct_b; +5.8% over ~63d; ATR 2.4% of price",
    "reading": {
     "price": 33.23,
@@ -9155,8 +9122,8 @@
     "rsi",
     "bollinger_pct_b"
    ],
-   "sector_momentum_long": -0.0642,
-   "relative_momentum_long": -0.3482,
+   "sector_momentum_long": -0.0623,
+   "relative_momentum_long": -0.3501,
    "score": -0.2177,
    "rationale": "ADX 19 (ranging) -> weighting rsi, bollinger_pct_b; -41.2% over ~63d; ATR 9.7% of price",
    "reading": {
@@ -9287,8 +9254,8 @@
     "rsi",
     "bollinger_pct_b"
    ],
-   "sector_momentum_long": -0.0071,
-   "relative_momentum_long": -0.1508,
+   "sector_momentum_long": -0.0064,
+   "relative_momentum_long": -0.1515,
    "score": -0.2365,
    "rationale": "ADX 21 (ranging) -> weighting rsi, bollinger_pct_b; -15.8% over ~63d; ATR 3.2% of price",
    "reading": {
@@ -9399,7 +9366,7 @@
     "sma_slow": 250.3674,
     "bollinger_pct_b": 0.6954,
     "adx": 18.61,
-    "atr_pct": 0.0586,
+    "atr_pct": 0.0587,
     "momentum_short": 0.0089,
     "momentum_long": -0.1305,
     "annualised_volatility": 0.5173
@@ -9539,40 +9506,6 @@
    }
   },
   {
-   "key": "IN:COALINDIA",
-   "symbol": "COALINDIA",
-   "name": "Coal India",
-   "region": "india",
-   "sector": "energy",
-   "regime": "trending",
-   "signal": "bearish",
-   "signal_strength": -0.3333,
-   "volatility_bucket": "low",
-   "indicators_used": [
-    "supertrend",
-    "macd",
-    "sma_cross"
-   ],
-   "sector_momentum_long": -0.0071,
-   "relative_momentum_long": -0.028,
-   "score": -0.282,
-   "rationale": "ADX 25 (trending) -> weighting supertrend, macd, sma_cross; -3.5% over ~63d; ATR 1.9% of price",
-   "reading": {
-    "price": 387.5,
-    "rsi": 41.67,
-    "macd_hist": 0.4559,
-    "supertrend_direction": -1,
-    "sma_fast": 404.224,
-    "sma_slow": 429.4795,
-    "bollinger_pct_b": 0.2742,
-    "adx": 25.19,
-    "atr_pct": 0.0194,
-    "momentum_short": -0.0502,
-    "momentum_long": -0.0351,
-    "annualised_volatility": 0.235
-   }
-  },
-  {
    "key": "US:RTX",
    "symbol": "RTX",
    "name": "RTX",
@@ -9603,6 +9536,40 @@
     "momentum_short": 0.0395,
     "momentum_long": 0.0272,
     "annualised_volatility": 0.2359
+   }
+  },
+  {
+   "key": "IN:COALINDIA",
+   "symbol": "COALINDIA",
+   "name": "Coal India",
+   "region": "india",
+   "sector": "energy",
+   "regime": "trending",
+   "signal": "bearish",
+   "signal_strength": -0.3333,
+   "volatility_bucket": "low",
+   "indicators_used": [
+    "supertrend",
+    "macd",
+    "sma_cross"
+   ],
+   "sector_momentum_long": -0.0064,
+   "relative_momentum_long": -0.0287,
+   "score": -0.2837,
+   "rationale": "ADX 25 (trending) -> weighting supertrend, macd, sma_cross; -3.5% over ~63d; ATR 1.9% of price",
+   "reading": {
+    "price": 387.5,
+    "rsi": 41.67,
+    "macd_hist": 0.4559,
+    "supertrend_direction": -1,
+    "sma_fast": 404.224,
+    "sma_slow": 429.4795,
+    "bollinger_pct_b": 0.2742,
+    "adx": 25.19,
+    "atr_pct": 0.0194,
+    "momentum_short": -0.0502,
+    "momentum_long": -0.0351,
+    "annualised_volatility": 0.235
    }
   },
   {
@@ -9703,6 +9670,39 @@
     "momentum_short": -0.0386,
     "momentum_long": -0.0384,
     "annualised_volatility": 0.2919
+   }
+  },
+  {
+   "key": "US:F",
+   "symbol": "F",
+   "name": "Ford Motor",
+   "region": "us",
+   "sector": "auto",
+   "regime": "ranging",
+   "signal": "neutral",
+   "signal_strength": -0.0657,
+   "volatility_bucket": "medium",
+   "indicators_used": [
+    "rsi",
+    "bollinger_pct_b"
+   ],
+   "sector_momentum_long": -0.0623,
+   "relative_momentum_long": -0.1183,
+   "score": -0.3187,
+   "rationale": "ADX 18 (ranging) -> weighting rsi, bollinger_pct_b; -18.1% over ~63d; ATR 3.4% of price",
+   "reading": {
+    "price": 11.98,
+    "rsi": 50.34,
+    "macd_hist": 0.0202,
+    "supertrend_direction": 1,
+    "sma_fast": 12.0562,
+    "sma_slow": 13.1278,
+    "bollinger_pct_b": 0.5623,
+    "adx": 18.49,
+    "atr_pct": 0.0339,
+    "momentum_short": -0.0545,
+    "momentum_long": -0.1806,
+    "annualised_volatility": 0.3465
    }
   },
   {
@@ -9918,8 +9918,8 @@
     "rsi",
     "bollinger_pct_b"
    ],
-   "sector_momentum_long": -0.0642,
-   "relative_momentum_long": -0.1538,
+   "sector_momentum_long": -0.0623,
+   "relative_momentum_long": -0.1556,
    "score": -0.3546,
    "rationale": "ADX 20 (ranging) -> weighting rsi, bollinger_pct_b; -21.8% over ~63d; ATR 5.1% of price",
    "reading": {
@@ -10031,7 +10031,7 @@
     "sma_slow": 47.1184,
     "bollinger_pct_b": 1.1056,
     "adx": 12.01,
-    "atr_pct": 0.0222,
+    "atr_pct": 0.0223,
     "momentum_short": 0.0494,
     "momentum_long": -0.0337,
     "annualised_volatility": 0.3083
@@ -10265,7 +10265,7 @@
     "sma_fast": 57.1254,
     "sma_slow": 61.2128,
     "bollinger_pct_b": 0.8624,
-    "adx": 18.82,
+    "adx": 18.83,
     "atr_pct": 0.0154,
     "momentum_short": 0.0174,
     "momentum_long": -0.0163,
@@ -10340,40 +10340,6 @@
    }
   },
   {
-   "key": "IN:BAJAJ-AUTO",
-   "symbol": "BAJAJ-AUTO",
-   "name": "Bajaj Auto",
-   "region": "india",
-   "sector": "auto",
-   "regime": "trending",
-   "signal": "bearish",
-   "signal_strength": -0.3333,
-   "volatility_bucket": "medium",
-   "indicators_used": [
-    "supertrend",
-    "macd",
-    "sma_cross"
-   ],
-   "sector_momentum_long": -0.0642,
-   "relative_momentum_long": -0.1247,
-   "score": -0.5076,
-   "rationale": "ADX 26 (trending) -> weighting supertrend, macd, sma_cross; -18.9% over ~63d; ATR 2.7% of price",
-   "reading": {
-    "price": 10027.0,
-    "rsi": 35.72,
-    "macd_hist": -81.1717,
-    "supertrend_direction": -1,
-    "sma_fast": 10514.76,
-    "sma_slow": 10420.4125,
-    "bollinger_pct_b": -0.0667,
-    "adx": 25.76,
-    "atr_pct": 0.0269,
-    "momentum_short": -0.0487,
-    "momentum_long": -0.1888,
-    "annualised_volatility": 0.2702
-   }
-  },
-  {
    "key": "IN:CUMMINSIND",
    "symbol": "CUMMINSIND",
    "name": "Cummins India",
@@ -10438,6 +10404,40 @@
     "momentum_short": -0.1364,
     "momentum_long": -0.2567,
     "annualised_volatility": 0.5019
+   }
+  },
+  {
+   "key": "IN:BAJAJ-AUTO",
+   "symbol": "BAJAJ-AUTO",
+   "name": "Bajaj Auto",
+   "region": "india",
+   "sector": "auto",
+   "regime": "trending",
+   "signal": "bearish",
+   "signal_strength": -0.3333,
+   "volatility_bucket": "medium",
+   "indicators_used": [
+    "supertrend",
+    "macd",
+    "sma_cross"
+   ],
+   "sector_momentum_long": -0.0623,
+   "relative_momentum_long": -0.1265,
+   "score": -0.5119,
+   "rationale": "ADX 26 (trending) -> weighting supertrend, macd, sma_cross; -18.9% over ~63d; ATR 2.7% of price",
+   "reading": {
+    "price": 10027.0,
+    "rsi": 35.72,
+    "macd_hist": -81.1717,
+    "supertrend_direction": -1,
+    "sma_fast": 10514.76,
+    "sma_slow": 10420.4125,
+    "bollinger_pct_b": -0.0667,
+    "adx": 25.76,
+    "atr_pct": 0.0269,
+    "momentum_short": -0.0487,
+    "momentum_long": -0.1888,
+    "annualised_volatility": 0.2702
    }
   },
   {
@@ -10536,7 +10536,7 @@
     "sma_slow": 25.4565,
     "bollinger_pct_b": 0.1293,
     "adx": 28.53,
-    "atr_pct": 0.0287,
+    "atr_pct": 0.0288,
     "momentum_short": -0.0161,
     "momentum_long": -0.077,
     "annualised_volatility": 0.3166
@@ -11147,7 +11147,7 @@
     "sma_slow": 32.7464,
     "bollinger_pct_b": 0.3008,
     "adx": 25.25,
-    "atr_pct": 0.0328,
+    "atr_pct": 0.0329,
     "momentum_short": -0.0997,
     "momentum_long": 0.0,
     "annualised_volatility": 0.3082
@@ -11268,9 +11268,9 @@
     "macd",
     "sma_cross"
    ],
-   "sector_momentum_long": -0.0642,
-   "relative_momentum_long": -0.0651,
-   "score": -0.802,
+   "sector_momentum_long": -0.0623,
+   "relative_momentum_long": -0.067,
+   "score": -0.8064,
    "rationale": "ADX 27 (trending) -> weighting supertrend, macd, sma_cross; -12.9% over ~63d; ATR 3.5% of price",
    "reading": {
     "price": 148.48,
@@ -11450,8 +11450,8 @@
     "sma_fast": 183.4674,
     "sma_slow": 194.2737,
     "bollinger_pct_b": 0.2449,
-    "adx": 26.73,
-    "atr_pct": 0.0321,
+    "adx": 26.74,
+    "atr_pct": 0.0322,
     "momentum_short": -0.1241,
     "momentum_long": -0.2196,
     "annualised_volatility": 0.3171
@@ -11532,8 +11532,8 @@
   {
    "sector": "energy",
    "count": 18,
-   "avg_momentum_long": -0.0071,
-   "avg_score": 0.0774
+   "avg_momentum_long": -0.0064,
+   "avg_score": 0.0776
   },
   {
    "sector": "chemicals",
@@ -11574,8 +11574,8 @@
   {
    "sector": "auto",
    "count": 18,
-   "avg_momentum_long": -0.0642,
-   "avg_score": 0.045
+   "avg_momentum_long": -0.0623,
+   "avg_score": 0.0282
   },
   {
    "sector": "tech",
