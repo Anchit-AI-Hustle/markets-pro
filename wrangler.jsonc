@@ -1,0 +1,16 @@
+{
+  // Cloudflare Workers host for markets-pro (standby/primary while Vercel is paused).
+  // Build: PYTHONPATH=src python3 -m autotrader.web.build --out public --live data/live
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "markets-pro",
+  "compatibility_date": "2026-11-04",
+  "main": "cloudflare/worker.js",
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS",
+    "run_worker_first": ["/markets-pro/api/*", "/api/*"],
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page"
+  },
+  "observability": { "enabled": true }
+}
