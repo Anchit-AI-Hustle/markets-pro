@@ -61923,7 +61923,7 @@
    "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001811210&type=10-K"
   },
   "US:GLD": {
-   "entity": "SPDR\u00ae GOLD TRUST",
+   "entity": "SPDR GOLD TRUST",
    "series": {
     "net_income": [
      {
