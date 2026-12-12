@@ -16,10 +16,10 @@
      "trades": 76,
      "wins": 35,
      "win_rate": 0.4605,
-     "profit_factor": 0.972,
+     "profit_factor": 0.973,
      "p_value": 0.7889,
-     "net_base": -79.43,
-     "tested_from": "2016-12-12"
+     "net_base": -77.41,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "breakout",
@@ -29,8 +29,8 @@
      "win_rate": 0.2759,
      "profit_factor": 0.416,
      "p_value": 0.9959,
-     "net_base": -585.39,
-     "tested_from": "2016-12-12"
+     "net_base": -584.31,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "momentum",
@@ -53,8 +53,8 @@
      "win_rate": 0.527,
      "profit_factor": 1.555,
      "p_value": 0.3638,
-     "net_base": 921.16,
-     "tested_from": "2016-12-12"
+     "net_base": 919.46,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "breakout",
@@ -64,8 +64,8 @@
      "win_rate": 0.4865,
      "profit_factor": 0.951,
      "p_value": 0.6286,
-     "net_base": -68.67,
-     "tested_from": "2016-12-12"
+     "net_base": -68.55,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "momentum",
@@ -88,8 +88,8 @@
      "win_rate": 0.5,
      "profit_factor": 1.059,
      "p_value": 0.5561,
-     "net_base": 116.93,
-     "tested_from": "2016-12-12"
+     "net_base": 116.71,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "breakout",
@@ -99,8 +99,8 @@
      "win_rate": 0.5238,
      "profit_factor": 1.372,
      "p_value": 0.5,
-     "net_base": 211.93,
-     "tested_from": "2016-12-12"
+     "net_base": 211.54,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "momentum",
@@ -123,8 +123,8 @@
      "win_rate": 0.4359,
      "profit_factor": 0.931,
      "p_value": 0.8937,
-     "net_base": -248.37,
-     "tested_from": "2016-12-12"
+     "net_base": -247.91,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "breakout",
@@ -132,10 +132,10 @@
      "trades": 51,
      "wins": 28,
      "win_rate": 0.549,
-     "profit_factor": 1.466,
+     "profit_factor": 1.463,
      "p_value": 0.2879,
-     "net_base": 793.43,
-     "tested_from": "2016-12-12"
+     "net_base": 776.3,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "momentum",
@@ -158,8 +158,8 @@
      "win_rate": 0.44,
      "profit_factor": 0.776,
      "p_value": 0.7878,
-     "net_base": -225.4,
-     "tested_from": "2022-09-12"
+     "net_base": -224.99,
+     "tested_from": "2022-09-14"
     },
     {
      "logic": "breakout",
@@ -188,8 +188,8 @@
      "win_rate": 0.4853,
      "profit_factor": 1.022,
      "p_value": 0.6418,
-     "net_base": 58.0,
-     "tested_from": "2017-06-08"
+     "net_base": 57.89,
+     "tested_from": "2017-06-12"
     },
     {
      "logic": "breakout",
@@ -199,8 +199,8 @@
      "win_rate": 0.5455,
      "profit_factor": 0.858,
      "p_value": 0.4159,
-     "net_base": -93.33,
-     "tested_from": "2017-06-08"
+     "net_base": -93.16,
+     "tested_from": "2017-06-12"
     },
     {
      "logic": "momentum",
@@ -223,13 +223,13 @@
      "win_rate": 0.5588,
      "profit_factor": 1.173,
      "p_value": 0.3038,
-     "net_base": 177.93,
-     "tested_from": "2021-06-16"
+     "net_base": 177.61,
+     "tested_from": "2021-06-18"
     },
     {
      "logic": "breakout",
      "verdict": "insufficient",
-     "trades": 16,
+     "trades": 15,
      "needed": 20
     },
     {
@@ -251,10 +251,10 @@
      "trades": 56,
      "wins": 26,
      "win_rate": 0.4643,
-     "profit_factor": 0.879,
+     "profit_factor": 0.88,
      "p_value": 0.7478,
-     "net_base": -267.93,
-     "tested_from": "2016-12-12"
+     "net_base": -265.2,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "breakout",
@@ -264,8 +264,8 @@
      "win_rate": 0.5652,
      "profit_factor": 1.985,
      "p_value": 0.3388,
-     "net_base": 566.89,
-     "tested_from": "2016-12-12"
+     "net_base": 565.85,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "momentum",
@@ -288,8 +288,8 @@
      "win_rate": 0.4762,
      "profit_factor": 0.79,
      "p_value": 0.6682,
-     "net_base": -170.77,
-     "tested_from": "2023-11-01"
+     "net_base": -170.46,
+     "tested_from": "2023-11-03"
     },
     {
      "logic": "breakout",
@@ -313,13 +313,13 @@
     {
      "logic": "pullback",
      "verdict": "no_edge",
-     "trades": 65,
+     "trades": 64,
      "wins": 29,
-     "win_rate": 0.4462,
-     "profit_factor": 0.944,
-     "p_value": 0.8395,
-     "net_base": -138.84,
-     "tested_from": "2019-06-18"
+     "win_rate": 0.4531,
+     "profit_factor": 0.965,
+     "p_value": 0.8091,
+     "net_base": -84.15,
+     "tested_from": "2019-06-20"
     },
     {
      "logic": "breakout",
@@ -329,8 +329,8 @@
      "win_rate": 0.5357,
      "profit_factor": 1.672,
      "p_value": 0.4253,
-     "net_base": 603.8,
-     "tested_from": "2019-06-18"
+     "net_base": 602.69,
+     "tested_from": "2019-06-20"
     },
     {
      "logic": "momentum",
@@ -353,19 +353,19 @@
      "win_rate": 0.494,
      "profit_factor": 1.208,
      "p_value": 0.5868,
-     "net_base": 597.68,
-     "tested_from": "2016-12-12"
+     "net_base": 596.58,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "breakout",
      "verdict": "profitable_but_unproven",
-     "trades": 27,
-     "wins": 15,
-     "win_rate": 0.5556,
-     "profit_factor": 1.269,
-     "p_value": 0.3506,
-     "net_base": 200.02,
-     "tested_from": "2016-12-12"
+     "trades": 28,
+     "wins": 16,
+     "win_rate": 0.5714,
+     "profit_factor": 1.278,
+     "p_value": 0.2858,
+     "net_base": 206.05,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "momentum",
@@ -388,8 +388,8 @@
      "win_rate": 0.5469,
      "profit_factor": 1.146,
      "p_value": 0.2662,
-     "net_base": 366.48,
-     "tested_from": "2016-12-12"
+     "net_base": 365.8,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "breakout",
@@ -399,8 +399,8 @@
      "win_rate": 0.3333,
      "profit_factor": 0.542,
      "p_value": 0.9739,
-     "net_base": -407.55,
-     "tested_from": "2016-12-12"
+     "net_base": -409.6,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "momentum",
@@ -423,8 +423,8 @@
      "win_rate": 0.4444,
      "profit_factor": 0.711,
      "p_value": 0.8556,
-     "net_base": -928.92,
-     "tested_from": "2016-12-12"
+     "net_base": -927.22,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "breakout",
@@ -434,8 +434,8 @@
      "win_rate": 0.4865,
      "profit_factor": 0.824,
      "p_value": 0.6286,
-     "net_base": -155.46,
-     "tested_from": "2016-12-12"
+     "net_base": -155.17,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "momentum",
@@ -458,8 +458,8 @@
      "win_rate": 0.4789,
      "profit_factor": 1.052,
      "p_value": 0.6823,
-     "net_base": 133.33,
-     "tested_from": "2017-02-01"
+     "net_base": 133.08,
+     "tested_from": "2017-02-03"
     },
     {
      "logic": "breakout",
@@ -469,8 +469,8 @@
      "win_rate": 0.5714,
      "profit_factor": 1.674,
      "p_value": 0.2858,
-     "net_base": 435.3,
-     "tested_from": "2017-02-01"
+     "net_base": 434.5,
+     "tested_from": "2017-02-03"
     },
     {
      "logic": "momentum",
@@ -493,8 +493,8 @@
      "win_rate": 0.4,
      "profit_factor": 0.783,
      "p_value": 0.8998,
-     "net_base": -229.41,
-     "tested_from": "2022-03-23"
+     "net_base": -228.98,
+     "tested_from": "2022-03-25"
     },
     {
      "logic": "breakout",
@@ -523,8 +523,8 @@
      "win_rate": 0.5,
      "profit_factor": 1.069,
      "p_value": 0.5573,
-     "net_base": 124.48,
-     "tested_from": "2016-12-12"
+     "net_base": 124.25,
+     "tested_from": "2016-12-16"
     },
     {
      "logic": "breakout",
@@ -534,8 +534,8 @@
      "win_rate": 0.3889,
      "profit_factor": 0.63,
      "p_value": 0.9338,
-     "net_base": -508.59,
-     "tested_from": "2016-12-12"
+     "net_base": -507.66,
+     "tested_from": "2016-12-16"
     },
     {
      "logic": "momentum",
@@ -558,8 +558,8 @@
      "win_rate": 0.4857,
      "profit_factor": 0.975,
      "p_value": 0.6399,
-     "net_base": -72.68,
-     "tested_from": "2016-12-12"
+     "net_base": -72.54,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "breakout",
@@ -588,8 +588,8 @@
      "win_rate": 0.4714,
      "profit_factor": 0.875,
      "p_value": 0.7248,
-     "net_base": -351.78,
-     "tested_from": "2016-12-12"
+     "net_base": -351.13,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "breakout",
@@ -599,8 +599,8 @@
      "win_rate": 0.5152,
      "profit_factor": 1.351,
      "p_value": 0.5,
-     "net_base": 351.69,
-     "tested_from": "2016-12-12"
+     "net_base": 351.04,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "momentum",
@@ -623,8 +623,8 @@
      "win_rate": 0.4878,
      "profit_factor": 0.874,
      "p_value": 0.6297,
-     "net_base": -408.06,
-     "tested_from": "2016-12-12"
+     "net_base": -407.31,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "breakout",
@@ -634,8 +634,8 @@
      "win_rate": 0.5122,
      "profit_factor": 1.189,
      "p_value": 0.5,
-     "net_base": 267.14,
-     "tested_from": "2016-12-12"
+     "net_base": 266.65,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "momentum",
@@ -658,8 +658,8 @@
      "win_rate": 0.5065,
      "profit_factor": 1.133,
      "p_value": 0.5,
-     "net_base": 456.47,
-     "tested_from": "2016-12-12"
+     "net_base": 455.63,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "breakout",
@@ -669,8 +669,8 @@
      "win_rate": 0.3684,
      "profit_factor": 0.461,
      "p_value": 0.9635,
-     "net_base": -792.94,
-     "tested_from": "2016-12-12"
+     "net_base": -791.48,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "momentum",
@@ -693,19 +693,19 @@
      "win_rate": 0.55,
      "profit_factor": 1.163,
      "p_value": 0.2595,
-     "net_base": 344.21,
-     "tested_from": "2016-12-12"
+     "net_base": 343.58,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "breakout",
-     "verdict": "no_edge",
-     "trades": 34,
+     "verdict": "profitable_but_unproven",
+     "trades": 33,
      "wins": 16,
-     "win_rate": 0.4706,
-     "profit_factor": 0.972,
-     "p_value": 0.6962,
-     "net_base": -29.48,
-     "tested_from": "2016-12-12"
+     "win_rate": 0.4848,
+     "profit_factor": 1.047,
+     "p_value": 0.6358,
+     "net_base": 45.97,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "momentum",
@@ -753,8 +753,8 @@
      "win_rate": 0.3636,
      "profit_factor": 0.627,
      "p_value": 0.985,
-     "net_base": -922.85,
-     "tested_from": "2016-12-12"
+     "net_base": -921.15,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "breakout",
@@ -764,8 +764,8 @@
      "win_rate": 0.5806,
      "profit_factor": 1.859,
      "p_value": 0.2366,
-     "net_base": 512.65,
-     "tested_from": "2016-12-12"
+     "net_base": 511.71,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "momentum",
@@ -783,13 +783,13 @@
     {
      "logic": "pullback",
      "verdict": "insufficient",
-     "trades": 13,
+     "trades": 12,
      "needed": 20
     },
     {
      "logic": "breakout",
      "verdict": "insufficient",
-     "trades": 17,
+     "trades": 18,
      "needed": 20
     },
     {
@@ -813,8 +813,8 @@
      "win_rate": 0.5,
      "profit_factor": 0.992,
      "p_value": 0.5531,
-     "net_base": -20.2,
-     "tested_from": "2016-12-12"
+     "net_base": -20.17,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "breakout",
@@ -824,8 +824,8 @@
      "win_rate": 0.6,
      "profit_factor": 1.041,
      "p_value": 0.1553,
-     "net_base": 37.05,
-     "tested_from": "2016-12-12"
+     "net_base": 36.99,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "momentum",
@@ -848,8 +848,8 @@
      "win_rate": 0.5,
      "profit_factor": 1.197,
      "p_value": 0.5456,
-     "net_base": 528.35,
-     "tested_from": "2016-12-12"
+     "net_base": 527.38,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "breakout",
@@ -857,10 +857,10 @@
      "trades": 33,
      "wins": 16,
      "win_rate": 0.4848,
-     "profit_factor": 0.936,
+     "profit_factor": 0.926,
      "p_value": 0.6358,
-     "net_base": -51.5,
-     "tested_from": "2016-12-12"
+     "net_base": -60.4,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "momentum",
@@ -883,8 +883,8 @@
      "win_rate": 0.5179,
      "profit_factor": 1.259,
      "p_value": 0.4469,
-     "net_base": 560.81,
-     "tested_from": "2016-12-12"
+     "net_base": 559.78,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "breakout",
@@ -894,8 +894,8 @@
      "win_rate": 0.4286,
      "profit_factor": 0.802,
      "p_value": 0.8275,
-     "net_base": -163.4,
-     "tested_from": "2016-12-12"
+     "net_base": -163.1,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "momentum",
@@ -918,19 +918,19 @@
      "win_rate": 0.5238,
      "profit_factor": 1.166,
      "p_value": 0.3718,
-     "net_base": 458.45,
-     "tested_from": "2016-12-12"
+     "net_base": 457.6,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "breakout",
      "verdict": "profitable_but_unproven",
-     "trades": 25,
+     "trades": 24,
      "wins": 12,
-     "win_rate": 0.48,
-     "profit_factor": 1.382,
-     "p_value": 0.655,
-     "net_base": 251.48,
-     "tested_from": "2016-12-12"
+     "win_rate": 0.5,
+     "profit_factor": 1.399,
+     "p_value": 0.5806,
+     "net_base": 259.23,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "momentum",
@@ -953,8 +953,8 @@
      "win_rate": 0.5246,
      "profit_factor": 1.274,
      "p_value": 0.3991,
-     "net_base": 642.39,
-     "tested_from": "2016-12-12"
+     "net_base": 641.21,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "breakout",
@@ -964,8 +964,8 @@
      "win_rate": 0.5135,
      "profit_factor": 1.241,
      "p_value": 0.5,
-     "net_base": 224.85,
-     "tested_from": "2016-12-12"
+     "net_base": 224.43,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "momentum",
@@ -988,8 +988,8 @@
      "win_rate": 0.4154,
      "profit_factor": 1.022,
      "p_value": 0.932,
-     "net_base": 62.82,
-     "tested_from": "2016-12-12"
+     "net_base": 62.7,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "breakout",
@@ -999,8 +999,8 @@
      "win_rate": 0.4,
      "profit_factor": 0.514,
      "p_value": 0.8684,
-     "net_base": -365.93,
-     "tested_from": "2016-12-12"
+     "net_base": -365.26,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "momentum",
@@ -1023,19 +1023,19 @@
      "win_rate": 0.431,
      "profit_factor": 0.782,
      "p_value": 0.8815,
-     "net_base": -411.51,
-     "tested_from": "2016-12-12"
+     "net_base": -410.75,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "breakout",
      "verdict": "profitable_but_unproven",
-     "trades": 32,
-     "wins": 16,
-     "win_rate": 0.5,
-     "profit_factor": 1.392,
-     "p_value": 0.57,
-     "net_base": 323.4,
-     "tested_from": "2016-12-12"
+     "trades": 33,
+     "wins": 17,
+     "win_rate": 0.5152,
+     "profit_factor": 1.431,
+     "p_value": 0.5,
+     "net_base": 354.72,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "momentum",
@@ -1053,13 +1053,13 @@
     {
      "logic": "pullback",
      "verdict": "no_edge",
-     "trades": 65,
+     "trades": 64,
      "wins": 31,
-     "win_rate": 0.4769,
-     "profit_factor": 0.844,
-     "p_value": 0.6899,
-     "net_base": -388.1,
-     "tested_from": "2016-12-12"
+     "win_rate": 0.4844,
+     "profit_factor": 0.849,
+     "p_value": 0.646,
+     "net_base": -370.96,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "breakout",
@@ -1069,8 +1069,8 @@
      "win_rate": 0.4348,
      "profit_factor": 1.039,
      "p_value": 0.7976,
-     "net_base": 29.96,
-     "tested_from": "2016-12-12"
+     "net_base": 29.91,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "momentum",
@@ -1091,10 +1091,10 @@
      "trades": 65,
      "wins": 34,
      "win_rate": 0.5231,
-     "profit_factor": 1.032,
+     "profit_factor": 1.036,
      "p_value": 0.4022,
-     "net_base": 67.82,
-     "tested_from": "2016-12-12"
+     "net_base": 74.67,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "breakout",
@@ -1104,8 +1104,8 @@
      "win_rate": 0.7391,
      "profit_factor": 3.227,
      "p_value": 0.0173,
-     "net_base": 833.31,
-     "tested_from": "2016-12-12"
+     "net_base": 831.78,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "momentum",
@@ -1123,13 +1123,13 @@
     {
      "logic": "pullback",
      "verdict": "profitable_but_unproven",
-     "trades": 48,
+     "trades": 47,
      "wins": 23,
-     "win_rate": 0.4792,
-     "profit_factor": 1.394,
-     "p_value": 0.6673,
-     "net_base": 666.81,
-     "tested_from": "2022-01-04"
+     "win_rate": 0.4894,
+     "profit_factor": 1.405,
+     "p_value": 0.6146,
+     "net_base": 678.85,
+     "tested_from": "2022-01-06"
     },
     {
      "logic": "breakout",
@@ -1139,8 +1139,8 @@
      "win_rate": 0.625,
      "profit_factor": 2.972,
      "p_value": 0.1537,
-     "net_base": 1187.43,
-     "tested_from": "2022-01-04"
+     "net_base": 1185.24,
+     "tested_from": "2022-01-06"
     },
     {
      "logic": "momentum",
@@ -1163,8 +1163,8 @@
      "win_rate": 0.5072,
      "profit_factor": 0.917,
      "p_value": 0.5,
-     "net_base": -211.4,
-     "tested_from": "2016-12-12"
+     "net_base": -211.01,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "breakout",
@@ -1174,8 +1174,8 @@
      "win_rate": 0.4706,
      "profit_factor": 1.134,
      "p_value": 0.6962,
-     "net_base": 167.56,
-     "tested_from": "2016-12-12"
+     "net_base": 167.25,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "momentum",
@@ -1198,8 +1198,8 @@
      "win_rate": 0.4848,
      "profit_factor": 1.238,
      "p_value": 0.6358,
-     "net_base": 330.18,
-     "tested_from": "2022-03-17"
+     "net_base": 329.57,
+     "tested_from": "2022-03-22"
     },
     {
      "logic": "breakout",
@@ -1222,14 +1222,14 @@
    "logics": [
     {
      "logic": "pullback",
-     "verdict": "profitable_but_unproven",
-     "trades": 84,
+     "verdict": "no_edge",
+     "trades": 85,
      "wins": 42,
-     "win_rate": 0.5,
-     "profit_factor": 1.02,
-     "p_value": 0.5434,
-     "net_base": 68.04,
-     "tested_from": "2016-12-12"
+     "win_rate": 0.4941,
+     "profit_factor": 0.97,
+     "p_value": 0.5858,
+     "net_base": -107.88,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "breakout",
@@ -1239,8 +1239,8 @@
      "win_rate": 0.375,
      "profit_factor": 0.694,
      "p_value": 0.9242,
-     "net_base": -219.61,
-     "tested_from": "2016-12-12"
+     "net_base": -219.2,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "momentum",
@@ -1249,8 +1249,8 @@
      "needed": 20
     }
    ],
-   "best": "pullback",
-   "best_verdict": "profitable_but_unproven"
+   "best": null,
+   "best_verdict": "none"
   },
   "IN:CIPLA": {
    "symbol": "CIPLA",
@@ -1263,8 +1263,8 @@
      "win_rate": 0.4918,
      "profit_factor": 1.181,
      "p_value": 0.6009,
-     "net_base": 371.79,
-     "tested_from": "2016-12-12"
+     "net_base": 371.11,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "breakout",
@@ -1274,8 +1274,8 @@
      "win_rate": 0.35,
      "profit_factor": 0.726,
      "p_value": 0.9423,
-     "net_base": -196.37,
-     "tested_from": "2016-12-12"
+     "net_base": -196.01,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "momentum",
@@ -1298,8 +1298,8 @@
      "win_rate": 0.4318,
      "profit_factor": 0.878,
      "p_value": 0.8544,
-     "net_base": -179.99,
-     "tested_from": "2018-11-26"
+     "net_base": -179.66,
+     "tested_from": "2018-11-28"
     },
     {
      "logic": "breakout",
@@ -1309,8 +1309,8 @@
      "win_rate": 0.2727,
      "profit_factor": 0.695,
      "p_value": 0.9915,
-     "net_base": -272.06,
-     "tested_from": "2018-11-26"
+     "net_base": -271.56,
+     "tested_from": "2018-11-28"
     },
     {
      "logic": "momentum",
@@ -1333,8 +1333,8 @@
      "win_rate": 0.5844,
      "profit_factor": 1.436,
      "p_value": 0.0855,
-     "net_base": 1271.01,
-     "tested_from": "2016-12-12"
+     "net_base": 1268.67,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "breakout",
@@ -1344,8 +1344,8 @@
      "win_rate": 0.4722,
      "profit_factor": 1.108,
      "p_value": 0.6911,
-     "net_base": 129.44,
-     "tested_from": "2016-12-12"
+     "net_base": 129.2,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "momentum",
@@ -1368,8 +1368,8 @@
      "win_rate": 0.4737,
      "profit_factor": 0.968,
      "p_value": 0.7017,
-     "net_base": -46.28,
-     "tested_from": "2016-12-12"
+     "net_base": -46.2,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "breakout",
@@ -1379,8 +1379,8 @@
      "win_rate": 0.5143,
      "profit_factor": 1.2,
      "p_value": 0.5,
-     "net_base": 224.87,
-     "tested_from": "2016-12-12"
+     "net_base": 224.46,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "momentum",
@@ -1401,10 +1401,10 @@
      "trades": 55,
      "wins": 23,
      "win_rate": 0.4182,
-     "profit_factor": 0.778,
+     "profit_factor": 0.779,
      "p_value": 0.9115,
-     "net_base": -436.8,
-     "tested_from": "2016-12-12"
+     "net_base": -440.49,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "breakout",
@@ -1458,8 +1458,8 @@
      "win_rate": 0.5,
      "profit_factor": 1.334,
      "p_value": 0.5497,
-     "net_base": 610.72,
-     "tested_from": "2016-12-12"
+     "net_base": 609.59,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "breakout",
@@ -1469,8 +1469,8 @@
      "win_rate": 0.6154,
      "profit_factor": 1.734,
      "p_value": 0.0998,
-     "net_base": 734.91,
-     "tested_from": "2016-12-12"
+     "net_base": 733.56,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "momentum",
@@ -1491,10 +1491,10 @@
      "trades": 60,
      "wins": 25,
      "win_rate": 0.4167,
-     "profit_factor": 1.089,
+     "profit_factor": 1.088,
      "p_value": 0.9225,
-     "net_base": 199.16,
-     "tested_from": "2016-12-12"
+     "net_base": 201.39,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "breakout",
@@ -1523,8 +1523,8 @@
      "win_rate": 0.4583,
      "profit_factor": 0.984,
      "p_value": 0.7294,
-     "net_base": -18.5,
-     "tested_from": "2022-12-13"
+     "net_base": -18.46,
+     "tested_from": "2022-12-15"
     },
     {
      "logic": "breakout",
@@ -1553,8 +1553,8 @@
      "win_rate": 0.5593,
      "profit_factor": 1.536,
      "p_value": 0.2175,
-     "net_base": 1017.47,
-     "tested_from": "2018-11-06"
+     "net_base": 1015.6,
+     "tested_from": "2018-11-09"
     },
     {
      "logic": "breakout",
@@ -1564,8 +1564,8 @@
      "win_rate": 0.3077,
      "profit_factor": 0.512,
      "p_value": 0.9855,
-     "net_base": -530.29,
-     "tested_from": "2018-11-06"
+     "net_base": -529.32,
+     "tested_from": "2018-11-09"
     },
     {
      "logic": "momentum",
@@ -1588,8 +1588,8 @@
      "win_rate": 0.6125,
      "profit_factor": 1.848,
      "p_value": 0.0283,
-     "net_base": 1910.8,
-     "tested_from": "2016-12-12"
+     "net_base": 1907.29,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "breakout",
@@ -1599,8 +1599,8 @@
      "win_rate": 0.4737,
      "profit_factor": 1.126,
      "p_value": 0.6864,
-     "net_base": 128.58,
-     "tested_from": "2016-12-12"
+     "net_base": 128.34,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "momentum",
@@ -1623,8 +1623,8 @@
      "win_rate": 0.6667,
      "profit_factor": 2.62,
      "p_value": 0.0401,
-     "net_base": 1486.32,
-     "tested_from": "2022-04-28"
+     "net_base": 1483.58,
+     "tested_from": "2022-05-02"
     },
     {
      "logic": "breakout",
@@ -1653,8 +1653,8 @@
      "win_rate": 0.5,
      "profit_factor": 0.963,
      "p_value": 0.5489,
-     "net_base": -96.23,
-     "tested_from": "2017-03-27"
+     "net_base": -96.05,
+     "tested_from": "2017-03-29"
     },
     {
      "logic": "breakout",
@@ -1664,8 +1664,8 @@
      "win_rate": 0.4688,
      "profit_factor": 1.103,
      "p_value": 0.7017,
-     "net_base": 95.52,
-     "tested_from": "2017-03-27"
+     "net_base": 95.34,
+     "tested_from": "2017-03-29"
     },
     {
      "logic": "momentum",
@@ -1688,8 +1688,8 @@
      "win_rate": 0.2308,
      "profit_factor": 0.375,
      "p_value": 0.9988,
-     "net_base": -915.97,
-     "tested_from": "2022-01-25"
+     "net_base": -914.29,
+     "tested_from": "2022-01-28"
     },
     {
      "logic": "breakout",
@@ -1713,13 +1713,13 @@
     {
      "logic": "pullback",
      "verdict": "no_edge",
-     "trades": 63,
-     "wins": 26,
-     "win_rate": 0.4127,
-     "profit_factor": 0.675,
-     "p_value": 0.935,
-     "net_base": -811.24,
-     "tested_from": "2016-12-12"
+     "trades": 64,
+     "wins": 27,
+     "win_rate": 0.4219,
+     "profit_factor": 0.701,
+     "p_value": 0.9157,
+     "net_base": -744.34,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "breakout",
@@ -1729,8 +1729,8 @@
      "win_rate": 0.3571,
      "profit_factor": 0.635,
      "p_value": 0.9564,
-     "net_base": -309.02,
-     "tested_from": "2016-12-12"
+     "net_base": -308.45,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "momentum",
@@ -1753,19 +1753,19 @@
      "win_rate": 0.5,
      "profit_factor": 0.897,
      "p_value": 0.5424,
-     "net_base": -416.71,
-     "tested_from": "2016-12-12"
+     "net_base": -415.95,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "breakout",
      "verdict": "profitable_but_unproven",
-     "trades": 25,
+     "trades": 26,
      "wins": 14,
-     "win_rate": 0.56,
-     "profit_factor": 1.071,
-     "p_value": 0.345,
-     "net_base": 58.78,
-     "tested_from": "2016-12-12"
+     "win_rate": 0.5385,
+     "profit_factor": 1.055,
+     "p_value": 0.4225,
+     "net_base": 46.21,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "momentum",
@@ -1788,8 +1788,8 @@
      "win_rate": 0.4737,
      "profit_factor": 1.157,
      "p_value": 0.7167,
-     "net_base": 475.0,
-     "tested_from": "2016-12-12"
+     "net_base": 474.12,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "breakout",
@@ -1799,8 +1799,8 @@
      "win_rate": 0.5526,
      "profit_factor": 1.721,
      "p_value": 0.3136,
-     "net_base": 708.6,
-     "tested_from": "2016-12-12"
+     "net_base": 707.3,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "momentum",
@@ -1823,8 +1823,8 @@
      "win_rate": 0.619,
      "profit_factor": 2.015,
      "p_value": 0.1917,
-     "net_base": 690.49,
-     "tested_from": "2024-03-28"
+     "net_base": 689.22,
+     "tested_from": "2024-04-02"
     },
     {
      "logic": "breakout",
@@ -1853,8 +1853,8 @@
      "win_rate": 0.4625,
      "profit_factor": 1.055,
      "p_value": 0.783,
-     "net_base": 194.09,
-     "tested_from": "2016-12-12"
+     "net_base": 193.74,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "breakout",
@@ -1864,8 +1864,8 @@
      "win_rate": 0.4324,
      "profit_factor": 0.858,
      "p_value": 0.838,
-     "net_base": -175.08,
-     "tested_from": "2016-12-12"
+     "net_base": -174.76,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "momentum",
@@ -1888,8 +1888,8 @@
      "win_rate": 0.5645,
      "profit_factor": 1.265,
      "p_value": 0.1871,
-     "net_base": 509.56,
-     "tested_from": "2017-02-23"
+     "net_base": 508.62,
+     "tested_from": "2017-02-28"
     },
     {
      "logic": "breakout",
@@ -1899,8 +1899,8 @@
      "win_rate": 0.3667,
      "profit_factor": 0.745,
      "p_value": 0.9506,
-     "net_base": -243.4,
-     "tested_from": "2017-02-23"
+     "net_base": -242.96,
+     "tested_from": "2017-02-28"
     },
     {
      "logic": "momentum",
@@ -1923,8 +1923,8 @@
      "win_rate": 0.5246,
      "profit_factor": 1.582,
      "p_value": 0.3991,
-     "net_base": 997.32,
-     "tested_from": "2016-12-12"
+     "net_base": 995.48,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "breakout",
@@ -1934,8 +1934,8 @@
      "win_rate": 0.2083,
      "profit_factor": 0.368,
      "p_value": 0.9992,
-     "net_base": -614.48,
-     "tested_from": "2016-12-12"
+     "net_base": -618.5,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "momentum",
@@ -1958,8 +1958,8 @@
      "win_rate": 0.4127,
      "profit_factor": 0.743,
      "p_value": 0.935,
-     "net_base": -661.71,
-     "tested_from": "2016-12-12"
+     "net_base": -660.49,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "breakout",
@@ -1967,10 +1967,10 @@
      "trades": 27,
      "wins": 12,
      "win_rate": 0.4444,
-     "profit_factor": 1.18,
+     "profit_factor": 1.181,
      "p_value": 0.779,
-     "net_base": 155.24,
-     "tested_from": "2016-12-12"
+     "net_base": 158.47,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "momentum",
@@ -1993,8 +1993,8 @@
      "win_rate": 0.5316,
      "profit_factor": 1.297,
      "p_value": 0.3265,
-     "net_base": 800.32,
-     "tested_from": "2016-12-12"
+     "net_base": 798.85,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "breakout",
@@ -2004,8 +2004,8 @@
      "win_rate": 0.375,
      "profit_factor": 0.815,
      "p_value": 0.9449,
-     "net_base": -211.81,
-     "tested_from": "2016-12-12"
+     "net_base": -211.42,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "momentum",
@@ -2028,8 +2028,8 @@
      "win_rate": 0.5254,
      "profit_factor": 1.154,
      "p_value": 0.3974,
-     "net_base": 350.36,
-     "tested_from": "2016-12-12"
+     "net_base": 349.72,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "breakout",
@@ -2039,8 +2039,8 @@
      "win_rate": 0.3913,
      "profit_factor": 0.368,
      "p_value": 0.895,
-     "net_base": -474.81,
-     "tested_from": "2016-12-12"
+     "net_base": -473.94,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "momentum",
@@ -2063,8 +2063,8 @@
      "win_rate": 0.5143,
      "profit_factor": 1.429,
      "p_value": 0.4525,
-     "net_base": 969.92,
-     "tested_from": "2016-12-12"
+     "net_base": 968.14,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "breakout",
@@ -2074,8 +2074,8 @@
      "win_rate": 0.3714,
      "profit_factor": 0.702,
      "p_value": 0.9552,
-     "net_base": -407.41,
-     "tested_from": "2016-12-12"
+     "net_base": -406.66,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "momentum",
@@ -2098,8 +2098,8 @@
      "win_rate": 0.5185,
      "profit_factor": 1.337,
      "p_value": 0.446,
-     "net_base": 634.72,
-     "tested_from": "2018-06-19"
+     "net_base": 633.56,
+     "tested_from": "2018-06-21"
     },
     {
      "logic": "breakout",
@@ -2109,8 +2109,8 @@
      "win_rate": 0.5714,
      "profit_factor": 1.345,
      "p_value": 0.2498,
-     "net_base": 373.74,
-     "tested_from": "2018-06-19"
+     "net_base": 373.06,
+     "tested_from": "2018-06-21"
     },
     {
      "logic": "momentum",
@@ -2139,8 +2139,8 @@
      "win_rate": 0.4,
      "profit_factor": 0.94,
      "p_value": 0.9123,
-     "net_base": -90.65,
-     "tested_from": "2018-06-22"
+     "net_base": -90.48,
+     "tested_from": "2018-06-26"
     },
     {
      "logic": "momentum",
@@ -2163,8 +2163,8 @@
      "win_rate": 0.5694,
      "profit_factor": 1.335,
      "p_value": 0.1444,
-     "net_base": 701.16,
-     "tested_from": "2016-12-12"
+     "net_base": 699.87,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "breakout",
@@ -2174,8 +2174,8 @@
      "win_rate": 0.6,
      "profit_factor": 1.282,
      "p_value": 0.1808,
-     "net_base": 223.79,
-     "tested_from": "2016-12-12"
+     "net_base": 223.37,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "momentum",
@@ -2198,8 +2198,8 @@
      "win_rate": 0.6098,
      "profit_factor": 1.397,
      "p_value": 0.1055,
-     "net_base": 475.45,
-     "tested_from": "2022-08-01"
+     "net_base": 474.57,
+     "tested_from": "2022-08-03"
     },
     {
      "logic": "breakout",
@@ -2209,8 +2209,8 @@
      "win_rate": 0.5,
      "profit_factor": 1.77,
      "p_value": 0.5775,
-     "net_base": 508.18,
-     "tested_from": "2022-08-01"
+     "net_base": 507.25,
+     "tested_from": "2022-08-03"
     },
     {
      "logic": "momentum",
@@ -2231,10 +2231,10 @@
      "trades": 68,
      "wins": 38,
      "win_rate": 0.5588,
-     "profit_factor": 0.989,
+     "profit_factor": 0.988,
      "p_value": 0.1981,
-     "net_base": -29.62,
-     "tested_from": "2016-12-12"
+     "net_base": -31.78,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "breakout",
@@ -2244,8 +2244,8 @@
      "win_rate": 0.44,
      "profit_factor": 0.821,
      "p_value": 0.7878,
-     "net_base": -164.51,
-     "tested_from": "2016-12-12"
+     "net_base": -164.21,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "momentum",
@@ -2268,8 +2268,8 @@
      "win_rate": 0.48,
      "profit_factor": 1.084,
      "p_value": 0.6778,
-     "net_base": 246.23,
-     "tested_from": "2016-12-12"
+     "net_base": 245.77,
+     "tested_from": "2016-12-16"
     },
     {
      "logic": "breakout",
@@ -2279,8 +2279,8 @@
      "win_rate": 0.5,
      "profit_factor": 0.7,
      "p_value": 0.57,
-     "net_base": -265.63,
-     "tested_from": "2016-12-12"
+     "net_base": -265.14,
+     "tested_from": "2016-12-16"
     },
     {
      "logic": "momentum",
@@ -2303,8 +2303,8 @@
      "win_rate": 0.5385,
      "profit_factor": 1.587,
      "p_value": 0.4225,
-     "net_base": 434.3,
-     "tested_from": "2022-10-06"
+     "net_base": 433.5,
+     "tested_from": "2022-10-10"
     },
     {
      "logic": "breakout",
@@ -2333,8 +2333,8 @@
      "win_rate": 0.5263,
      "profit_factor": 0.958,
      "p_value": 0.3655,
-     "net_base": -117.08,
-     "tested_from": "2016-12-12"
+     "net_base": -116.87,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "breakout",
@@ -2344,8 +2344,8 @@
      "win_rate": 0.3913,
      "profit_factor": 0.692,
      "p_value": 0.895,
-     "net_base": -248.81,
-     "tested_from": "2016-12-12"
+     "net_base": -246.82,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "momentum",
@@ -2368,8 +2368,8 @@
      "win_rate": 0.5,
      "profit_factor": 1.262,
      "p_value": 0.5775,
-     "net_base": 164.21,
-     "tested_from": "2022-05-30"
+     "net_base": 163.91,
+     "tested_from": "2022-06-01"
     },
     {
      "logic": "breakout",
@@ -2398,8 +2398,8 @@
      "win_rate": 0.46,
      "profit_factor": 0.839,
      "p_value": 0.7601,
-     "net_base": -320.14,
-     "tested_from": "2016-12-12"
+     "net_base": -319.55,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "breakout",
@@ -2410,7 +2410,7 @@
      "profit_factor": 0.995,
      "p_value": 0.7976,
      "net_base": -2.6,
-     "tested_from": "2016-12-12"
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "momentum",
@@ -2428,13 +2428,13 @@
     {
      "logic": "pullback",
      "verdict": "profitable_but_unproven",
-     "trades": 67,
+     "trades": 66,
      "wins": 36,
-     "win_rate": 0.5373,
-     "profit_factor": 1.484,
-     "p_value": 0.3127,
-     "net_base": 1252.87,
-     "tested_from": "2016-12-12"
+     "win_rate": 0.5455,
+     "profit_factor": 1.487,
+     "p_value": 0.2693,
+     "net_base": 1255.46,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "breakout",
@@ -2444,8 +2444,8 @@
      "win_rate": 0.3824,
      "profit_factor": 0.51,
      "p_value": 0.9393,
-     "net_base": -768.62,
-     "tested_from": "2016-12-12"
+     "net_base": -767.21,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "momentum",
@@ -2468,8 +2468,8 @@
      "win_rate": 0.4107,
      "profit_factor": 0.853,
      "p_value": 0.9296,
-     "net_base": -297.97,
-     "tested_from": "2016-12-12"
+     "net_base": -297.43,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "breakout",
@@ -2477,10 +2477,10 @@
      "trades": 34,
      "wins": 16,
      "win_rate": 0.4706,
-     "profit_factor": 0.717,
+     "profit_factor": 0.714,
      "p_value": 0.6962,
-     "net_base": -311.25,
-     "tested_from": "2016-12-12"
+     "net_base": -316.01,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "momentum",
@@ -2503,8 +2503,8 @@
      "win_rate": 0.4,
      "profit_factor": 0.888,
      "p_value": 0.9592,
-     "net_base": -258.12,
-     "tested_from": "2016-12-12"
+     "net_base": -257.65,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "breakout",
@@ -2514,8 +2514,8 @@
      "win_rate": 0.3462,
      "profit_factor": 0.636,
      "p_value": 0.9622,
-     "net_base": -425.64,
-     "tested_from": "2016-12-12"
+     "net_base": -424.86,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "momentum",
@@ -2538,8 +2538,8 @@
      "win_rate": 0.519,
      "profit_factor": 1.279,
      "p_value": 0.4111,
-     "net_base": 804.2,
-     "tested_from": "2016-12-12"
+     "net_base": 802.72,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "breakout",
@@ -2547,10 +2547,10 @@
      "trades": 25,
      "wins": 9,
      "win_rate": 0.36,
-     "profit_factor": 0.687,
+     "profit_factor": 0.686,
      "p_value": 0.9461,
-     "net_base": -240.08,
-     "tested_from": "2016-12-12"
+     "net_base": -238.22,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "momentum",
@@ -2574,7 +2574,7 @@
     {
      "logic": "breakout",
      "verdict": "insufficient",
-     "trades": 8,
+     "trades": 9,
      "needed": 20
     },
     {
@@ -2620,8 +2620,8 @@
      "win_rate": 0.5,
      "profit_factor": 1.256,
      "p_value": 0.5561,
-     "net_base": 355.31,
-     "tested_from": "2017-01-25"
+     "net_base": 354.65,
+     "tested_from": "2017-01-30"
     },
     {
      "logic": "breakout",
@@ -2631,8 +2631,8 @@
      "win_rate": 0.3793,
      "profit_factor": 0.845,
      "p_value": 0.932,
-     "net_base": -179.75,
-     "tested_from": "2017-01-25"
+     "net_base": -179.42,
+     "tested_from": "2017-01-30"
     },
     {
      "logic": "momentum",
@@ -2655,8 +2655,8 @@
      "win_rate": 0.5,
      "profit_factor": 1.254,
      "p_value": 0.5679,
-     "net_base": 323.91,
-     "tested_from": "2021-05-27"
+     "net_base": 323.31,
+     "tested_from": "2021-05-31"
     },
     {
      "logic": "breakout",
@@ -2685,8 +2685,8 @@
      "win_rate": 0.5323,
      "profit_factor": 1.243,
      "p_value": 0.3518,
-     "net_base": 517.89,
-     "tested_from": "2016-12-12"
+     "net_base": 516.94,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "breakout",
@@ -2696,8 +2696,8 @@
      "win_rate": 0.32,
      "profit_factor": 0.382,
      "p_value": 0.9784,
-     "net_base": -585.76,
-     "tested_from": "2016-12-12"
+     "net_base": -584.68,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "momentum",
@@ -2720,8 +2720,8 @@
      "win_rate": 0.575,
      "profit_factor": 1.592,
      "p_value": 0.1093,
-     "net_base": 1274.96,
-     "tested_from": "2016-12-12"
+     "net_base": 1272.62,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "breakout",
@@ -2731,8 +2731,8 @@
      "win_rate": 0.4242,
      "profit_factor": 1.165,
      "p_value": 0.8519,
-     "net_base": 165.59,
-     "tested_from": "2016-12-12"
+     "net_base": 165.28,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "momentum",
@@ -2755,8 +2755,8 @@
      "win_rate": 0.4722,
      "profit_factor": 0.938,
      "p_value": 0.722,
-     "net_base": -162.91,
-     "tested_from": "2017-01-20"
+     "net_base": -162.61,
+     "tested_from": "2017-01-24"
     },
     {
      "logic": "breakout",
@@ -2766,8 +2766,8 @@
      "win_rate": 0.5172,
      "profit_factor": 1.438,
      "p_value": 0.5,
-     "net_base": 464.46,
-     "tested_from": "2017-01-20"
+     "net_base": 463.6,
+     "tested_from": "2017-01-24"
     },
     {
      "logic": "momentum",
@@ -2790,13 +2790,13 @@
      "win_rate": 0.4889,
      "profit_factor": 1.23,
      "p_value": 0.617,
-     "net_base": 352.85,
-     "tested_from": "2021-05-28"
+     "net_base": 352.2,
+     "tested_from": "2021-06-01"
     },
     {
      "logic": "breakout",
      "verdict": "insufficient",
-     "trades": 17,
+     "trades": 18,
      "needed": 20
     },
     {
@@ -2820,8 +2820,8 @@
      "win_rate": 0.5667,
      "profit_factor": 1.107,
      "p_value": 0.1831,
-     "net_base": 258.41,
-     "tested_from": "2016-12-12"
+     "net_base": 257.94,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "breakout",
@@ -2831,8 +2831,8 @@
      "win_rate": 0.4348,
      "profit_factor": 0.753,
      "p_value": 0.7976,
-     "net_base": -224.19,
-     "tested_from": "2016-12-12"
+     "net_base": -223.78,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "momentum",
@@ -2855,8 +2855,8 @@
      "win_rate": 0.4688,
      "profit_factor": 0.642,
      "p_value": 0.7017,
-     "net_base": -494.79,
-     "tested_from": "2019-12-26"
+     "net_base": -493.88,
+     "tested_from": "2019-12-30"
     },
     {
      "logic": "breakout",
@@ -2885,8 +2885,8 @@
      "win_rate": 0.4386,
      "profit_factor": 0.822,
      "p_value": 0.8554,
-     "net_base": -406.77,
-     "tested_from": "2016-12-12"
+     "net_base": -406.02,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "breakout",
@@ -2896,8 +2896,8 @@
      "win_rate": 0.4,
      "profit_factor": 0.793,
      "p_value": 0.8852,
-     "net_base": -214.72,
-     "tested_from": "2016-12-12"
+     "net_base": -214.33,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "momentum",
@@ -2920,8 +2920,8 @@
      "win_rate": 0.4915,
      "profit_factor": 1.062,
      "p_value": 0.6026,
-     "net_base": 117.66,
-     "tested_from": "2016-12-12"
+     "net_base": 117.45,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "breakout",
@@ -2931,8 +2931,8 @@
      "win_rate": 0.5152,
      "profit_factor": 1.157,
      "p_value": 0.5,
-     "net_base": 170.59,
-     "tested_from": "2016-12-12"
+     "net_base": 170.27,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "momentum",
@@ -2953,10 +2953,10 @@
      "trades": 71,
      "wins": 33,
      "win_rate": 0.4648,
-     "profit_factor": 1.086,
+     "profit_factor": 1.085,
      "p_value": 0.7617,
-     "net_base": 199.0,
-     "tested_from": "2016-12-09"
+     "net_base": 198.54,
+     "tested_from": "2016-12-16"
     },
     {
      "logic": "breakout",
@@ -2966,8 +2966,8 @@
      "win_rate": 0.4333,
      "profit_factor": 1.022,
      "p_value": 0.8192,
-     "net_base": 22.26,
-     "tested_from": "2016-12-09"
+     "net_base": 22.22,
+     "tested_from": "2016-12-16"
     },
     {
      "logic": "momentum",
@@ -2990,8 +2990,8 @@
      "win_rate": 0.5472,
      "profit_factor": 1.211,
      "p_value": 0.2916,
-     "net_base": 389.17,
-     "tested_from": "2017-07-24"
+     "net_base": 388.45,
+     "tested_from": "2017-07-26"
     },
     {
      "logic": "breakout",
@@ -3001,8 +3001,8 @@
      "win_rate": 0.5,
      "profit_factor": 1.231,
      "p_value": 0.5806,
-     "net_base": 209.96,
-     "tested_from": "2017-07-24"
+     "net_base": 209.58,
+     "tested_from": "2017-07-26"
     },
     {
      "logic": "momentum",
@@ -3100,8 +3100,8 @@
      "win_rate": 0.4894,
      "profit_factor": 1.389,
      "p_value": 0.6146,
-     "net_base": 525.1,
-     "tested_from": "2016-12-12"
+     "net_base": 524.13,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "breakout",
@@ -3111,8 +3111,8 @@
      "win_rate": 0.5357,
      "profit_factor": 0.648,
      "p_value": 0.4253,
-     "net_base": -318.62,
-     "tested_from": "2016-12-12"
+     "net_base": -318.03,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "momentum",
@@ -3135,8 +3135,8 @@
      "win_rate": 0.4474,
      "profit_factor": 0.954,
      "p_value": 0.8491,
-     "net_base": -133.16,
-     "tested_from": "2016-12-12"
+     "net_base": -132.91,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "breakout",
@@ -3146,8 +3146,8 @@
      "win_rate": 0.6857,
      "profit_factor": 1.618,
      "p_value": 0.0205,
-     "net_base": 443.09,
-     "tested_from": "2016-12-12"
+     "net_base": 442.27,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "momentum",
@@ -3170,8 +3170,8 @@
      "win_rate": 0.5333,
      "profit_factor": 1.265,
      "p_value": 0.3222,
-     "net_base": 568.79,
-     "tested_from": "2016-12-12"
+     "net_base": 567.75,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "breakout",
@@ -3181,8 +3181,8 @@
      "win_rate": 0.5484,
      "profit_factor": 1.46,
      "p_value": 0.3601,
-     "net_base": 381.53,
-     "tested_from": "2016-12-12"
+     "net_base": 380.83,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "momentum",
@@ -3205,8 +3205,8 @@
      "win_rate": 0.6458,
      "profit_factor": 1.661,
      "p_value": 0.0297,
-     "net_base": 936.68,
-     "tested_from": "2018-06-19"
+     "net_base": 934.95,
+     "tested_from": "2018-06-21"
     },
     {
      "logic": "breakout",
@@ -3216,8 +3216,8 @@
      "win_rate": 0.4074,
      "profit_factor": 1.026,
      "p_value": 0.8761,
-     "net_base": 25.83,
-     "tested_from": "2018-06-19"
+     "net_base": 25.78,
+     "tested_from": "2018-06-21"
     },
     {
      "logic": "momentum",
@@ -3235,13 +3235,13 @@
     {
      "logic": "pullback",
      "verdict": "profitable_but_unproven",
-     "trades": 84,
-     "wins": 45,
-     "win_rate": 0.5357,
-     "profit_factor": 1.411,
-     "p_value": 0.2928,
-     "net_base": 1144.42,
-     "tested_from": "2016-12-12"
+     "trades": 85,
+     "wins": 46,
+     "win_rate": 0.5412,
+     "profit_factor": 1.442,
+     "p_value": 0.2577,
+     "net_base": 1228.74,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "breakout",
@@ -3251,8 +3251,8 @@
      "win_rate": 0.4286,
      "profit_factor": 0.708,
      "p_value": 0.8275,
-     "net_base": -248.57,
-     "tested_from": "2016-12-12"
+     "net_base": -248.12,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "momentum",
@@ -3275,8 +3275,8 @@
      "win_rate": 0.3696,
      "profit_factor": 0.555,
      "p_value": 0.973,
-     "net_base": -876.36,
-     "tested_from": "2018-07-05"
+     "net_base": -874.74,
+     "tested_from": "2018-07-09"
     },
     {
      "logic": "breakout",
@@ -3286,8 +3286,8 @@
      "win_rate": 0.4,
      "profit_factor": 0.752,
      "p_value": 0.8684,
-     "net_base": -147.94,
-     "tested_from": "2018-07-05"
+     "net_base": -147.67,
+     "tested_from": "2018-07-09"
     },
     {
      "logic": "momentum",
@@ -3310,8 +3310,8 @@
      "win_rate": 0.3793,
      "profit_factor": 0.36,
      "p_value": 0.976,
-     "net_base": -1339.54,
-     "tested_from": "2018-06-21"
+     "net_base": -1337.08,
+     "tested_from": "2018-06-26"
     },
     {
      "logic": "breakout",
@@ -3340,8 +3340,8 @@
      "win_rate": 0.5102,
      "profit_factor": 1.025,
      "p_value": 0.5,
-     "net_base": 37.45,
-     "tested_from": "2016-12-09"
+     "net_base": 37.38,
+     "tested_from": "2016-12-16"
     },
     {
      "logic": "breakout",
@@ -3351,8 +3351,8 @@
      "win_rate": 0.25,
      "profit_factor": 0.171,
      "p_value": 0.9941,
-     "net_base": -711.55,
-     "tested_from": "2016-12-09"
+     "net_base": -710.24,
+     "tested_from": "2016-12-16"
     },
     {
      "logic": "momentum",
@@ -3375,8 +3375,8 @@
      "win_rate": 0.5075,
      "profit_factor": 1.153,
      "p_value": 0.5,
-     "net_base": 346.86,
-     "tested_from": "2016-12-12"
+     "net_base": 346.22,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "breakout",
@@ -3386,8 +3386,8 @@
      "win_rate": 0.5,
      "profit_factor": 0.975,
      "p_value": 0.5775,
-     "net_base": -19.81,
-     "tested_from": "2016-12-12"
+     "net_base": -19.77,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "momentum",
@@ -3410,8 +3410,8 @@
      "win_rate": 0.5,
      "profit_factor": 0.849,
      "p_value": 0.5561,
-     "net_base": -339.64,
-     "tested_from": "2016-12-12"
+     "net_base": -339.01,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "breakout",
@@ -3421,8 +3421,8 @@
      "win_rate": 0.5172,
      "profit_factor": 1.51,
      "p_value": 0.5,
-     "net_base": 364.06,
-     "tested_from": "2016-12-12"
+     "net_base": 365.38,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "momentum",
@@ -3445,8 +3445,8 @@
      "win_rate": 0.4737,
      "profit_factor": 1.187,
      "p_value": 0.7167,
-     "net_base": 506.87,
-     "tested_from": "2016-12-12"
+     "net_base": 505.94,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "breakout",
@@ -3456,8 +3456,8 @@
      "win_rate": 0.3429,
      "profit_factor": 0.43,
      "p_value": 0.9795,
-     "net_base": -748.07,
-     "tested_from": "2016-12-12"
+     "net_base": -746.7,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "momentum",
@@ -3480,8 +3480,8 @@
      "win_rate": 0.617,
      "profit_factor": 1.289,
      "p_value": 0.0719,
-     "net_base": 429.96,
-     "tested_from": "2016-12-12"
+     "net_base": 429.17,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "breakout",
@@ -3491,8 +3491,8 @@
      "win_rate": 0.6,
      "profit_factor": 2.663,
      "p_value": 0.2517,
-     "net_base": 620.84,
-     "tested_from": "2016-12-12"
+     "net_base": 619.7,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "momentum",
@@ -3515,19 +3515,19 @@
      "win_rate": 0.5942,
      "profit_factor": 1.846,
      "p_value": 0.074,
-     "net_base": 1869.36,
-     "tested_from": "2016-12-12"
+     "net_base": 1865.93,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "breakout",
      "verdict": "profitable_but_unproven",
-     "trades": 28,
+     "trades": 29,
      "wins": 16,
-     "win_rate": 0.5714,
-     "profit_factor": 2.148,
-     "p_value": 0.2858,
-     "net_base": 517.22,
-     "tested_from": "2016-12-12"
+     "win_rate": 0.5517,
+     "profit_factor": 1.849,
+     "p_value": 0.3555,
+     "net_base": 443.48,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "momentum",
@@ -3550,8 +3550,8 @@
      "win_rate": 0.5362,
      "profit_factor": 1.219,
      "p_value": 0.3152,
-     "net_base": 513.26,
-     "tested_from": "2016-12-12"
+     "net_base": 512.32,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "breakout",
@@ -3561,8 +3561,8 @@
      "win_rate": 0.36,
      "profit_factor": 0.422,
      "p_value": 0.9461,
-     "net_base": -608.59,
-     "tested_from": "2016-12-12"
+     "net_base": -607.47,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "momentum",
@@ -3585,19 +3585,19 @@
      "win_rate": 0.4805,
      "profit_factor": 1.084,
      "p_value": 0.6756,
-     "net_base": 214.11,
-     "tested_from": "2016-12-12"
+     "net_base": 213.71,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "breakout",
      "verdict": "no_edge",
-     "trades": 27,
+     "trades": 28,
      "wins": 10,
-     "win_rate": 0.3704,
-     "profit_factor": 0.609,
-     "p_value": 0.939,
-     "net_base": -455.71,
-     "tested_from": "2016-12-12"
+     "win_rate": 0.3571,
+     "profit_factor": 0.608,
+     "p_value": 0.9564,
+     "net_base": -457.43,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "momentum",
@@ -3615,13 +3615,13 @@
     {
      "logic": "pullback",
      "verdict": "profitable_but_unproven",
-     "trades": 26,
-     "wins": 15,
-     "win_rate": 0.5769,
-     "profit_factor": 1.288,
-     "p_value": 0.2786,
-     "net_base": 188.29,
-     "tested_from": "2023-10-09"
+     "trades": 27,
+     "wins": 16,
+     "win_rate": 0.5926,
+     "profit_factor": 1.456,
+     "p_value": 0.221,
+     "net_base": 297.13,
+     "tested_from": "2023-10-12"
     },
     {
      "logic": "breakout",
@@ -3650,8 +3650,8 @@
      "win_rate": 0.5714,
      "profit_factor": 1.309,
      "p_value": 0.1568,
-     "net_base": 653.74,
-     "tested_from": "2019-07-29"
+     "net_base": 652.54,
+     "tested_from": "2019-07-31"
     },
     {
      "logic": "breakout",
@@ -3661,8 +3661,8 @@
      "win_rate": 0.5185,
      "profit_factor": 1.028,
      "p_value": 0.5,
-     "net_base": 34.19,
-     "tested_from": "2019-07-29"
+     "net_base": 34.12,
+     "tested_from": "2019-07-31"
     },
     {
      "logic": "momentum",
@@ -3685,8 +3685,8 @@
      "win_rate": 0.4839,
      "profit_factor": 0.928,
      "p_value": 0.6482,
-     "net_base": -180.69,
-     "tested_from": "2016-12-12"
+     "net_base": -180.35,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "breakout",
@@ -3696,8 +3696,8 @@
      "win_rate": 0.3103,
      "profit_factor": 0.603,
      "p_value": 0.9879,
-     "net_base": -321.54,
-     "tested_from": "2016-12-12"
+     "net_base": -324.29,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "momentum",
@@ -3715,13 +3715,13 @@
     {
      "logic": "pullback",
      "verdict": "profitable_but_unproven",
-     "trades": 61,
-     "wins": 37,
-     "win_rate": 0.6066,
-     "profit_factor": 1.399,
-     "p_value": 0.0619,
-     "net_base": 801.56,
-     "tested_from": "2016-12-12"
+     "trades": 60,
+     "wins": 36,
+     "win_rate": 0.6,
+     "profit_factor": 1.341,
+     "p_value": 0.0775,
+     "net_base": 684.5,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "breakout",
@@ -3731,8 +3731,8 @@
      "win_rate": 0.5357,
      "profit_factor": 1.683,
      "p_value": 0.4253,
-     "net_base": 481.46,
-     "tested_from": "2016-12-12"
+     "net_base": 480.57,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "momentum",
@@ -3755,19 +3755,19 @@
      "win_rate": 0.4355,
      "profit_factor": 1.061,
      "p_value": 0.8736,
-     "net_base": 89.54,
-     "tested_from": "2016-12-12"
+     "net_base": 89.37,
+     "tested_from": "2016-12-16"
     },
     {
      "logic": "breakout",
      "verdict": "no_edge",
-     "trades": 33,
+     "trades": 34,
      "wins": 15,
-     "win_rate": 0.4545,
-     "profit_factor": 0.818,
-     "p_value": 0.7566,
-     "net_base": -148.46,
-     "tested_from": "2016-12-12"
+     "win_rate": 0.4412,
+     "profit_factor": 0.764,
+     "p_value": 0.8042,
+     "net_base": -205.9,
+     "tested_from": "2016-12-16"
     },
     {
      "logic": "momentum",
@@ -3790,8 +3790,8 @@
      "win_rate": 0.6032,
      "profit_factor": 1.541,
      "p_value": 0.065,
-     "net_base": 1191.91,
-     "tested_from": "2019-02-21"
+     "net_base": 1189.72,
+     "tested_from": "2019-02-25"
     },
     {
      "logic": "breakout",
@@ -3801,8 +3801,8 @@
      "win_rate": 0.3636,
      "profit_factor": 0.753,
      "p_value": 0.9331,
-     "net_base": -164.55,
-     "tested_from": "2019-02-21"
+     "net_base": -164.24,
+     "tested_from": "2019-02-25"
     },
     {
      "logic": "momentum",
@@ -3825,8 +3825,8 @@
      "win_rate": 0.6406,
      "profit_factor": 2.462,
      "p_value": 0.0164,
-     "net_base": 2534.35,
-     "tested_from": "2016-12-12"
+     "net_base": 2529.69,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "breakout",
@@ -3836,8 +3836,8 @@
      "win_rate": 0.5,
      "profit_factor": 0.895,
      "p_value": 0.5747,
-     "net_base": -89.45,
-     "tested_from": "2016-12-12"
+     "net_base": -89.29,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "momentum",
@@ -3860,8 +3860,8 @@
      "win_rate": 0.5325,
      "profit_factor": 1.214,
      "p_value": 0.3244,
-     "net_base": 538.42,
-     "tested_from": "2016-12-12"
+     "net_base": 537.43,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "breakout",
@@ -3871,8 +3871,8 @@
      "win_rate": 0.375,
      "profit_factor": 0.772,
      "p_value": 0.9449,
-     "net_base": -248.84,
-     "tested_from": "2016-12-12"
+     "net_base": -248.38,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "momentum",
@@ -3895,8 +3895,8 @@
      "win_rate": 0.5,
      "profit_factor": 1.225,
      "p_value": 0.5585,
-     "net_base": 383.02,
-     "tested_from": "2019-08-14"
+     "net_base": 382.32,
+     "tested_from": "2019-08-19"
     },
     {
      "logic": "breakout",
@@ -3906,8 +3906,8 @@
      "win_rate": 0.3793,
      "profit_factor": 0.742,
      "p_value": 0.932,
-     "net_base": -342.48,
-     "tested_from": "2019-08-14"
+     "net_base": -341.85,
+     "tested_from": "2019-08-19"
     },
     {
      "logic": "momentum",
@@ -3930,8 +3930,8 @@
      "win_rate": 0.4286,
      "profit_factor": 0.752,
      "p_value": 0.9145,
-     "net_base": -727.56,
-     "tested_from": "2016-12-12"
+     "net_base": -726.22,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "breakout",
@@ -3941,8 +3941,8 @@
      "win_rate": 0.5185,
      "profit_factor": 1.037,
      "p_value": 0.5,
-     "net_base": 22.66,
-     "tested_from": "2016-12-12"
+     "net_base": 22.62,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "momentum",
@@ -3965,8 +3965,8 @@
      "win_rate": 0.5,
      "profit_factor": 1.311,
      "p_value": 0.5585,
-     "net_base": 452.59,
-     "tested_from": "2018-04-23"
+     "net_base": 451.76,
+     "tested_from": "2018-04-25"
     },
     {
      "logic": "breakout",
@@ -3976,8 +3976,8 @@
      "win_rate": 0.2727,
      "profit_factor": 0.533,
      "p_value": 0.9915,
-     "net_base": -457.71,
-     "tested_from": "2018-04-23"
+     "net_base": -456.87,
+     "tested_from": "2018-04-25"
     },
     {
      "logic": "momentum",
@@ -4025,8 +4025,8 @@
      "win_rate": 0.4706,
      "profit_factor": 0.959,
      "p_value": 0.7121,
-     "net_base": -68.35,
-     "tested_from": "2017-07-27"
+     "net_base": -68.22,
+     "tested_from": "2017-07-31"
     },
     {
      "logic": "breakout",
@@ -4036,8 +4036,8 @@
      "win_rate": 0.4286,
      "profit_factor": 0.791,
      "p_value": 0.8447,
-     "net_base": -251.17,
-     "tested_from": "2017-07-27"
+     "net_base": -250.71,
+     "tested_from": "2017-07-31"
     },
     {
      "logic": "momentum",
@@ -4060,8 +4060,8 @@
      "win_rate": 0.5942,
      "profit_factor": 2.0,
      "p_value": 0.074,
-     "net_base": 1806.38,
-     "tested_from": "2016-12-12"
+     "net_base": 1803.06,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "breakout",
@@ -4069,10 +4069,10 @@
      "trades": 30,
      "wins": 10,
      "win_rate": 0.3333,
-     "profit_factor": 0.72,
+     "profit_factor": 0.721,
      "p_value": 0.9786,
-     "net_base": -276.43,
-     "tested_from": "2016-12-12"
+     "net_base": -270.42,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "momentum",
@@ -4120,8 +4120,8 @@
      "win_rate": 0.5306,
      "profit_factor": 1.179,
      "p_value": 0.3877,
-     "net_base": 307.76,
-     "tested_from": "2018-11-15"
+     "net_base": 307.19,
+     "tested_from": "2018-11-19"
     },
     {
      "logic": "breakout",
@@ -4150,8 +4150,8 @@
      "win_rate": 0.5667,
      "profit_factor": 1.317,
      "p_value": 0.1831,
-     "net_base": 561.62,
-     "tested_from": "2016-12-12"
+     "net_base": 560.59,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "breakout",
@@ -4161,8 +4161,8 @@
      "win_rate": 0.4,
      "profit_factor": 0.703,
      "p_value": 0.8998,
-     "net_base": -347.77,
-     "tested_from": "2016-12-12"
+     "net_base": -347.13,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "momentum",
@@ -4185,8 +4185,8 @@
      "win_rate": 0.5818,
      "profit_factor": 1.605,
      "p_value": 0.1403,
-     "net_base": 1075.41,
-     "tested_from": "2018-05-07"
+     "net_base": 1073.44,
+     "tested_from": "2018-05-09"
     },
     {
      "logic": "breakout",
@@ -4196,8 +4196,8 @@
      "win_rate": 0.4762,
      "profit_factor": 1.271,
      "p_value": 0.6682,
-     "net_base": 212.81,
-     "tested_from": "2018-05-07"
+     "net_base": 212.42,
+     "tested_from": "2018-05-09"
     },
     {
      "logic": "momentum",
@@ -4220,8 +4220,8 @@
      "win_rate": 0.5472,
      "profit_factor": 1.452,
      "p_value": 0.2916,
-     "net_base": 855.26,
-     "tested_from": "2016-12-12"
+     "net_base": 853.69,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "breakout",
@@ -4231,8 +4231,8 @@
      "win_rate": 0.3226,
      "profit_factor": 0.6,
      "p_value": 0.9853,
-     "net_base": -567.44,
-     "tested_from": "2016-12-12"
+     "net_base": -559.34,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "momentum",
@@ -4255,8 +4255,8 @@
      "win_rate": 0.45,
      "profit_factor": 0.94,
      "p_value": 0.8169,
-     "net_base": -108.81,
-     "tested_from": "2017-01-30"
+     "net_base": -108.61,
+     "tested_from": "2017-02-01"
     },
     {
      "logic": "breakout",
@@ -4266,8 +4266,8 @@
      "win_rate": 0.4231,
      "profit_factor": 0.909,
      "p_value": 0.8365,
-     "net_base": -64.45,
-     "tested_from": "2017-01-30"
+     "net_base": -64.34,
+     "tested_from": "2017-02-01"
     },
     {
      "logic": "momentum",
@@ -4284,14 +4284,14 @@
    "logics": [
     {
      "logic": "pullback",
-     "verdict": "profitable_but_unproven",
-     "trades": 22,
-     "wins": 15,
-     "win_rate": 0.6818,
-     "profit_factor": 2.902,
-     "p_value": 0.0669,
-     "net_base": 806.95,
-     "tested_from": "2024-05-30"
+     "verdict": "evidence",
+     "trades": 23,
+     "wins": 16,
+     "win_rate": 0.6957,
+     "profit_factor": 2.903,
+     "p_value": 0.0466,
+     "net_base": 805.82,
+     "tested_from": "2024-06-03"
     },
     {
      "logic": "breakout",
@@ -4307,7 +4307,7 @@
     }
    ],
    "best": "pullback",
-   "best_verdict": "profitable_but_unproven"
+   "best_verdict": "evidence"
   },
   "IN:PERSISTENT": {
    "symbol": "PERSISTENT",
@@ -4320,8 +4320,8 @@
      "win_rate": 0.5,
      "profit_factor": 1.419,
      "p_value": 0.5573,
-     "net_base": 686.86,
-     "tested_from": "2018-07-31"
+     "net_base": 685.59,
+     "tested_from": "2018-08-03"
     },
     {
      "logic": "breakout",
@@ -4331,8 +4331,8 @@
      "win_rate": 0.5641,
      "profit_factor": 1.305,
      "p_value": 0.2612,
-     "net_base": 398.97,
-     "tested_from": "2018-07-31"
+     "net_base": 398.23,
+     "tested_from": "2018-08-03"
     },
     {
      "logic": "momentum",
@@ -4350,13 +4350,13 @@
     {
      "logic": "pullback",
      "verdict": "profitable_but_unproven",
-     "trades": 57,
-     "wins": 33,
-     "win_rate": 0.5789,
-     "profit_factor": 1.826,
-     "p_value": 0.1446,
-     "net_base": 1463.93,
-     "tested_from": "2016-12-12"
+     "trades": 58,
+     "wins": 34,
+     "win_rate": 0.5862,
+     "profit_factor": 1.899,
+     "p_value": 0.1185,
+     "net_base": 1590.12,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "breakout",
@@ -4385,8 +4385,8 @@
      "win_rate": 0.5094,
      "profit_factor": 1.361,
      "p_value": 0.5,
-     "net_base": 676.71,
-     "tested_from": "2017-01-18"
+     "net_base": 675.47,
+     "tested_from": "2017-01-20"
     },
     {
      "logic": "breakout",
@@ -4396,8 +4396,8 @@
      "win_rate": 0.4839,
      "profit_factor": 1.682,
      "p_value": 0.6399,
-     "net_base": 600.37,
-     "tested_from": "2017-01-18"
+     "net_base": 599.26,
+     "tested_from": "2017-01-20"
     },
     {
      "logic": "momentum",
@@ -4420,19 +4420,19 @@
      "win_rate": 0.6024,
      "profit_factor": 2.059,
      "p_value": 0.0392,
-     "net_base": 2001.74,
-     "tested_from": "2017-02-15"
+     "net_base": 1998.05,
+     "tested_from": "2017-02-17"
     },
     {
      "logic": "breakout",
      "verdict": "no_edge",
-     "trades": 23,
+     "trades": 24,
      "wins": 8,
-     "win_rate": 0.3478,
-     "profit_factor": 0.632,
-     "p_value": 0.9534,
-     "net_base": -356.12,
-     "tested_from": "2017-02-15"
+     "win_rate": 0.3333,
+     "profit_factor": 0.51,
+     "p_value": 0.968,
+     "net_base": -586.87,
+     "tested_from": "2017-02-17"
     },
     {
      "logic": "momentum",
@@ -4455,8 +4455,8 @@
      "win_rate": 0.4571,
      "profit_factor": 0.807,
      "p_value": 0.7985,
-     "net_base": -468.95,
-     "tested_from": "2016-12-12"
+     "net_base": -468.08,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "breakout",
@@ -4466,8 +4466,8 @@
      "win_rate": 0.4167,
      "profit_factor": 0.791,
      "p_value": 0.8785,
-     "net_base": -255.54,
-     "tested_from": "2016-12-12"
+     "net_base": -255.07,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "momentum",
@@ -4490,8 +4490,8 @@
      "win_rate": 0.4792,
      "profit_factor": 0.92,
      "p_value": 0.6673,
-     "net_base": -176.93,
-     "tested_from": "2019-03-14"
+     "net_base": -176.61,
+     "tested_from": "2019-03-18"
     },
     {
      "logic": "breakout",
@@ -4520,8 +4520,8 @@
      "win_rate": 0.4576,
      "profit_factor": 1.102,
      "p_value": 0.7825,
-     "net_base": 242.28,
-     "tested_from": "2016-12-12"
+     "net_base": 241.84,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "breakout",
@@ -4531,8 +4531,8 @@
      "win_rate": 0.4737,
      "profit_factor": 1.058,
      "p_value": 0.6864,
-     "net_base": 84.04,
-     "tested_from": "2016-12-12"
+     "net_base": 83.88,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "momentum",
@@ -4556,7 +4556,7 @@
     {
      "logic": "breakout",
      "verdict": "insufficient",
-     "trades": 6,
+     "trades": 7,
      "needed": 20
     },
     {
@@ -4580,8 +4580,8 @@
      "win_rate": 0.4483,
      "profit_factor": 0.798,
      "p_value": 0.7709,
-     "net_base": -264.62,
-     "tested_from": "2023-02-06"
+     "net_base": -264.13,
+     "tested_from": "2023-02-08"
     },
     {
      "logic": "breakout",
@@ -4610,8 +4610,8 @@
      "win_rate": 0.5714,
      "profit_factor": 1.872,
      "p_value": 0.1748,
-     "net_base": 1423.91,
-     "tested_from": "2017-05-15"
+     "net_base": 1421.29,
+     "tested_from": "2017-05-17"
     },
     {
      "logic": "breakout",
@@ -4621,8 +4621,8 @@
      "win_rate": 0.2308,
      "profit_factor": 0.132,
      "p_value": 0.9988,
-     "net_base": -1017.64,
-     "tested_from": "2017-05-15"
+     "net_base": -1015.77,
+     "tested_from": "2017-05-17"
     },
     {
      "logic": "momentum",
@@ -4645,8 +4645,8 @@
      "win_rate": 0.5614,
      "profit_factor": 1.686,
      "p_value": 0.2135,
-     "net_base": 1226.91,
-     "tested_from": "2018-11-19"
+     "net_base": 1224.65,
+     "tested_from": "2018-11-22"
     },
     {
      "logic": "breakout",
@@ -4656,8 +4656,8 @@
      "win_rate": 0.4516,
      "profit_factor": 0.805,
      "p_value": 0.7634,
-     "net_base": -226.88,
-     "tested_from": "2018-11-19"
+     "net_base": -226.47,
+     "tested_from": "2018-11-22"
     },
     {
      "logic": "momentum",
@@ -4680,8 +4680,8 @@
      "win_rate": 0.5077,
      "profit_factor": 0.953,
      "p_value": 0.5,
-     "net_base": -119.11,
-     "tested_from": "2016-12-09"
+     "net_base": -118.89,
+     "tested_from": "2016-12-16"
     },
     {
      "logic": "breakout",
@@ -4691,8 +4691,8 @@
      "win_rate": 0.4286,
      "profit_factor": 0.475,
      "p_value": 0.8083,
-     "net_base": -392.99,
-     "tested_from": "2016-12-09"
+     "net_base": -392.27,
+     "tested_from": "2016-12-16"
     },
     {
      "logic": "momentum",
@@ -4715,8 +4715,8 @@
      "win_rate": 0.4048,
      "profit_factor": 1.015,
      "p_value": 0.9179,
-     "net_base": 23.8,
-     "tested_from": "2017-08-01"
+     "net_base": 23.76,
+     "tested_from": "2017-08-03"
     },
     {
      "logic": "breakout",
@@ -4726,8 +4726,8 @@
      "win_rate": 0.52,
      "profit_factor": 1.5,
      "p_value": 0.5,
-     "net_base": 559.89,
-     "tested_from": "2017-08-01"
+     "net_base": 558.86,
+     "tested_from": "2017-08-03"
     },
     {
      "logic": "momentum",
@@ -4745,13 +4745,13 @@
     {
      "logic": "pullback",
      "verdict": "profitable_but_unproven",
-     "trades": 85,
+     "trades": 86,
      "wins": 40,
-     "win_rate": 0.4706,
-     "profit_factor": 1.279,
-     "p_value": 0.7423,
-     "net_base": 754.29,
-     "tested_from": "2016-12-12"
+     "win_rate": 0.4651,
+     "profit_factor": 1.235,
+     "p_value": 0.7747,
+     "net_base": 656.24,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "breakout",
@@ -4759,10 +4759,10 @@
      "trades": 29,
      "wins": 16,
      "win_rate": 0.5517,
-     "profit_factor": 1.233,
+     "profit_factor": 1.232,
      "p_value": 0.3555,
-     "net_base": 151.54,
-     "tested_from": "2016-12-12"
+     "net_base": 151.48,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "momentum",
@@ -4785,8 +4785,8 @@
      "win_rate": 0.6,
      "profit_factor": 1.937,
      "p_value": 0.2122,
-     "net_base": 846.91,
-     "tested_from": "2023-02-03"
+     "net_base": 845.35,
+     "tested_from": "2023-02-07"
     },
     {
      "logic": "breakout",
@@ -4815,8 +4815,8 @@
      "win_rate": 0.4375,
      "profit_factor": 0.782,
      "p_value": 0.8698,
-     "net_base": -528.45,
-     "tested_from": "2016-12-12"
+     "net_base": -527.47,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "breakout",
@@ -4826,8 +4826,8 @@
      "win_rate": 0.56,
      "profit_factor": 1.346,
      "p_value": 0.345,
-     "net_base": 273.28,
-     "tested_from": "2016-12-12"
+     "net_base": 275.46,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "momentum",
@@ -4850,13 +4850,13 @@
      "win_rate": 0.4231,
      "profit_factor": 0.784,
      "p_value": 0.8365,
-     "net_base": -167.08,
-     "tested_from": "2022-05-05"
+     "net_base": -166.78,
+     "tested_from": "2022-05-10"
     },
     {
      "logic": "breakout",
      "verdict": "insufficient",
-     "trades": 13,
+     "trades": 14,
      "needed": 20
     },
     {
@@ -4880,8 +4880,8 @@
      "win_rate": 0.4267,
      "profit_factor": 0.865,
      "p_value": 0.9173,
-     "net_base": -434.91,
-     "tested_from": "2016-12-12"
+     "net_base": -434.11,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "breakout",
@@ -4891,8 +4891,8 @@
      "win_rate": 0.2973,
      "profit_factor": 0.501,
      "p_value": 0.9962,
-     "net_base": -798.05,
-     "tested_from": "2016-12-12"
+     "net_base": -800.75,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "momentum",
@@ -4915,8 +4915,8 @@
      "win_rate": 0.3906,
      "profit_factor": 0.744,
      "p_value": 0.97,
-     "net_base": -615.18,
-     "tested_from": "2016-12-12"
+     "net_base": -614.04,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "breakout",
@@ -4926,8 +4926,8 @@
      "win_rate": 0.55,
      "profit_factor": 0.79,
      "p_value": 0.4119,
-     "net_base": -100.31,
-     "tested_from": "2016-12-12"
+     "net_base": -100.13,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "momentum",
@@ -4950,8 +4950,8 @@
      "win_rate": 0.5224,
      "profit_factor": 1.456,
      "p_value": 0.4036,
-     "net_base": 1081.66,
-     "tested_from": "2016-12-12"
+     "net_base": 1079.67,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "breakout",
@@ -4961,8 +4961,8 @@
      "win_rate": 0.5556,
      "profit_factor": 1.8,
      "p_value": 0.3506,
-     "net_base": 451.17,
-     "tested_from": "2016-12-12"
+     "net_base": 450.34,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "momentum",
@@ -4985,8 +4985,8 @@
      "win_rate": 0.5714,
      "profit_factor": 1.428,
      "p_value": 0.1272,
-     "net_base": 961.58,
-     "tested_from": "2016-12-12"
+     "net_base": 959.81,
+     "tested_from": "2016-12-16"
     },
     {
      "logic": "breakout",
@@ -4996,8 +4996,8 @@
      "win_rate": 0.5312,
      "profit_factor": 1.45,
      "p_value": 0.43,
-     "net_base": 379.94,
-     "tested_from": "2016-12-12"
+     "net_base": 379.25,
+     "tested_from": "2016-12-16"
     },
     {
      "logic": "momentum",
@@ -5020,8 +5020,8 @@
      "win_rate": 0.4328,
      "profit_factor": 0.736,
      "p_value": 0.8892,
-     "net_base": -714.99,
-     "tested_from": "2016-12-12"
+     "net_base": -713.67,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "breakout",
@@ -5031,8 +5031,8 @@
      "win_rate": 0.4722,
      "profit_factor": 1.175,
      "p_value": 0.6911,
-     "net_base": 213.4,
-     "tested_from": "2016-12-12"
+     "net_base": 213.01,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "momentum",
@@ -5055,8 +5055,8 @@
      "win_rate": 0.5345,
      "profit_factor": 1.077,
      "p_value": 0.347,
-     "net_base": 144.15,
-     "tested_from": "2016-12-12"
+     "net_base": 143.89,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "breakout",
@@ -5066,8 +5066,8 @@
      "win_rate": 0.36,
      "profit_factor": 1.04,
      "p_value": 0.9461,
-     "net_base": 21.73,
-     "tested_from": "2016-12-12"
+     "net_base": 21.69,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "momentum",
@@ -5090,8 +5090,8 @@
      "win_rate": 0.4314,
      "profit_factor": 0.703,
      "p_value": 0.8688,
-     "net_base": -598.19,
-     "tested_from": "2016-12-12"
+     "net_base": -597.09,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "breakout",
@@ -5101,8 +5101,8 @@
      "win_rate": 0.28,
      "profit_factor": 0.596,
      "p_value": 0.9927,
-     "net_base": -362.18,
-     "tested_from": "2016-12-12"
+     "net_base": -361.52,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "momentum",
@@ -5123,10 +5123,10 @@
      "trades": 72,
      "wins": 34,
      "win_rate": 0.4722,
-     "profit_factor": 1.207,
+     "profit_factor": 1.21,
      "p_value": 0.722,
-     "net_base": 508.59,
-     "tested_from": "2016-12-12"
+     "net_base": 510.83,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "breakout",
@@ -5136,8 +5136,8 @@
      "win_rate": 0.4231,
      "profit_factor": 0.851,
      "p_value": 0.8365,
-     "net_base": -118.11,
-     "tested_from": "2016-12-12"
+     "net_base": -117.9,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "momentum",
@@ -5160,8 +5160,8 @@
      "win_rate": 0.4262,
      "profit_factor": 0.751,
      "p_value": 0.9,
-     "net_base": -686.71,
-     "tested_from": "2016-12-12"
+     "net_base": -685.45,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "breakout",
@@ -5171,8 +5171,8 @@
      "win_rate": 0.4483,
      "profit_factor": 1.404,
      "p_value": 0.7709,
-     "net_base": 364.75,
-     "tested_from": "2016-12-12"
+     "net_base": 364.08,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "momentum",
@@ -5195,8 +5195,8 @@
      "win_rate": 0.5797,
      "profit_factor": 1.593,
      "p_value": 0.1142,
-     "net_base": 1421.32,
-     "tested_from": "2016-12-12"
+     "net_base": 1418.71,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "breakout",
@@ -5206,8 +5206,8 @@
      "win_rate": 0.4878,
      "profit_factor": 0.906,
      "p_value": 0.6224,
-     "net_base": -109.86,
-     "tested_from": "2016-12-12"
+     "net_base": -109.66,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "momentum",
@@ -5230,19 +5230,19 @@
      "win_rate": 0.4333,
      "profit_factor": 0.609,
      "p_value": 0.8775,
-     "net_base": -1051.09,
-     "tested_from": "2016-12-12"
+     "net_base": -1049.16,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "breakout",
      "verdict": "no_edge",
-     "trades": 41,
-     "wins": 14,
-     "win_rate": 0.3415,
-     "profit_factor": 0.662,
-     "p_value": 0.9862,
-     "net_base": -639.01,
-     "tested_from": "2016-12-12"
+     "trades": 40,
+     "wins": 13,
+     "win_rate": 0.325,
+     "profit_factor": 0.597,
+     "p_value": 0.9917,
+     "net_base": -759.85,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "momentum",
@@ -5265,8 +5265,8 @@
      "win_rate": 0.541,
      "profit_factor": 1.367,
      "p_value": 0.3045,
-     "net_base": 607.6,
-     "tested_from": "2016-12-12"
+     "net_base": 606.48,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "breakout",
@@ -5276,8 +5276,8 @@
      "win_rate": 0.3793,
      "profit_factor": 0.848,
      "p_value": 0.932,
-     "net_base": -172.53,
-     "tested_from": "2016-12-12"
+     "net_base": -172.21,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "momentum",
@@ -5300,8 +5300,8 @@
      "win_rate": 0.4865,
      "profit_factor": 0.964,
      "p_value": 0.6362,
-     "net_base": -103.1,
-     "tested_from": "2016-12-12"
+     "net_base": -102.91,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "breakout",
@@ -5309,10 +5309,10 @@
      "trades": 33,
      "wins": 15,
      "win_rate": 0.4545,
-     "profit_factor": 0.903,
+     "profit_factor": 0.904,
      "p_value": 0.7566,
-     "net_base": -114.18,
-     "tested_from": "2016-12-12"
+     "net_base": -111.51,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "momentum",
@@ -5335,8 +5335,8 @@
      "win_rate": 0.4429,
      "profit_factor": 0.828,
      "p_value": 0.859,
-     "net_base": -516.13,
-     "tested_from": "2016-12-12"
+     "net_base": -515.19,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "breakout",
@@ -5346,8 +5346,8 @@
      "win_rate": 0.3077,
      "profit_factor": 0.434,
      "p_value": 0.9855,
-     "net_base": -505.1,
-     "tested_from": "2016-12-12"
+     "net_base": -504.17,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "momentum",
@@ -5370,8 +5370,8 @@
      "win_rate": 0.5147,
      "profit_factor": 1.079,
      "p_value": 0.4518,
-     "net_base": 208.33,
-     "tested_from": "2016-12-12"
+     "net_base": 207.94,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "breakout",
@@ -5381,8 +5381,8 @@
      "win_rate": 0.3478,
      "profit_factor": 0.64,
      "p_value": 0.9534,
-     "net_base": -307.57,
-     "tested_from": "2016-12-12"
+     "net_base": -307.01,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "momentum",
@@ -5405,8 +5405,8 @@
      "win_rate": 0.5075,
      "profit_factor": 1.24,
      "p_value": 0.5,
-     "net_base": 446.57,
-     "tested_from": "2016-12-12"
+     "net_base": 445.75,
+     "tested_from": "2016-12-16"
     },
     {
      "logic": "breakout",
@@ -5416,8 +5416,8 @@
      "win_rate": 0.3,
      "profit_factor": 0.47,
      "p_value": 0.9919,
-     "net_base": -737.99,
-     "tested_from": "2016-12-12"
+     "net_base": -736.63,
+     "tested_from": "2016-12-16"
     },
     {
      "logic": "momentum",
@@ -5440,8 +5440,8 @@
      "win_rate": 0.5176,
      "profit_factor": 1.146,
      "p_value": 0.4142,
-     "net_base": 515.85,
-     "tested_from": "2016-12-12"
+     "net_base": 514.9,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "breakout",
@@ -5451,8 +5451,8 @@
      "win_rate": 0.6,
      "profit_factor": 1.58,
      "p_value": 0.1163,
-     "net_base": 693.27,
-     "tested_from": "2016-12-12"
+     "net_base": 692.0,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "momentum",
@@ -5475,8 +5475,8 @@
      "win_rate": 0.6,
      "profit_factor": 1.85,
      "p_value": 0.1341,
-     "net_base": 967.65,
-     "tested_from": "2016-12-12"
+     "net_base": 965.87,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "breakout",
@@ -5486,8 +5486,8 @@
      "win_rate": 0.4722,
      "profit_factor": 1.21,
      "p_value": 0.6911,
-     "net_base": 243.14,
-     "tested_from": "2016-12-12"
+     "net_base": 242.69,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "momentum",
@@ -5510,19 +5510,19 @@
      "win_rate": 0.6232,
      "profit_factor": 1.944,
      "p_value": 0.0266,
-     "net_base": 1603.74,
-     "tested_from": "2016-12-12"
+     "net_base": 1600.79,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "breakout",
      "verdict": "no_edge",
-     "trades": 28,
+     "trades": 29,
      "wins": 10,
-     "win_rate": 0.3571,
-     "profit_factor": 0.455,
-     "p_value": 0.9564,
-     "net_base": -509.44,
-     "tested_from": "2016-12-12"
+     "win_rate": 0.3448,
+     "profit_factor": 0.431,
+     "p_value": 0.9693,
+     "net_base": -561.81,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "momentum",
@@ -5545,8 +5545,8 @@
      "win_rate": 0.4545,
      "profit_factor": 0.695,
      "p_value": 0.819,
-     "net_base": -939.55,
-     "tested_from": "2016-12-12"
+     "net_base": -937.82,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "breakout",
@@ -5554,10 +5554,10 @@
      "trades": 29,
      "wins": 13,
      "win_rate": 0.4483,
-     "profit_factor": 0.82,
+     "profit_factor": 0.824,
      "p_value": 0.7709,
-     "net_base": -164.4,
-     "tested_from": "2016-12-12"
+     "net_base": -161.15,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "momentum",
@@ -5580,19 +5580,19 @@
      "win_rate": 0.5679,
      "profit_factor": 1.293,
      "p_value": 0.1332,
-     "net_base": 832.36,
-     "tested_from": "2016-12-12"
+     "net_base": 830.83,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "breakout",
      "verdict": "no_edge",
-     "trades": 41,
+     "trades": 42,
      "wins": 16,
-     "win_rate": 0.3902,
-     "profit_factor": 0.761,
-     "p_value": 0.9414,
-     "net_base": -417.6,
-     "tested_from": "2016-12-12"
+     "win_rate": 0.381,
+     "profit_factor": 0.721,
+     "p_value": 0.9558,
+     "net_base": -512.44,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "momentum",
@@ -5610,13 +5610,13 @@
     {
      "logic": "pullback",
      "verdict": "profitable_but_unproven",
-     "trades": 78,
+     "trades": 79,
      "wins": 41,
-     "win_rate": 0.5256,
-     "profit_factor": 1.363,
-     "p_value": 0.3672,
-     "net_base": 1126.49,
-     "tested_from": "2016-12-12"
+     "win_rate": 0.519,
+     "profit_factor": 1.358,
+     "p_value": 0.4111,
+     "net_base": 1113.79,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "breakout",
@@ -5626,8 +5626,8 @@
      "win_rate": 0.5135,
      "profit_factor": 0.959,
      "p_value": 0.5,
-     "net_base": -45.1,
-     "tested_from": "2016-12-12"
+     "net_base": -45.01,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "momentum",
@@ -5650,8 +5650,8 @@
      "win_rate": 0.5077,
      "profit_factor": 1.55,
      "p_value": 0.5,
-     "net_base": 988.66,
-     "tested_from": "2016-12-12"
+     "net_base": 986.84,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "breakout",
@@ -5661,8 +5661,8 @@
      "win_rate": 0.5161,
      "profit_factor": 0.94,
      "p_value": 0.5,
-     "net_base": -51.3,
-     "tested_from": "2016-12-12"
+     "net_base": -51.21,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "momentum",
@@ -5685,8 +5685,8 @@
      "win_rate": 0.3871,
      "profit_factor": 0.929,
      "p_value": 0.9721,
-     "net_base": -183.59,
-     "tested_from": "2016-12-12"
+     "net_base": -183.25,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "breakout",
@@ -5696,8 +5696,8 @@
      "win_rate": 0.4444,
      "profit_factor": 0.931,
      "p_value": 0.7975,
-     "net_base": -106.41,
-     "tested_from": "2016-12-12"
+     "net_base": -106.22,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "momentum",
@@ -5720,8 +5720,8 @@
      "win_rate": 0.4746,
      "profit_factor": 0.955,
      "p_value": 0.6985,
-     "net_base": -103.32,
-     "tested_from": "2016-12-12"
+     "net_base": -102.52,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "breakout",
@@ -5731,8 +5731,8 @@
      "win_rate": 0.3,
      "profit_factor": 0.54,
      "p_value": 0.9793,
-     "net_base": -249.28,
-     "tested_from": "2016-12-12"
+     "net_base": -248.83,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "momentum",
@@ -5755,8 +5755,8 @@
      "win_rate": 0.5,
      "profit_factor": 0.699,
      "p_value": 0.5513,
-     "net_base": -980.09,
-     "tested_from": "2016-12-12"
+     "net_base": -978.29,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "breakout",
@@ -5766,8 +5766,8 @@
      "win_rate": 0.52,
      "profit_factor": 1.947,
      "p_value": 0.5,
-     "net_base": 639.99,
-     "tested_from": "2016-12-12"
+     "net_base": 632.74,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "momentum",
@@ -5790,19 +5790,19 @@
      "win_rate": 0.5312,
      "profit_factor": 1.12,
      "p_value": 0.354,
-     "net_base": 292.95,
-     "tested_from": "2016-12-12"
+     "net_base": 292.41,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "breakout",
      "verdict": "no_edge",
-     "trades": 30,
+     "trades": 31,
      "wins": 12,
-     "win_rate": 0.4,
-     "profit_factor": 0.794,
-     "p_value": 0.8998,
-     "net_base": -226.7,
-     "tested_from": "2016-12-12"
+     "win_rate": 0.3871,
+     "profit_factor": 0.779,
+     "p_value": 0.9252,
+     "net_base": -246.09,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "momentum",
@@ -5825,8 +5825,8 @@
      "win_rate": 0.4364,
      "profit_factor": 0.937,
      "p_value": 0.8597,
-     "net_base": -137.27,
-     "tested_from": "2016-12-12"
+     "net_base": -137.02,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "breakout",
@@ -5836,8 +5836,8 @@
      "win_rate": 0.3333,
      "profit_factor": 0.546,
      "p_value": 0.9739,
-     "net_base": -440.41,
-     "tested_from": "2016-12-12"
+     "net_base": -439.6,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "momentum",
@@ -5860,8 +5860,8 @@
      "win_rate": 0.3962,
      "profit_factor": 0.85,
      "p_value": 0.9508,
-     "net_base": -298.04,
-     "tested_from": "2016-12-12"
+     "net_base": -297.49,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "breakout",
@@ -5871,8 +5871,8 @@
      "win_rate": 0.4545,
      "profit_factor": 0.79,
      "p_value": 0.7566,
-     "net_base": -291.4,
-     "tested_from": "2016-12-12"
+     "net_base": -290.87,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "momentum",
@@ -5895,8 +5895,8 @@
      "win_rate": 0.4643,
      "profit_factor": 0.703,
      "p_value": 0.7478,
-     "net_base": -741.67,
-     "tested_from": "2016-12-12"
+     "net_base": -740.31,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "breakout",
@@ -5906,8 +5906,8 @@
      "win_rate": 0.25,
      "profit_factor": 0.469,
      "p_value": 0.9994,
-     "net_base": -888.29,
-     "tested_from": "2016-12-12"
+     "net_base": -886.65,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "momentum",
@@ -5930,8 +5930,8 @@
      "win_rate": 0.5122,
      "profit_factor": 1.21,
      "p_value": 0.5,
-     "net_base": 283.34,
-     "tested_from": "2016-12-12"
+     "net_base": 282.82,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "breakout",
@@ -5941,8 +5941,8 @@
      "win_rate": 0.45,
      "profit_factor": 0.719,
      "p_value": 0.7483,
-     "net_base": -174.82,
-     "tested_from": "2016-12-12"
+     "net_base": -174.5,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "momentum",
@@ -5965,8 +5965,8 @@
      "win_rate": 0.5472,
      "profit_factor": 1.229,
      "p_value": 0.2916,
-     "net_base": 369.35,
-     "tested_from": "2016-12-12"
+     "net_base": 368.67,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "breakout",
@@ -5976,8 +5976,8 @@
      "win_rate": 0.3667,
      "profit_factor": 0.591,
      "p_value": 0.9506,
-     "net_base": -418.05,
-     "tested_from": "2016-12-12"
+     "net_base": -417.28,
+     "tested_from": "2016-12-19"
     },
     {
      "logic": "momentum",
@@ -5995,13 +5995,13 @@
     {
      "logic": "pullback",
      "verdict": "no_edge",
-     "trades": 94,
-     "wins": 47,
-     "win_rate": 0.5,
-     "profit_factor": 0.972,
-     "p_value": 0.541,
-     "net_base": -12267.68,
-     "tested_from": "2016-12-01"
+     "trades": 95,
+     "wins": 48,
+     "win_rate": 0.5053,
+     "profit_factor": 0.981,
+     "p_value": 0.5,
+     "net_base": -7998.44,
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "breakout",
@@ -6012,18 +6012,18 @@
      "profit_factor": 1.721,
      "p_value": 0.1405,
      "net_base": 53665.37,
-     "tested_from": "2016-12-01"
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "momentum",
      "verdict": "profitable_but_unproven",
-     "trades": 21,
+     "trades": 20,
      "wins": 13,
-     "win_rate": 0.619,
-     "profit_factor": 2.388,
-     "p_value": 0.1917,
-     "net_base": 487138.69,
-     "tested_from": "2016-12-01"
+     "win_rate": 0.65,
+     "profit_factor": 2.499,
+     "p_value": 0.1316,
+     "net_base": 502700.39,
+     "tested_from": "2016-12-08"
     }
    ],
    "best": "momentum",
@@ -6034,14 +6034,14 @@
    "logics": [
     {
      "logic": "pullback",
-     "verdict": "evidence",
-     "trades": 83,
+     "verdict": "profitable_but_unproven",
+     "trades": 84,
      "wins": 50,
-     "win_rate": 0.6024,
-     "profit_factor": 1.898,
-     "p_value": 0.0392,
-     "net_base": 233741.83,
-     "tested_from": "2016-12-01"
+     "win_rate": 0.5952,
+     "profit_factor": 1.829,
+     "p_value": 0.0506,
+     "net_base": 223940.08,
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "breakout",
@@ -6052,7 +6052,7 @@
      "profit_factor": 1.028,
      "p_value": 0.5806,
      "net_base": 2535.08,
-     "tested_from": "2016-12-01"
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "momentum",
@@ -6062,7 +6062,7 @@
     }
    ],
    "best": "pullback",
-   "best_verdict": "evidence"
+   "best_verdict": "profitable_but_unproven"
   },
   "US:NVDA": {
    "symbol": "NVDA",
@@ -6070,24 +6070,24 @@
     {
      "logic": "pullback",
      "verdict": "evidence",
-     "trades": 93,
-     "wins": 59,
-     "win_rate": 0.6344,
-     "profit_factor": 1.84,
-     "p_value": 0.0062,
-     "net_base": 261153.86,
-     "tested_from": "2016-12-01"
+     "trades": 91,
+     "wins": 58,
+     "win_rate": 0.6374,
+     "profit_factor": 1.866,
+     "p_value": 0.0057,
+     "net_base": 261371.33,
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "breakout",
      "verdict": "profitable_but_unproven",
-     "trades": 34,
+     "trades": 33,
      "wins": 19,
-     "win_rate": 0.5588,
-     "profit_factor": 2.204,
-     "p_value": 0.3038,
-     "net_base": 87110.87,
-     "tested_from": "2016-12-01"
+     "win_rate": 0.5758,
+     "profit_factor": 2.292,
+     "p_value": 0.2434,
+     "net_base": 89899.9,
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "momentum",
@@ -6111,7 +6111,7 @@
      "profit_factor": 1.884,
      "p_value": 0.0465,
      "net_base": 274279.64,
-     "tested_from": "2016-12-01"
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "breakout",
@@ -6121,13 +6121,13 @@
      "win_rate": 0.32,
      "profit_factor": 0.556,
      "p_value": 0.9784,
-     "net_base": -53076.6,
-     "tested_from": "2016-12-01"
+     "net_base": -53012.58,
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "momentum",
      "verdict": "insufficient",
-     "trades": 7,
+     "trades": 6,
      "needed": 20
     }
    ],
@@ -6146,7 +6146,7 @@
      "profit_factor": 0.697,
      "p_value": 0.9297,
      "net_base": -115108.11,
-     "tested_from": "2016-12-01"
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "breakout",
@@ -6157,7 +6157,7 @@
      "profit_factor": 0.788,
      "p_value": 0.9054,
      "net_base": -15446.79,
-     "tested_from": "2016-12-01"
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "momentum",
@@ -6181,7 +6181,7 @@
      "profit_factor": 1.707,
      "p_value": 0.0704,
      "net_base": 164041.17,
-     "tested_from": "2019-08-27"
+     "tested_from": "2019-08-29"
     },
     {
      "logic": "breakout",
@@ -6192,7 +6192,7 @@
      "profit_factor": 1.926,
      "p_value": 0.5,
      "net_base": 42526.49,
-     "tested_from": "2019-08-27"
+     "tested_from": "2019-08-29"
     },
     {
      "logic": "momentum",
@@ -6216,7 +6216,7 @@
      "profit_factor": 0.69,
      "p_value": 0.9756,
      "net_base": -74592.96,
-     "tested_from": "2018-09-13"
+     "tested_from": "2018-09-18"
     },
     {
      "logic": "breakout",
@@ -6227,7 +6227,7 @@
      "profit_factor": 3.846,
      "p_value": 0.068,
      "net_base": 171376.17,
-     "tested_from": "2018-09-13"
+     "tested_from": "2018-09-18"
     },
     {
      "logic": "momentum",
@@ -6251,7 +6251,7 @@
      "profit_factor": 1.652,
      "p_value": 0.0268,
      "net_base": 167069.15,
-     "tested_from": "2018-04-05"
+     "tested_from": "2018-04-09"
     },
     {
      "logic": "breakout",
@@ -6281,7 +6281,7 @@
      "profit_factor": 1.502,
      "p_value": 0.595,
      "net_base": 114717.8,
-     "tested_from": "2016-12-01"
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "breakout",
@@ -6292,7 +6292,7 @@
      "profit_factor": 1.18,
      "p_value": 0.4225,
      "net_base": 14615.47,
-     "tested_from": "2016-12-01"
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "momentum",
@@ -6316,7 +6316,7 @@
      "profit_factor": 1.184,
      "p_value": 0.4063,
      "net_base": 50826.32,
-     "tested_from": "2016-12-01"
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "breakout",
@@ -6326,8 +6326,8 @@
      "win_rate": 0.4348,
      "profit_factor": 0.626,
      "p_value": 0.7976,
-     "net_base": -22080.57,
-     "tested_from": "2016-12-01"
+     "net_base": -21936.85,
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "momentum",
@@ -6345,13 +6345,13 @@
     {
      "logic": "pullback",
      "verdict": "profitable_but_unproven",
-     "trades": 77,
-     "wins": 42,
-     "win_rate": 0.5455,
-     "profit_factor": 1.279,
-     "p_value": 0.2472,
-     "net_base": 67252.13,
-     "tested_from": "2016-12-01"
+     "trades": 76,
+     "wins": 41,
+     "win_rate": 0.5395,
+     "profit_factor": 1.229,
+     "p_value": 0.2833,
+     "net_base": 55247.12,
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "breakout",
@@ -6362,7 +6362,7 @@
      "profit_factor": 1.762,
      "p_value": 0.0939,
      "net_base": 91682.58,
-     "tested_from": "2016-12-01"
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "momentum",
@@ -6386,7 +6386,7 @@
      "profit_factor": 1.478,
      "p_value": 0.3444,
      "net_base": 99267.48,
-     "tested_from": "2016-12-01"
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "breakout",
@@ -6416,7 +6416,7 @@
      "profit_factor": 1.272,
      "p_value": 0.4152,
      "net_base": 94946.68,
-     "tested_from": "2016-12-01"
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "breakout",
@@ -6426,8 +6426,8 @@
      "win_rate": 0.5,
      "profit_factor": 1.31,
      "p_value": 0.5679,
-     "net_base": 30702.87,
-     "tested_from": "2016-12-01"
+     "net_base": 30698.77,
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "momentum",
@@ -6445,13 +6445,13 @@
     {
      "logic": "pullback",
      "verdict": "no_edge",
-     "trades": 57,
+     "trades": 56,
      "wins": 23,
-     "win_rate": 0.4035,
-     "profit_factor": 0.597,
-     "p_value": 0.9444,
-     "net_base": -90383.63,
-     "tested_from": "2016-12-01"
+     "win_rate": 0.4107,
+     "profit_factor": 0.619,
+     "p_value": 0.9296,
+     "net_base": -82381.88,
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "breakout",
@@ -6462,7 +6462,7 @@
      "profit_factor": 1.058,
      "p_value": 0.7142,
      "net_base": 6458.08,
-     "tested_from": "2016-12-01"
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "momentum",
@@ -6486,7 +6486,7 @@
      "profit_factor": 0.72,
      "p_value": 0.8625,
      "net_base": -81179.86,
-     "tested_from": "2016-12-01"
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "breakout",
@@ -6497,7 +6497,7 @@
      "profit_factor": 1.699,
      "p_value": 0.4225,
      "net_base": 45743.78,
-     "tested_from": "2016-12-01"
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "momentum",
@@ -6521,7 +6521,7 @@
      "profit_factor": 1.534,
      "p_value": 0.2399,
      "net_base": 75902.06,
-     "tested_from": "2016-12-01"
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "breakout",
@@ -6532,12 +6532,12 @@
      "profit_factor": 1.171,
      "p_value": 0.8192,
      "net_base": 14970.78,
-     "tested_from": "2016-12-01"
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "momentum",
      "verdict": "insufficient",
-     "trades": 2,
+     "trades": 1,
      "needed": 20
     }
    ],
@@ -6556,7 +6556,7 @@
      "profit_factor": 1.198,
      "p_value": 0.3127,
      "net_base": 38477.29,
-     "tested_from": "2016-12-01"
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "breakout",
@@ -6567,7 +6567,7 @@
      "profit_factor": 0.923,
      "p_value": 0.7483,
      "net_base": -5526.52,
-     "tested_from": "2016-12-01"
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "momentum",
@@ -6591,7 +6591,7 @@
      "profit_factor": 0.559,
      "p_value": 0.9332,
      "net_base": -107372.76,
-     "tested_from": "2016-12-01"
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "breakout",
@@ -6602,7 +6602,7 @@
      "profit_factor": 1.006,
      "p_value": 0.6321,
      "net_base": 672.76,
-     "tested_from": "2016-12-01"
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "momentum",
@@ -6620,13 +6620,13 @@
     {
      "logic": "pullback",
      "verdict": "profitable_but_unproven",
-     "trades": 50,
-     "wins": 30,
-     "win_rate": 0.6,
-     "profit_factor": 1.327,
-     "p_value": 0.1013,
-     "net_base": 58513.72,
-     "tested_from": "2019-09-17"
+     "trades": 49,
+     "wins": 29,
+     "win_rate": 0.5918,
+     "profit_factor": 1.288,
+     "p_value": 0.1264,
+     "net_base": 51411.35,
+     "tested_from": "2019-09-20"
     },
     {
      "logic": "breakout",
@@ -6656,7 +6656,7 @@
      "profit_factor": 1.317,
      "p_value": 0.5,
      "net_base": 89860.65,
-     "tested_from": "2016-12-01"
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "breakout",
@@ -6667,7 +6667,7 @@
      "profit_factor": 1.416,
      "p_value": 0.7483,
      "net_base": 20932.24,
-     "tested_from": "2016-12-01"
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "momentum",
@@ -6691,7 +6691,7 @@
      "profit_factor": 1.587,
      "p_value": 0.0147,
      "net_base": 121036.59,
-     "tested_from": "2016-12-01"
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "breakout",
@@ -6702,7 +6702,7 @@
      "profit_factor": 1.347,
      "p_value": 0.5,
      "net_base": 18518.34,
-     "tested_from": "2016-12-01"
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "momentum",
@@ -6726,7 +6726,7 @@
      "profit_factor": 1.986,
      "p_value": 0.0799,
      "net_base": 231447.49,
-     "tested_from": "2016-12-01"
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "breakout",
@@ -6737,7 +6737,7 @@
      "profit_factor": 1.863,
      "p_value": 0.2025,
      "net_base": 67229.5,
-     "tested_from": "2016-12-01"
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "momentum",
@@ -6761,7 +6761,7 @@
      "profit_factor": 1.527,
      "p_value": 0.071,
      "net_base": 121161.0,
-     "tested_from": "2016-12-01"
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "breakout",
@@ -6772,7 +6772,7 @@
      "profit_factor": 1.288,
      "p_value": 0.43,
      "net_base": 23425.01,
-     "tested_from": "2016-12-01"
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "momentum",
@@ -6790,13 +6790,13 @@
     {
      "logic": "pullback",
      "verdict": "profitable_but_unproven",
-     "trades": 73,
+     "trades": 72,
      "wins": 43,
-     "win_rate": 0.589,
-     "profit_factor": 2.106,
-     "p_value": 0.0799,
-     "net_base": 193186.18,
-     "tested_from": "2016-12-01"
+     "win_rate": 0.5972,
+     "profit_factor": 2.188,
+     "p_value": 0.0625,
+     "net_base": 200963.48,
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "breakout",
@@ -6807,7 +6807,7 @@
      "profit_factor": 1.618,
      "p_value": 0.3506,
      "net_base": 32025.32,
-     "tested_from": "2016-12-01"
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "momentum",
@@ -6831,7 +6831,7 @@
      "profit_factor": 1.192,
      "p_value": 0.417,
      "net_base": 54201.76,
-     "tested_from": "2016-12-01"
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "breakout",
@@ -6861,7 +6861,7 @@
      "profit_factor": 1.406,
      "p_value": 0.4469,
      "net_base": 80884.34,
-     "tested_from": "2019-09-26"
+     "tested_from": "2019-10-01"
     },
     {
      "logic": "breakout",
@@ -6891,7 +6891,7 @@
      "profit_factor": 0.808,
      "p_value": 0.5,
      "net_base": -15789.52,
-     "tested_from": "2023-10-24"
+     "tested_from": "2023-10-27"
     },
     {
      "logic": "breakout",
@@ -6921,7 +6921,7 @@
      "profit_factor": 1.222,
      "p_value": 0.5747,
      "net_base": 19774.55,
-     "tested_from": "2023-02-21"
+     "tested_from": "2023-02-23"
     },
     {
      "logic": "breakout",
@@ -6945,13 +6945,13 @@
     {
      "logic": "pullback",
      "verdict": "profitable_but_unproven",
-     "trades": 23,
-     "wins": 11,
-     "win_rate": 0.4783,
-     "profit_factor": 1.262,
-     "p_value": 0.6612,
-     "net_base": 22574.39,
-     "tested_from": "2023-12-06"
+     "trades": 24,
+     "wins": 12,
+     "win_rate": 0.5,
+     "profit_factor": 1.353,
+     "p_value": 0.5806,
+     "net_base": 30370.42,
+     "tested_from": "2023-12-11"
     },
     {
      "logic": "breakout",
@@ -6981,7 +6981,7 @@
      "profit_factor": 1.007,
      "p_value": 0.8837,
      "net_base": 1435.28,
-     "tested_from": "2021-02-25"
+     "tested_from": "2021-03-01"
     },
     {
      "logic": "breakout",
@@ -7011,7 +7011,7 @@
      "profit_factor": 1.358,
      "p_value": 0.6962,
      "net_base": 36206.29,
-     "tested_from": "2023-10-31"
+     "tested_from": "2023-11-03"
     },
     {
      "logic": "breakout",
@@ -7041,7 +7041,7 @@
      "profit_factor": 1.402,
      "p_value": 0.5679,
      "net_base": 47820.77,
-     "tested_from": "2023-03-08"
+     "tested_from": "2023-03-10"
     },
     {
      "logic": "breakout",
@@ -7071,7 +7071,7 @@
      "profit_factor": 0.627,
      "p_value": 0.8275,
      "net_base": -36892.42,
-     "tested_from": "2023-04-26"
+     "tested_from": "2023-05-01"
     },
     {
      "logic": "breakout",
@@ -7101,7 +7101,7 @@
      "profit_factor": 1.109,
      "p_value": 0.5881,
      "net_base": 8375.58,
-     "tested_from": "2022-05-11"
+     "tested_from": "2022-05-13"
     },
     {
      "logic": "breakout",
@@ -7131,7 +7131,7 @@
      "profit_factor": 0.846,
      "p_value": 0.8852,
      "net_base": -15152.11,
-     "tested_from": "2021-06-07"
+     "tested_from": "2021-06-10"
     },
     {
      "logic": "breakout",
@@ -7161,7 +7161,7 @@
      "profit_factor": 0.559,
      "p_value": 0.9635,
      "net_base": -66725.49,
-     "tested_from": "2019-11-07"
+     "tested_from": "2019-11-11"
     },
     {
      "logic": "breakout",
@@ -7191,7 +7191,7 @@
      "profit_factor": 0.965,
      "p_value": 0.81,
      "net_base": -10780.43,
-     "tested_from": "2016-12-01"
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "breakout",
@@ -7221,7 +7221,7 @@
      "profit_factor": 0.981,
      "p_value": 0.8582,
      "net_base": -6658.86,
-     "tested_from": "2016-12-01"
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "breakout",
@@ -7251,7 +7251,7 @@
      "profit_factor": 1.15,
      "p_value": 0.8512,
      "net_base": 34029.21,
-     "tested_from": "2016-12-01"
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "breakout",
@@ -7281,12 +7281,12 @@
      "profit_factor": 0.814,
      "p_value": 0.8288,
      "net_base": -46584.41,
-     "tested_from": "2016-12-01"
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "breakout",
      "verdict": "insufficient",
-     "trades": 19,
+     "trades": 18,
      "needed": 20
     },
     {
@@ -7311,7 +7311,7 @@
      "profit_factor": 1.324,
      "p_value": 0.2499,
      "net_base": 91422.92,
-     "tested_from": "2016-12-01"
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "breakout",
@@ -7322,7 +7322,7 @@
      "profit_factor": 1.074,
      "p_value": 0.4194,
      "net_base": 4819.42,
-     "tested_from": "2016-12-01"
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "momentum",
@@ -7346,7 +7346,7 @@
      "profit_factor": 1.156,
      "p_value": 0.4099,
      "net_base": 45957.36,
-     "tested_from": "2016-12-01"
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "breakout",
@@ -7357,7 +7357,7 @@
      "profit_factor": 1.268,
      "p_value": 0.5881,
      "net_base": 16924.19,
-     "tested_from": "2016-12-01"
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "momentum",
@@ -7381,7 +7381,7 @@
      "profit_factor": 1.058,
      "p_value": 0.7889,
      "net_base": 17980.37,
-     "tested_from": "2016-12-01"
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "breakout",
@@ -7392,7 +7392,7 @@
      "profit_factor": 1.53,
      "p_value": 0.5,
      "net_base": 29446.53,
-     "tested_from": "2016-12-01"
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "momentum",
@@ -7416,7 +7416,7 @@
      "profit_factor": 0.78,
      "p_value": 0.6823,
      "net_base": -60636.79,
-     "tested_from": "2016-12-01"
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "breakout",
@@ -7427,7 +7427,7 @@
      "profit_factor": 1.461,
      "p_value": 0.1537,
      "net_base": 23769.82,
-     "tested_from": "2016-12-01"
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "momentum",
@@ -7451,7 +7451,7 @@
      "profit_factor": 1.364,
      "p_value": 0.5,
      "net_base": 90918.47,
-     "tested_from": "2016-12-01"
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "breakout",
@@ -7462,7 +7462,7 @@
      "profit_factor": 2.527,
      "p_value": 0.2517,
      "net_base": 47302.25,
-     "tested_from": "2016-12-01"
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "momentum",
@@ -7486,7 +7486,7 @@
      "profit_factor": 1.424,
      "p_value": 0.1003,
      "net_base": 125514.42,
-     "tested_from": "2017-07-25"
+     "tested_from": "2017-07-28"
     },
     {
      "logic": "breakout",
@@ -7516,7 +7516,7 @@
      "profit_factor": 1.483,
      "p_value": 0.0506,
      "net_base": 176650.93,
-     "tested_from": "2016-12-01"
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "breakout",
@@ -7527,7 +7527,7 @@
      "profit_factor": 1.062,
      "p_value": 0.7878,
      "net_base": 3927.16,
-     "tested_from": "2016-12-01"
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "momentum",
@@ -7545,7 +7545,7 @@
     {
      "logic": "pullback",
      "verdict": "insufficient",
-     "trades": 19,
+     "trades": 18,
      "needed": 20
     },
     {
@@ -7576,7 +7576,7 @@
      "profit_factor": 1.225,
      "p_value": 0.3601,
      "net_base": 56692.61,
-     "tested_from": "2016-12-01"
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "breakout",
@@ -7587,7 +7587,7 @@
      "profit_factor": 0.69,
      "p_value": 0.6682,
      "net_base": -20880.3,
-     "tested_from": "2016-12-01"
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "momentum",
@@ -7605,13 +7605,13 @@
     {
      "logic": "pullback",
      "verdict": "profitable_but_unproven",
-     "trades": 71,
+     "trades": 70,
      "wins": 39,
-     "win_rate": 0.5493,
-     "profit_factor": 1.4,
-     "p_value": 0.2383,
-     "net_base": 91486.46,
-     "tested_from": "2016-12-01"
+     "win_rate": 0.5571,
+     "profit_factor": 1.458,
+     "p_value": 0.2015,
+     "net_base": 100605.31,
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "breakout",
@@ -7622,7 +7622,7 @@
      "profit_factor": 1.33,
      "p_value": 0.5841,
      "net_base": 19375.44,
-     "tested_from": "2016-12-01"
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "momentum",
@@ -7643,10 +7643,10 @@
      "trades": 83,
      "wins": 46,
      "win_rate": 0.5542,
-     "profit_factor": 1.577,
+     "profit_factor": 1.582,
      "p_value": 0.19,
-     "net_base": 134727.08,
-     "tested_from": "2016-12-01"
+     "net_base": 135765.67,
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "breakout",
@@ -7670,13 +7670,13 @@
     {
      "logic": "pullback",
      "verdict": "profitable_but_unproven",
-     "trades": 87,
-     "wins": 45,
-     "win_rate": 0.5172,
-     "profit_factor": 1.037,
-     "p_value": 0.4152,
-     "net_base": 11219.9,
-     "tested_from": "2016-12-01"
+     "trades": 86,
+     "wins": 44,
+     "win_rate": 0.5116,
+     "profit_factor": 1.008,
+     "p_value": 0.4571,
+     "net_base": 2594.35,
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "breakout",
@@ -7687,7 +7687,7 @@
     {
      "logic": "momentum",
      "verdict": "insufficient",
-     "trades": 17,
+     "trades": 16,
      "needed": 20
     }
    ],
@@ -7700,13 +7700,13 @@
     {
      "logic": "pullback",
      "verdict": "profitable_but_unproven",
-     "trades": 87,
-     "wins": 45,
-     "win_rate": 0.5172,
-     "profit_factor": 1.084,
-     "p_value": 0.4152,
-     "net_base": 25516.35,
-     "tested_from": "2016-12-01"
+     "trades": 86,
+     "wins": 44,
+     "win_rate": 0.5116,
+     "profit_factor": 1.037,
+     "p_value": 0.4571,
+     "net_base": 11145.16,
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "breakout",
@@ -7717,7 +7717,7 @@
      "profit_factor": 0.937,
      "p_value": 0.4194,
      "net_base": -5568.9,
-     "tested_from": "2016-12-01"
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "momentum",
@@ -7741,7 +7741,7 @@
      "profit_factor": 1.16,
      "p_value": 0.4525,
      "net_base": 33680.04,
-     "tested_from": "2016-12-01"
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "breakout",
@@ -7752,12 +7752,12 @@
      "profit_factor": 0.915,
      "p_value": 0.5841,
      "net_base": -4249.92,
-     "tested_from": "2016-12-01"
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "momentum",
      "verdict": "insufficient",
-     "trades": 7,
+     "trades": 6,
      "needed": 20
     }
    ],
@@ -7776,7 +7776,7 @@
      "profit_factor": 1.393,
      "p_value": 0.2472,
      "net_base": 117220.2,
-     "tested_from": "2016-12-01"
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "breakout",
@@ -7787,7 +7787,7 @@
      "profit_factor": 1.227,
      "p_value": 0.7214,
      "net_base": 12585.31,
-     "tested_from": "2016-12-01"
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "momentum",
@@ -7811,7 +7811,7 @@
      "profit_factor": 1.046,
      "p_value": 0.2625,
      "net_base": 13797.66,
-     "tested_from": "2016-12-01"
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "breakout",
@@ -7822,7 +7822,7 @@
      "profit_factor": 1.094,
      "p_value": 0.6224,
      "net_base": 10608.6,
-     "tested_from": "2016-12-01"
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "momentum",
@@ -7846,7 +7846,7 @@
      "profit_factor": 0.727,
      "p_value": 0.8597,
      "net_base": -54756.18,
-     "tested_from": "2016-12-01"
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "breakout",
@@ -7857,7 +7857,7 @@
      "profit_factor": 0.93,
      "p_value": 0.6494,
      "net_base": -7006.51,
-     "tested_from": "2016-12-01"
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "momentum",
@@ -7881,7 +7881,7 @@
      "profit_factor": 1.344,
      "p_value": 0.4469,
      "net_base": 62743.37,
-     "tested_from": "2019-12-16"
+     "tested_from": "2019-12-19"
     },
     {
      "logic": "breakout",
@@ -7906,12 +7906,12 @@
      "logic": "pullback",
      "verdict": "profitable_but_unproven",
      "trades": 74,
-     "wins": 37,
-     "win_rate": 0.5,
-     "profit_factor": 1.153,
-     "p_value": 0.5462,
-     "net_base": 38597.03,
-     "tested_from": "2016-12-01"
+     "wins": 38,
+     "win_rate": 0.5135,
+     "profit_factor": 1.22,
+     "p_value": 0.4538,
+     "net_base": 54549.84,
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "breakout",
@@ -7922,7 +7922,7 @@
     {
      "logic": "momentum",
      "verdict": "insufficient",
-     "trades": 15,
+     "trades": 14,
      "needed": 20
     }
    ],
@@ -7941,7 +7941,7 @@
      "profit_factor": 1.067,
      "p_value": 0.5,
      "net_base": 20276.22,
-     "tested_from": "2016-12-01"
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "breakout",
@@ -7952,7 +7952,7 @@
      "profit_factor": 0.768,
      "p_value": 0.655,
      "net_base": -12865.71,
-     "tested_from": "2016-12-01"
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "momentum",
@@ -7976,7 +7976,7 @@
      "profit_factor": 1.054,
      "p_value": 0.3688,
      "net_base": 15250.97,
-     "tested_from": "2016-12-01"
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "breakout",
@@ -7987,7 +7987,7 @@
      "profit_factor": 0.749,
      "p_value": 0.4159,
      "net_base": -16977.76,
-     "tested_from": "2016-12-01"
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "momentum",
@@ -8011,7 +8011,7 @@
      "profit_factor": 1.456,
      "p_value": 0.0651,
      "net_base": 134122.43,
-     "tested_from": "2016-12-01"
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "breakout",
@@ -8022,12 +8022,12 @@
      "profit_factor": 0.906,
      "p_value": 0.8684,
      "net_base": -4183.99,
-     "tested_from": "2016-12-01"
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "momentum",
      "verdict": "insufficient",
-     "trades": 13,
+     "trades": 12,
      "needed": 20
     }
    ],
@@ -8046,7 +8046,7 @@
      "profit_factor": 1.159,
      "p_value": 0.3939,
      "net_base": 29195.43,
-     "tested_from": "2016-12-01"
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "breakout",
@@ -8076,7 +8076,7 @@
      "profit_factor": 0.849,
      "p_value": 0.8159,
      "net_base": -45689.23,
-     "tested_from": "2016-12-01"
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "breakout",
@@ -8087,7 +8087,7 @@
      "profit_factor": 0.719,
      "p_value": 0.779,
      "net_base": -26441.81,
-     "tested_from": "2016-12-01"
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "momentum",
@@ -8111,12 +8111,12 @@
      "profit_factor": 0.948,
      "p_value": 0.7693,
      "net_base": -8970.5,
-     "tested_from": "2016-12-01"
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "breakout",
      "verdict": "insufficient",
-     "trades": 18,
+     "trades": 19,
      "needed": 20
     },
     {
@@ -8140,8 +8140,8 @@
      "win_rate": 0.4643,
      "profit_factor": 0.942,
      "p_value": 0.7478,
-     "net_base": -11969.76,
-     "tested_from": "2016-12-01"
+     "net_base": -11865.17,
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "breakout",
@@ -8152,7 +8152,7 @@
      "profit_factor": 0.926,
      "p_value": 0.5,
      "net_base": -4052.11,
-     "tested_from": "2016-12-01"
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "momentum",
@@ -8176,7 +8176,7 @@
      "profit_factor": 1.219,
      "p_value": 0.5,
      "net_base": 59447.45,
-     "tested_from": "2016-12-01"
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "breakout",
@@ -8187,12 +8187,12 @@
      "profit_factor": 1.33,
      "p_value": 0.5,
      "net_base": 23254.54,
-     "tested_from": "2016-12-01"
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "momentum",
      "verdict": "insufficient",
-     "trades": 1,
+     "trades": 0,
      "needed": 20
     }
    ],
@@ -8211,7 +8211,7 @@
      "profit_factor": 1.709,
      "p_value": 0.3601,
      "net_base": 136571.86,
-     "tested_from": "2016-12-01"
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "breakout",
@@ -8236,12 +8236,12 @@
      "logic": "pullback",
      "verdict": "profitable_but_unproven",
      "trades": 64,
-     "wins": 32,
-     "win_rate": 0.5,
-     "profit_factor": 1.195,
-     "p_value": 0.5497,
-     "net_base": 47603.9,
-     "tested_from": "2016-12-01"
+     "wins": 33,
+     "win_rate": 0.5156,
+     "profit_factor": 1.279,
+     "p_value": 0.4503,
+     "net_base": 66350.17,
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "breakout",
@@ -8252,7 +8252,7 @@
      "profit_factor": 1.195,
      "p_value": 0.2291,
      "net_base": 13666.15,
-     "tested_from": "2016-12-01"
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "momentum",
@@ -8270,13 +8270,13 @@
     {
      "logic": "pullback",
      "verdict": "no_edge",
-     "trades": 64,
+     "trades": 65,
      "wins": 27,
-     "win_rate": 0.4219,
-     "profit_factor": 0.99,
-     "p_value": 0.9157,
-     "net_base": -2391.79,
-     "tested_from": "2016-12-01"
+     "win_rate": 0.4154,
+     "profit_factor": 0.956,
+     "p_value": 0.932,
+     "net_base": -11259.75,
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "breakout",
@@ -8306,7 +8306,7 @@
      "profit_factor": 1.264,
      "p_value": 0.347,
      "net_base": 46569.47,
-     "tested_from": "2016-12-01"
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "breakout",
@@ -8317,7 +8317,7 @@
      "profit_factor": 0.705,
      "p_value": 0.8569,
      "net_base": -23979.42,
-     "tested_from": "2016-12-01"
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "momentum",
@@ -8335,13 +8335,13 @@
     {
      "logic": "pullback",
      "verdict": "no_edge",
-     "trades": 58,
+     "trades": 59,
      "wins": 25,
-     "win_rate": 0.431,
+     "win_rate": 0.4237,
      "profit_factor": 0.676,
-     "p_value": 0.8815,
-     "net_base": -69627.1,
-     "tested_from": "2016-12-01"
+     "p_value": 0.9037,
+     "net_base": -69705.49,
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "breakout",
@@ -8352,7 +8352,7 @@
      "profit_factor": 1.834,
      "p_value": 0.3388,
      "net_base": 41604.13,
-     "tested_from": "2016-12-01"
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "momentum",
@@ -8370,13 +8370,13 @@
     {
      "logic": "pullback",
      "verdict": "profitable_but_unproven",
-     "trades": 69,
-     "wins": 35,
-     "win_rate": 0.5072,
-     "profit_factor": 1.154,
-     "p_value": 0.5,
-     "net_base": 37930.13,
-     "tested_from": "2016-12-01"
+     "trades": 68,
+     "wins": 34,
+     "win_rate": 0.5,
+     "profit_factor": 1.104,
+     "p_value": 0.5482,
+     "net_base": 25688.21,
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "breakout",
@@ -8400,13 +8400,13 @@
     {
      "logic": "pullback",
      "verdict": "no_edge",
-     "trades": 52,
-     "wins": 25,
-     "win_rate": 0.4808,
-     "profit_factor": 0.838,
-     "p_value": 0.6611,
-     "net_base": -32463.69,
-     "tested_from": "2016-12-01"
+     "trades": 51,
+     "wins": 24,
+     "win_rate": 0.4706,
+     "profit_factor": 0.778,
+     "p_value": 0.7121,
+     "net_base": -44518.22,
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "breakout",
@@ -8417,7 +8417,7 @@
      "profit_factor": 0.47,
      "p_value": 0.9331,
      "net_base": -43201.42,
-     "tested_from": "2016-12-01"
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "momentum",
@@ -8440,8 +8440,8 @@
      "win_rate": 0.5072,
      "profit_factor": 1.179,
      "p_value": 0.5,
-     "net_base": 44331.89,
-     "tested_from": "2016-12-01"
+     "net_base": 44115.73,
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "breakout",
@@ -8465,13 +8465,13 @@
     {
      "logic": "pullback",
      "verdict": "no_edge",
-     "trades": 53,
-     "wins": 25,
-     "win_rate": 0.4717,
-     "profit_factor": 0.943,
-     "p_value": 0.7084,
-     "net_base": -11862.7,
-     "tested_from": "2019-08-08"
+     "trades": 54,
+     "wins": 26,
+     "win_rate": 0.4815,
+     "profit_factor": 0.962,
+     "p_value": 0.6583,
+     "net_base": -8059.11,
+     "tested_from": "2019-08-12"
     },
     {
      "logic": "breakout",
@@ -8495,13 +8495,13 @@
     {
      "logic": "pullback",
      "verdict": "profitable_but_unproven",
-     "trades": 60,
-     "wins": 33,
-     "win_rate": 0.55,
-     "profit_factor": 1.367,
-     "p_value": 0.2595,
-     "net_base": 75595.26,
-     "tested_from": "2019-03-15"
+     "trades": 61,
+     "wins": 34,
+     "win_rate": 0.5574,
+     "profit_factor": 1.373,
+     "p_value": 0.2213,
+     "net_base": 76782.89,
+     "tested_from": "2019-03-20"
     },
     {
      "logic": "breakout",
@@ -8512,7 +8512,7 @@
      "profit_factor": 1.324,
      "p_value": 0.4159,
      "net_base": 19731.64,
-     "tested_from": "2019-03-15"
+     "tested_from": "2019-03-20"
     },
     {
      "logic": "momentum",
@@ -8533,10 +8533,10 @@
      "trades": 68,
      "wins": 32,
      "win_rate": 0.4706,
-     "profit_factor": 1.219,
+     "profit_factor": 1.203,
      "p_value": 0.7277,
-     "net_base": 49193.51,
-     "tested_from": "2016-12-01"
+     "net_base": 45136.07,
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "breakout",
@@ -8547,7 +8547,7 @@
      "profit_factor": 1.245,
      "p_value": 0.5775,
      "net_base": 17530.71,
-     "tested_from": "2016-12-01"
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "momentum",
@@ -8571,7 +8571,7 @@
      "profit_factor": 1.05,
      "p_value": 0.5561,
      "net_base": 8290.33,
-     "tested_from": "2016-12-01"
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "breakout",
@@ -8581,8 +8581,8 @@
      "win_rate": 0.6364,
      "profit_factor": 1.775,
      "p_value": 0.1431,
-     "net_base": 30046.34,
-     "tested_from": "2016-12-01"
+     "net_base": 29859.76,
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "momentum",
@@ -8606,7 +8606,7 @@
      "profit_factor": 1.284,
      "p_value": 0.3327,
      "net_base": 38624.16,
-     "tested_from": "2019-01-08"
+     "tested_from": "2019-01-11"
     },
     {
      "logic": "breakout",
@@ -8630,13 +8630,13 @@
     {
      "logic": "pullback",
      "verdict": "profitable_but_unproven",
-     "trades": 80,
+     "trades": 81,
      "wins": 42,
-     "win_rate": 0.525,
-     "profit_factor": 1.267,
-     "p_value": 0.3688,
-     "net_base": 74972.42,
-     "tested_from": "2016-12-01"
+     "win_rate": 0.5185,
+     "profit_factor": 1.259,
+     "p_value": 0.4122,
+     "net_base": 73319.05,
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "breakout",
@@ -8647,7 +8647,7 @@
      "profit_factor": 2.633,
      "p_value": 0.0539,
      "net_base": 75674.43,
-     "tested_from": "2016-12-01"
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "momentum",
@@ -8670,8 +8670,8 @@
      "win_rate": 0.5513,
      "profit_factor": 1.411,
      "p_value": 0.2141,
-     "net_base": 118778.38,
-     "tested_from": "2016-12-01"
+     "net_base": 117572.23,
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "breakout",
@@ -8682,7 +8682,7 @@
      "profit_factor": 0.979,
      "p_value": 0.7017,
      "net_base": -2274.42,
-     "tested_from": "2016-12-01"
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "momentum",
@@ -8706,7 +8706,7 @@
      "profit_factor": 1.371,
      "p_value": 0.3101,
      "net_base": 65685.83,
-     "tested_from": "2016-12-01"
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "breakout",
@@ -8717,7 +8717,7 @@
      "profit_factor": 0.469,
      "p_value": 0.9423,
      "net_base": -30139.94,
-     "tested_from": "2016-12-01"
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "momentum",
@@ -8735,13 +8735,13 @@
     {
      "logic": "pullback",
      "verdict": "profitable_but_unproven",
-     "trades": 69,
+     "trades": 70,
      "wins": 39,
-     "win_rate": 0.5652,
-     "profit_factor": 1.27,
-     "p_value": 0.1678,
-     "net_base": 47860.56,
-     "tested_from": "2016-12-01"
+     "win_rate": 0.5571,
+     "profit_factor": 1.258,
+     "p_value": 0.2015,
+     "net_base": 46132.27,
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "breakout",
@@ -8752,7 +8752,7 @@
      "profit_factor": 1.46,
      "p_value": 0.7483,
      "net_base": 15735.19,
-     "tested_from": "2016-12-01"
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "momentum",
@@ -8776,7 +8776,7 @@
      "profit_factor": 0.719,
      "p_value": 0.8815,
      "net_base": -63963.99,
-     "tested_from": "2016-12-01"
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "breakout",
@@ -8806,12 +8806,12 @@
      "profit_factor": 1.402,
      "p_value": 0.3601,
      "net_base": 80899.82,
-     "tested_from": "2016-12-01"
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "breakout",
      "verdict": "insufficient",
-     "trades": 19,
+     "trades": 18,
      "needed": 20
     },
     {
@@ -8836,7 +8836,7 @@
      "profit_factor": 0.981,
      "p_value": 0.8554,
      "net_base": -5198.5,
-     "tested_from": "2016-12-01"
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "breakout",
@@ -8860,13 +8860,13 @@
     {
      "logic": "pullback",
      "verdict": "no_edge",
-     "trades": 63,
+     "trades": 64,
      "wins": 27,
-     "win_rate": 0.4286,
-     "profit_factor": 0.895,
-     "p_value": 0.8963,
-     "net_base": -29227.71,
-     "tested_from": "2016-12-01"
+     "win_rate": 0.4219,
+     "profit_factor": 0.867,
+     "p_value": 0.9157,
+     "net_base": -37945.95,
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "breakout",
@@ -8896,18 +8896,18 @@
      "profit_factor": 1.208,
      "p_value": 0.7277,
      "net_base": 47433.84,
-     "tested_from": "2016-12-01"
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "breakout",
      "verdict": "profitable_but_unproven",
-     "trades": 25,
-     "wins": 12,
-     "win_rate": 0.48,
-     "profit_factor": 1.093,
-     "p_value": 0.655,
-     "net_base": 6921.57,
-     "tested_from": "2016-12-01"
+     "trades": 24,
+     "wins": 11,
+     "win_rate": 0.4583,
+     "profit_factor": 1.057,
+     "p_value": 0.7294,
+     "net_base": 4199.07,
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "momentum",
@@ -8931,7 +8931,7 @@
      "profit_factor": 1.291,
      "p_value": 0.5462,
      "net_base": 76380.88,
-     "tested_from": "2016-12-01"
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "breakout",
@@ -8942,7 +8942,7 @@
      "profit_factor": 1.141,
      "p_value": 0.5775,
      "net_base": 10739.5,
-     "tested_from": "2016-12-01"
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "momentum",
@@ -8966,7 +8966,7 @@
      "profit_factor": 0.769,
      "p_value": 0.9297,
      "net_base": -79148.24,
-     "tested_from": "2016-12-01"
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "breakout",
@@ -8977,7 +8977,7 @@
      "profit_factor": 1.276,
      "p_value": 0.4194,
      "net_base": 21371.58,
-     "tested_from": "2016-12-01"
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "momentum",
@@ -8995,13 +8995,13 @@
     {
      "logic": "pullback",
      "verdict": "no_edge",
-     "trades": 57,
-     "wins": 26,
-     "win_rate": 0.4561,
-     "profit_factor": 0.874,
-     "p_value": 0.7865,
-     "net_base": -31020.45,
-     "tested_from": "2016-12-01"
+     "trades": 58,
+     "wins": 27,
+     "win_rate": 0.4655,
+     "profit_factor": 0.877,
+     "p_value": 0.7441,
+     "net_base": -30369.79,
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "breakout",
@@ -9025,13 +9025,13 @@
     {
      "logic": "pullback",
      "verdict": "no_edge",
-     "trades": 63,
+     "trades": 64,
      "wins": 31,
-     "win_rate": 0.4921,
-     "profit_factor": 0.909,
-     "p_value": 0.5993,
-     "net_base": -21130.52,
-     "tested_from": "2016-12-01"
+     "win_rate": 0.4844,
+     "profit_factor": 0.907,
+     "p_value": 0.646,
+     "net_base": -21635.2,
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "breakout",
@@ -9042,7 +9042,7 @@
     {
      "logic": "momentum",
      "verdict": "insufficient",
-     "trades": 12,
+     "trades": 11,
      "needed": 20
     }
    ],
@@ -9055,13 +9055,13 @@
     {
      "logic": "pullback",
      "verdict": "profitable_but_unproven",
-     "trades": 56,
-     "wins": 30,
-     "win_rate": 0.5357,
-     "profit_factor": 1.021,
-     "p_value": 0.3444,
-     "net_base": 3789.48,
-     "tested_from": "2016-12-01"
+     "trades": 57,
+     "wins": 31,
+     "win_rate": 0.5439,
+     "profit_factor": 1.073,
+     "p_value": 0.2983,
+     "net_base": 13229.46,
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "breakout",
@@ -9072,12 +9072,12 @@
      "profit_factor": 0.41,
      "p_value": 0.9423,
      "net_base": -47993.24,
-     "tested_from": "2016-12-01"
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "momentum",
      "verdict": "insufficient",
-     "trades": 3,
+     "trades": 2,
      "needed": 20
     }
    ],
@@ -9090,13 +9090,13 @@
     {
      "logic": "pullback",
      "verdict": "profitable_but_unproven",
-     "trades": 61,
+     "trades": 62,
      "wins": 33,
-     "win_rate": 0.541,
-     "profit_factor": 1.063,
-     "p_value": 0.3045,
-     "net_base": 12943.31,
-     "tested_from": "2017-07-24"
+     "win_rate": 0.5323,
+     "profit_factor": 1.053,
+     "p_value": 0.3518,
+     "net_base": 11017.96,
+     "tested_from": "2017-07-27"
     },
     {
      "logic": "breakout",
@@ -9107,7 +9107,7 @@
      "profit_factor": 1.441,
      "p_value": 0.1537,
      "net_base": 29127.14,
-     "tested_from": "2017-07-24"
+     "tested_from": "2017-07-27"
     },
     {
      "logic": "momentum",
@@ -9131,7 +9131,7 @@
      "profit_factor": 0.52,
      "p_value": 0.8684,
      "net_base": -39710.24,
-     "tested_from": "2021-03-18"
+     "tested_from": "2021-03-23"
     },
     {
      "logic": "breakout",
@@ -9161,7 +9161,7 @@
      "profit_factor": 1.034,
      "p_value": 0.678,
      "net_base": 5303.29,
-     "tested_from": "2016-12-01"
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "breakout",
@@ -9191,7 +9191,7 @@
      "profit_factor": 1.929,
      "p_value": 0.001,
      "net_base": 215126.2,
-     "tested_from": "2016-12-01"
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "breakout",
@@ -9202,7 +9202,7 @@
      "profit_factor": 1.738,
      "p_value": 0.2612,
      "net_base": 71895.05,
-     "tested_from": "2016-12-01"
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "momentum",
@@ -9226,7 +9226,7 @@
      "profit_factor": 0.715,
      "p_value": 0.7441,
      "net_base": -66450.02,
-     "tested_from": "2016-12-01"
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "breakout",
@@ -9237,7 +9237,7 @@
      "profit_factor": 1.094,
      "p_value": 0.5,
      "net_base": 10602.61,
-     "tested_from": "2016-12-01"
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "momentum",
@@ -9261,7 +9261,7 @@
      "profit_factor": 1.352,
      "p_value": 0.3127,
      "net_base": 78907.54,
-     "tested_from": "2016-12-01"
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "breakout",
@@ -9272,7 +9272,7 @@
      "profit_factor": 0.84,
      "p_value": 0.5,
      "net_base": -11056.73,
-     "tested_from": "2016-12-01"
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "momentum",
@@ -9290,13 +9290,13 @@
     {
      "logic": "pullback",
      "verdict": "profitable_but_unproven",
-     "trades": 55,
-     "wins": 33,
-     "win_rate": 0.6,
-     "profit_factor": 1.736,
-     "p_value": 0.0885,
-     "net_base": 104923.8,
-     "tested_from": "2016-12-01"
+     "trades": 54,
+     "wins": 32,
+     "win_rate": 0.5926,
+     "profit_factor": 1.694,
+     "p_value": 0.1102,
+     "net_base": 98890.56,
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "breakout",
@@ -9307,7 +9307,7 @@
      "profit_factor": 1.612,
      "p_value": 0.3555,
      "net_base": 44162.9,
-     "tested_from": "2016-12-01"
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "momentum",
@@ -9331,7 +9331,7 @@
      "profit_factor": 0.782,
      "p_value": 0.9577,
      "net_base": -73189.24,
-     "tested_from": "2016-12-01"
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "breakout",
@@ -9342,7 +9342,7 @@
     {
      "logic": "momentum",
      "verdict": "insufficient",
-     "trades": 14,
+     "trades": 13,
      "needed": 20
     }
    ],
@@ -9355,13 +9355,13 @@
     {
      "logic": "pullback",
      "verdict": "no_edge",
-     "trades": 50,
+     "trades": 51,
      "wins": 20,
-     "win_rate": 0.4,
-     "profit_factor": 0.81,
-     "p_value": 0.9405,
-     "net_base": -35811.11,
-     "tested_from": "2016-12-01"
+     "win_rate": 0.3922,
+     "profit_factor": 0.795,
+     "p_value": 0.954,
+     "net_base": -39323.67,
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "breakout",
@@ -9372,7 +9372,7 @@
      "profit_factor": 2.631,
      "p_value": 0.1917,
      "net_base": 75806.94,
-     "tested_from": "2016-12-01"
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "momentum",
@@ -9396,7 +9396,7 @@
      "profit_factor": 1.137,
      "p_value": 0.5868,
      "net_base": 32251.37,
-     "tested_from": "2016-12-01"
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "breakout",
@@ -9426,7 +9426,7 @@
      "profit_factor": 0.952,
      "p_value": 0.7715,
      "net_base": -11426.66,
-     "tested_from": "2016-12-01"
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "breakout",
@@ -9437,7 +9437,7 @@
      "profit_factor": 0.696,
      "p_value": 0.932,
      "net_base": -36136.91,
-     "tested_from": "2016-12-01"
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "momentum",
@@ -9461,7 +9461,7 @@
      "profit_factor": 1.309,
      "p_value": 0.4555,
      "net_base": 85990.67,
-     "tested_from": "2016-12-01"
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "breakout",
@@ -9472,7 +9472,7 @@
      "profit_factor": 3.116,
      "p_value": 0.0178,
      "net_base": 118694.58,
-     "tested_from": "2016-12-01"
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "momentum",
@@ -9496,7 +9496,7 @@
      "profit_factor": 1.982,
      "p_value": 0.1264,
      "net_base": 148281.86,
-     "tested_from": "2016-12-01"
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "breakout",
@@ -9507,7 +9507,7 @@
      "profit_factor": 0.81,
      "p_value": 0.7383,
      "net_base": -15414.71,
-     "tested_from": "2016-12-01"
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "momentum",
@@ -9525,13 +9525,13 @@
     {
      "logic": "pullback",
      "verdict": "no_edge",
-     "trades": 73,
-     "wins": 33,
-     "win_rate": 0.4521,
-     "profit_factor": 0.993,
-     "p_value": 0.8254,
-     "net_base": -2298.93,
-     "tested_from": "2016-12-01"
+     "trades": 72,
+     "wins": 32,
+     "win_rate": 0.4444,
+     "profit_factor": 0.977,
+     "p_value": 0.8556,
+     "net_base": -7282.57,
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "breakout",
@@ -9542,7 +9542,7 @@
      "profit_factor": 1.338,
      "p_value": 0.5,
      "net_base": 14131.43,
-     "tested_from": "2016-12-01"
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "momentum",
@@ -9560,13 +9560,13 @@
     {
      "logic": "pullback",
      "verdict": "profitable_but_unproven",
-     "trades": 82,
-     "wins": 48,
-     "win_rate": 0.5854,
-     "profit_factor": 1.427,
-     "p_value": 0.0753,
-     "net_base": 110827.33,
-     "tested_from": "2016-12-01"
+     "trades": 81,
+     "wins": 47,
+     "win_rate": 0.5802,
+     "profit_factor": 1.406,
+     "p_value": 0.091,
+     "net_base": 105528.58,
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "breakout",
@@ -9577,7 +9577,7 @@
      "profit_factor": 0.595,
      "p_value": 0.6682,
      "net_base": -26415.43,
-     "tested_from": "2016-12-01"
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "momentum",
@@ -9601,7 +9601,7 @@
      "profit_factor": 1.371,
      "p_value": 0.4036,
      "net_base": 93288.54,
-     "tested_from": "2016-12-01"
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "breakout",
@@ -9631,7 +9631,7 @@
      "profit_factor": 1.694,
      "p_value": 0.1945,
      "net_base": 134551.9,
-     "tested_from": "2016-12-01"
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "breakout",
@@ -9655,13 +9655,13 @@
     {
      "logic": "pullback",
      "verdict": "no_edge",
-     "trades": 70,
+     "trades": 71,
      "wins": 30,
-     "win_rate": 0.4286,
-     "profit_factor": 0.896,
-     "p_value": 0.9059,
-     "net_base": -29403.34,
-     "tested_from": "2016-12-01"
+     "win_rate": 0.4225,
+     "profit_factor": 0.868,
+     "p_value": 0.923,
+     "net_base": -38297.65,
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "breakout",
@@ -9678,7 +9678,7 @@
      "profit_factor": 2.072,
      "p_value": 0.7483,
      "net_base": 457669.36,
-     "tested_from": "2016-12-01"
+     "tested_from": "2016-12-08"
     }
    ],
    "best": "momentum",
@@ -9696,7 +9696,7 @@
      "profit_factor": 1.037,
      "p_value": 0.5522,
      "net_base": 7877.71,
-     "tested_from": "2016-12-01"
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "breakout",
@@ -9726,7 +9726,7 @@
      "profit_factor": 1.099,
      "p_value": 0.5,
      "net_base": 16241.11,
-     "tested_from": "2016-12-01"
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "breakout",
@@ -9737,7 +9737,7 @@
      "profit_factor": 0.88,
      "p_value": 0.8569,
      "net_base": -8092.53,
-     "tested_from": "2016-12-01"
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "momentum",
@@ -9761,7 +9761,7 @@
      "profit_factor": 1.017,
      "p_value": 0.8898,
      "net_base": 3029.07,
-     "tested_from": "2016-12-01"
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "breakout",
@@ -9791,7 +9791,7 @@
      "profit_factor": 1.489,
      "p_value": 0.1981,
      "net_base": 105405.89,
-     "tested_from": "2017-02-08"
+     "tested_from": "2017-02-10"
     },
     {
      "logic": "breakout",
@@ -9821,7 +9821,7 @@
      "profit_factor": 1.806,
      "p_value": 0.1611,
      "net_base": 122161.7,
-     "tested_from": "2016-12-01"
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "breakout",
@@ -9851,18 +9851,18 @@
      "profit_factor": 1.09,
      "p_value": 0.4487,
      "net_base": 17190.27,
-     "tested_from": "2016-12-01"
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "breakout",
      "verdict": "profitable_but_unproven",
-     "trades": 23,
-     "wins": 12,
-     "win_rate": 0.5217,
-     "profit_factor": 1.083,
-     "p_value": 0.5,
-     "net_base": 5136.17,
-     "tested_from": "2016-12-01"
+     "trades": 24,
+     "wins": 13,
+     "win_rate": 0.5417,
+     "profit_factor": 1.233,
+     "p_value": 0.4194,
+     "net_base": 14463.96,
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "momentum",
@@ -9871,7 +9871,7 @@
      "needed": 20
     }
    ],
-   "best": "pullback",
+   "best": "breakout",
    "best_verdict": "profitable_but_unproven"
   },
   "US:NEE": {
@@ -9886,7 +9886,7 @@
      "profit_factor": 1.161,
      "p_value": 0.4511,
      "net_base": 44540.65,
-     "tested_from": "2016-12-01"
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "breakout",
@@ -9916,7 +9916,7 @@
      "profit_factor": 0.903,
      "p_value": 0.8815,
      "net_base": -17307.33,
-     "tested_from": "2016-12-01"
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "breakout",
@@ -9943,10 +9943,10 @@
      "trades": 58,
      "wins": 24,
      "win_rate": 0.4138,
-     "profit_factor": 0.828,
+     "profit_factor": 0.829,
      "p_value": 0.926,
-     "net_base": -36869.95,
-     "tested_from": "2016-12-01"
+     "net_base": -36879.09,
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "breakout",
@@ -9970,13 +9970,13 @@
     {
      "logic": "pullback",
      "verdict": "no_edge",
-     "trades": 62,
+     "trades": 63,
      "wins": 32,
-     "win_rate": 0.5161,
-     "profit_factor": 0.891,
-     "p_value": 0.4495,
-     "net_base": -22774.1,
-     "tested_from": "2016-12-01"
+     "win_rate": 0.5079,
+     "profit_factor": 0.861,
+     "p_value": 0.5,
+     "net_base": -30059.1,
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "breakout",
@@ -10006,7 +10006,7 @@
      "profit_factor": 0.936,
      "p_value": 0.8736,
      "net_base": -14067.42,
-     "tested_from": "2016-12-01"
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "breakout",
@@ -10036,7 +10036,7 @@
      "profit_factor": 1.359,
      "p_value": 0.1472,
      "net_base": 114614.05,
-     "tested_from": "2016-12-01"
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "breakout",
@@ -10060,13 +10060,13 @@
     {
      "logic": "pullback",
      "verdict": "no_edge",
-     "trades": 63,
+     "trades": 64,
      "wins": 28,
-     "win_rate": 0.4444,
-     "profit_factor": 0.864,
-     "p_value": 0.8432,
-     "net_base": -31736.25,
-     "tested_from": "2016-12-01"
+     "win_rate": 0.4375,
+     "profit_factor": 0.844,
+     "p_value": 0.8698,
+     "net_base": -37225.76,
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "breakout",
@@ -10077,7 +10077,7 @@
      "profit_factor": 0.992,
      "p_value": 0.5881,
      "net_base": -445.69,
-     "tested_from": "2016-12-01"
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "momentum",
@@ -10101,7 +10101,7 @@
      "profit_factor": 0.903,
      "p_value": 0.5475,
      "net_base": -28354.71,
-     "tested_from": "2016-12-01"
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "breakout",
@@ -10112,7 +10112,7 @@
      "profit_factor": 0.751,
      "p_value": 0.9157,
      "net_base": -19501.56,
-     "tested_from": "2016-12-01"
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "momentum",
@@ -10130,13 +10130,13 @@
     {
      "logic": "pullback",
      "verdict": "no_edge",
-     "trades": 78,
-     "wins": 36,
-     "win_rate": 0.4615,
-     "profit_factor": 0.974,
-     "p_value": 0.7859,
-     "net_base": -6679.52,
-     "tested_from": "2016-12-01"
+     "trades": 79,
+     "wins": 37,
+     "win_rate": 0.4684,
+     "profit_factor": 1.0,
+     "p_value": 0.7501,
+     "net_base": -33.18,
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "breakout",
@@ -10191,7 +10191,7 @@
      "profit_factor": 0.664,
      "p_value": 0.929,
      "net_base": -76205.85,
-     "tested_from": "2016-12-01"
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "breakout",
@@ -10201,8 +10201,8 @@
      "win_rate": 0.4091,
      "profit_factor": 0.96,
      "p_value": 0.8569,
-     "net_base": -2325.8,
-     "tested_from": "2016-12-01"
+     "net_base": -2307.73,
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "momentum",
@@ -10225,8 +10225,8 @@
      "win_rate": 0.4727,
      "profit_factor": 1.063,
      "p_value": 0.705,
-     "net_base": 10629.77,
-     "tested_from": "2016-12-01"
+     "net_base": 10578.12,
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "breakout",
@@ -10237,7 +10237,7 @@
      "profit_factor": 1.402,
      "p_value": 0.5,
      "net_base": 23149.18,
-     "tested_from": "2016-12-01"
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "momentum",
@@ -10255,13 +10255,13 @@
     {
      "logic": "pullback",
      "verdict": "profitable_but_unproven",
-     "trades": 67,
-     "wins": 38,
-     "win_rate": 0.5672,
-     "profit_factor": 1.59,
-     "p_value": 0.1642,
-     "net_base": 100620.95,
-     "tested_from": "2016-12-01"
+     "trades": 68,
+     "wins": 39,
+     "win_rate": 0.5735,
+     "profit_factor": 1.677,
+     "p_value": 0.1375,
+     "net_base": 115483.18,
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "breakout",
@@ -10291,7 +10291,7 @@
      "profit_factor": 0.945,
      "p_value": 0.9741,
      "net_base": -13190.28,
-     "tested_from": "2016-12-01"
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "breakout",
@@ -10302,12 +10302,12 @@
      "profit_factor": 0.678,
      "p_value": 0.8852,
      "net_base": -29078.6,
-     "tested_from": "2016-12-01"
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "momentum",
      "verdict": "insufficient",
-     "trades": 10,
+     "trades": 9,
      "needed": 20
     }
    ],
@@ -10326,7 +10326,7 @@
      "profit_factor": 1.353,
      "p_value": 0.3177,
      "net_base": 80247.1,
-     "tested_from": "2016-12-01"
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "breakout",
@@ -10356,7 +10356,7 @@
      "profit_factor": 1.633,
      "p_value": 0.0374,
      "net_base": 152819.77,
-     "tested_from": "2016-12-01"
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "breakout",
@@ -10367,7 +10367,7 @@
     {
      "logic": "momentum",
      "verdict": "insufficient",
-     "trades": 14,
+     "trades": 13,
      "needed": 20
     }
    ],
@@ -10386,7 +10386,7 @@
      "profit_factor": 1.096,
      "p_value": 0.7601,
      "net_base": 18080.16,
-     "tested_from": "2016-12-01"
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "breakout",
@@ -10416,7 +10416,7 @@
      "profit_factor": 0.599,
      "p_value": 0.9281,
      "net_base": -94639.0,
-     "tested_from": "2016-12-01"
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "breakout",
@@ -10446,7 +10446,7 @@
      "profit_factor": 0.697,
      "p_value": 0.617,
      "net_base": -44071.62,
-     "tested_from": "2016-12-01"
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "breakout",
@@ -10456,8 +10456,8 @@
      "win_rate": 0.4762,
      "profit_factor": 0.828,
      "p_value": 0.6682,
-     "net_base": -12947.27,
-     "tested_from": "2016-12-01"
+     "net_base": -13014.22,
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "momentum",
@@ -10481,7 +10481,7 @@
      "profit_factor": 1.341,
      "p_value": 0.6101,
      "net_base": 48772.81,
-     "tested_from": "2018-11-23"
+     "tested_from": "2018-11-28"
     },
     {
      "logic": "breakout",
@@ -10561,7 +10561,7 @@
      "profit_factor": 1.455,
      "p_value": 0.1741,
      "net_base": 164783.46,
-     "tested_from": "2016-12-01"
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "breakout",
@@ -10591,7 +10591,7 @@
      "profit_factor": 1.319,
      "p_value": 0.1016,
      "net_base": 126355.21,
-     "tested_from": "2016-12-01"
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "breakout",
@@ -10615,13 +10615,13 @@
     {
      "logic": "pullback",
      "verdict": "profitable_but_unproven",
-     "trades": 72,
-     "wins": 35,
-     "win_rate": 0.4861,
-     "profit_factor": 1.118,
-     "p_value": 0.638,
-     "net_base": 31474.05,
-     "tested_from": "2016-12-01"
+     "trades": 71,
+     "wins": 34,
+     "win_rate": 0.4789,
+     "profit_factor": 1.08,
+     "p_value": 0.6823,
+     "net_base": 21461.68,
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "breakout",
@@ -10632,7 +10632,7 @@
     {
      "logic": "momentum",
      "verdict": "insufficient",
-     "trades": 19,
+     "trades": 18,
      "needed": 20
     }
    ],
@@ -10651,7 +10651,7 @@
      "profit_factor": 1.111,
      "p_value": 0.6969,
      "net_base": 42777.74,
-     "tested_from": "2016-12-01"
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "breakout",
@@ -10662,7 +10662,7 @@
      "profit_factor": 1.587,
      "p_value": 0.3318,
      "net_base": 31440.38,
-     "tested_from": "2016-12-01"
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "momentum",
@@ -10673,7 +10673,7 @@
      "profit_factor": 1.235,
      "p_value": 0.3318,
      "net_base": 71614.88,
-     "tested_from": "2016-12-01"
+     "tested_from": "2016-12-08"
     }
    ],
    "best": "breakout",
@@ -10691,7 +10691,7 @@
      "profit_factor": 1.342,
      "p_value": 0.2625,
      "net_base": 119912.68,
-     "tested_from": "2016-12-01"
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "breakout",
@@ -10721,7 +10721,7 @@
      "profit_factor": 1.487,
      "p_value": 0.3177,
      "net_base": 108010.28,
-     "tested_from": "2016-12-01"
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "breakout",
@@ -10732,12 +10732,12 @@
      "profit_factor": 0.921,
      "p_value": 0.8042,
      "net_base": -13710.27,
-     "tested_from": "2016-12-01"
+     "tested_from": "2016-12-08"
     },
     {
      "logic": "momentum",
      "verdict": "insufficient",
-     "trades": 15,
+     "trades": 14,
      "needed": 20
     }
    ],
