@@ -3732,7 +3732,7 @@
    "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001730168&type=10-K"
   },
   "US:ORCL": {
-   "entity": "ORACLE CORP",
+   "entity": "Oracle Corporation",
    "series": {
     "revenue": [
      {
@@ -16580,7 +16580,7 @@
    "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000019617&type=10-K"
   },
   "US:BAC": {
-   "entity": "BofA Finance LLC",
+   "entity": "BANK OF AMERICA CORP /DE/",
    "series": {
     "revenue": [
      {
