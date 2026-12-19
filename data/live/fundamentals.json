@@ -22459,7 +22459,7 @@
    "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001156375&type=10-K"
   },
   "US:ICE": {
-   "entity": "INTERCONTINENTAL EXCHANGE, INC.",
+   "entity": "Intercontinental Exchange, Inc.",
    "series": {
     "revenue": [
      {
@@ -51275,7 +51275,7 @@
    "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001283699&type=10-K"
   },
   "US:CMCSA": {
-   "entity": "COMCAST\u00a0CORPORATION",
+   "entity": "COMCAST CORP",
    "series": {
     "revenue": [
      {
