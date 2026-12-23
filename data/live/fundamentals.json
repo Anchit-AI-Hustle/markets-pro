@@ -12613,7 +12613,7 @@
    "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001640147&type=10-K"
   },
   "US:UBER": {
-   "entity": "UBER TECHNOLOGIES, INC.",
+   "entity": "Uber Technologies, Inc",
    "series": {
     "revenue": [
      {
